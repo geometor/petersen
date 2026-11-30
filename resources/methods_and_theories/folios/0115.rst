@@ -1,0 +1,59 @@
+:folio: 0115
+:page: 99
+:book: Methoden und Theorien (1879)
+:section: appendix/sec_02_circle_systems
+:unit: appendix/sec_02_circle_systems
+:title: S. 99 (fol. 0115) — Systeme von Kreisen (10–11, 397)
+:language: de
+:kind: body
+:status: ok
+
+der Kreis die beiden Kreise ungleichartig, so geht die Linie durch
+den inneren Aehnlichkeitspunkt.
+
+Bedeutet :math:`O` den Aehnlichkeitspunkt, so sind die beiden Kreise
+inverse Curven mit :math:`O` als Inversionscentrum, und das Product
+:math:`OA \cdot OB` ist deshalb constant.
+
+**11.** *Die drei äusseren Aehnlichkeitspunkte für je zwei von drei
+Kreisen liegen auf einer geraden Linie.*
+
+.. picture:: 0115.g1.png
+   :alt: Archivalischer Holzschnitt (1879, Folio 0115, S. 99)
+   :caption: Archivalischer Holzschnitt (1879, Folio 0115, S. 99)
+
+.. picture:: 0115.g1.svg
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0115, 0115.g1)
+   :class: euclid-picture
+
+Die Kreise seien :math:`A`, :math:`B` und :math:`C`, :math:`\gamma` der Aehnlichkeitspunkt für
+:math:`A` und :math:`B`, :math:`\beta` für :math:`A` und :math:`C`, :math:`\alpha` für :math:`B` und :math:`C`. Man ziehe an den
+Kreis :math:`B` zwei Tangenten, welche
+den gemeinschaftlichen Tangenten an :math:`A` und :math:`C` parallel
+sind und sich in einem Punkte
+:math:`P` schneiden. Betrachtet man
+nun die beiden Kreise :math:`A` und
+:math:`B`, so sind :math:`\beta` und :math:`P` homologe
+Punkte und liegen also zugleich
+mit dem Aehnlichkeitspunkt :math:`\gamma`
+auf einer geraden Linie. Betrachtet man die Kreise :math:`B` und :math:`C`, so werden :math:`P` und :math:`\beta` gleichfalls
+homologe Punkte und liegen also zugleich mit :math:`\alpha` auf einer geraden
+Linie. Daraus folgt, dass :math:`\alpha`, :math:`\beta` und :math:`\gamma` auf einer geraden Linie
+liegen.
+
+*Zusatz 1.* Auf dieselbe Weise sieht man, dass eine gerade
+Linie durch zwei von den inneren Aehnlichkeitspunkten durch den
+äusseren Aehnlichkeitspunkt des dritten Kreispaares geht.
+
+*Zusatz 2.* Der Satz gilt auch für drei beliebige Curven, von
+denen je zwei ähnlich gegen einander liegen; man kann nämlich
+zu den drei Curven drei homologe Kreise hinzufügen; der Satz gilt
+dann für die Aehnlichkeitspunkte dieser, und diese werden auch
+die Aehnlichkeitspunkte der Curven.
+
+Beispiele.
+^^^^^^^^^^
+
+**397.** Einen Kreis zu zeichnen, welcher zwei gegebene Kreise be-
+rührt, so dass die Linie, welche die beiden Berührungspunkte
+verbindet, durch einen gegebenen Punkt geht.

@@ -1,0 +1,6 @@
+Folio 0100 — S. 84 (1879)
+=========================
+
+- **Seitenzahl**: ``84`` (ohne Bogensignatur).
+- **Anschluss**: Setzt ``0099`` (S. 83) in Satz **13.** fort (``Abständen dieser Linien...``); bricht am Seitenende in Satz **14.** mit Worttrennung ab (``...mit ein-`` → ``ander bilden...`` auf ``0101``).
+- **Typographie**: Fette Satznummer **14.** und fetter Verweis **12**; Kursivierung ``*das Grundpolygon der zweiten Art*``; historische Orthographie (*generirten*, *existirt*, *einbeschrieben*, *umbeschriebenen*, *specieller*).

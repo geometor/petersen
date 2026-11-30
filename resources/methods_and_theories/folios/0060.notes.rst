@@ -1,0 +1,7 @@
+Folio 0060 (p. 44) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``44`` (centered header; omitted from body transcription).
+- **Figure note**: An unextracted archival woodcut diagram for locus **p** (three circles—the given fixed circle and two variable circles passing through :math:`A` and :math:`B`—with radical axes :math:`FE`, :math:`DC`, and :math:`BA` concurring at :math:`O`) appears at top left beside the proof lines; no ``0060.g1`` plate asset is present in the folio directory, so no ``.. picture::`` directive is emitted here.
+- **Typography**: Centered bold rubric ``**Beispiele.**``; bold locus references ``**l**`` in Problems 220, 222, and 225; 1879 spellings preserved (*reducirt*, *Halbirungslinie*).
+- **Continuity**: Supplies the proof of locus **p.** from fol. ``0059`` (p. 43) and concludes cleanly at the end of Problem 225 before Problem 226 on fol. ``0061`` (p. 45).

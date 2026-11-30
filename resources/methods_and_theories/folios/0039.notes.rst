@@ -1,0 +1,9 @@
+Folio 0039 (p. 23) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``23`` (centered header; omitted from body transcription).
+- **Textual notes**:
+  - Line 13: ``Soll der gegebenen Punkt`` prints ``gegebenen`` (weak-declension typo for ``gegebene`` in the 1879 edition; preserved verbatim).
+  - Line 18: ``mit \pm m/n zu multipliciren`` is set with large display spacing around ``\pm \frac{m}{n}``; transcribed inline within the continuous clause.
+- **Marginalia**: Faint pencil bracket in the right margin beside the italicized general theorem (lines 5–7).
+- **Continuity**: Continues from fol. ``0038`` (p. 22) and breaks mid-sentence in Problem 117 (``... multiplicire die eine``) onto fol. ``0040`` (p. 24).

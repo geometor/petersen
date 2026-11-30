@@ -1,0 +1,41 @@
+:folio: 0006
+:page: notice
+:book: Methoden und Theorien (1879)
+:section: 00_frontmatter
+:unit: title-de
+:title: Simultaneous Edition Notice & Publisher Advertisements
+:language: de
+:kind: frontmatter
+:status: ok
+
+Eine englisch-amerikanische Ausgabe (London: Low & Co., New York: Harpers Brothers.) und eine französische Ausgabe der „Methoden und Theorien“ sind gleichzeitig mit der deutschen erschienen. — Uebersetzungen in andere Sprachen behalten sich Verfasser und Verleger vor.
+
+Früher erschien von demselben Verfasser:
+
+**Theorie der algebraischen Gleichungen.**
+
+Kopenhagen 1878. Preis 10 RM.
+
+Ferner erschien in demselben Verlage:
+
+**Malthe-Bruun & Crone**
+
+Quatre modèles
+
+représentant des surfaces développables
+
+avec des renseignements
+
+sur la
+
+construction des modèles et sur les singularités qu'ils représentent
+
+Avec quelques remarques
+
+sur les surfaces développables et sur l'utilité des modèles
+
+par
+
+**Mr. le Docteur H. G. Zeuthen**
+
+Kopenhagen 1877. Preis 5 RM.

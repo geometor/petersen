@@ -1,0 +1,8 @@
+Folio 0067 (p. 51) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``51`` (centered header) and signature ``4*`` at bottom right; both omitted from body transcription.
+- **Archival plate**: Woodcut diagram ``0067.g1`` (quadrilateral ``ABCD`` extended by parallel translation of ``AB`` to ``CB_1`` and ``AD`` to ``CD_1`` forming parallelogram ``BB_1D_1D``) placed beside *Das Viereck.*
+- **Typography**: Centered bold rubric ``**Beispiele.**``; shared stem ``Ein Dreieck zu construiren aus`` preceding Problems **248.**–**258.**; italicized *Das Viereck.* rubric.
+- **Orthography**: 1879 spellings preserved verbatim (*construiren*, *Parallelogramm* / *Parallelogramms* / *Parallelogrammes*, *gross*, comma after *desselben* in the third indented sentence).
+- **Continuity**: Follows *Das Dreieck.* on fol. ``0066`` (p. 50) and closes cleanly with the area statement for *Das Viereck.* before fol. ``0068`` (p. 52).

@@ -1,0 +1,8 @@
+Folio 0022 (p. 6) — Philological & Scan Notes
+===============================================
+
+- **Printed page**: ``6`` (centered header; omitted from body transcription).
+- **Typography & italics**: Bold locus labels ``**c.**``, ``**d.**``, ``**e.**`` with italicized locus statements; italicized terms ``*fasse*``, ``*gesehen*``, and ``*Anmerkung.*``; point symbols :math:`A` and :math:`B` rendered via ``:math:``.
+- **Marginalia**: Faint pencil reader marks in the left margin beside ``c.`` and ``d.``; ignored in body transcription.
+- **Orthography**: Historical 1879 spelling preserved verbatim (*auf einander*, *halbiren*, *ergiebt*, *Construction*, *construiren*).
+- **Continuity**: Opens cleanly at **c.**; breaks mid-sentence at bottom (``... so wird der Winkel von der``) onto fol. ``0023`` (p. 7).

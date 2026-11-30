@@ -1,0 +1,6 @@
+Folio 0105 — S. 89 (1879)
+=========================
+
+- **Seitenzahl**: ``89`` (ohne Bogensignatur).
+- **Anschluss**: Setzt ``0104`` mitten im Wort fort (``Con-`` → ``struction anwendet...``); endet mitten im Satz am Schluss von Aufgabe **382** (``aber die`` → ``0106`` ``Aufgabe wird...``).
+- **Typographie**: Kursive Rubrik *Anmerkung.* mit Guillemets ``«principia mathematica philosophiae naturalis»``; Verweis ``(189)`` recte; kein Komma nach *unnöthig* (Z. 1); historische Orthographie (*Verhältniss*, *specieller*, *Drehungsverhältniss*, *congruent*).

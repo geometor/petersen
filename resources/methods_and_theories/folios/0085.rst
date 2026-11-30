@@ -1,0 +1,17 @@
+:folio: 0085
+:page: 69
+:book: Methoden und Theorien (1879)
+:section: ch_02_transformation
+:unit: ch_02_transformation/sec_03_axial_reflection
+:title: Seite 69 (Fol. 0085)
+:language: de
+:kind: body
+:status: ok
+
+Potenzlinie soll ein solcher Punkt :math:`P` bestimmt werden, dass die Linie, welche die beiden Punkte (:math:`Q` und :math:`R`) verbindet, in denen :math:`PA` und :math:`PB` die Kreise zum zweiten Male schneiden, senkrecht auf der Potenzlinie steht.
+
+Dreht man den Kreis durch :math:`A` um die Potenzlinie, so fällt :math:`A` auf einen Punkt :math:`A_1` und :math:`Q` auf :math:`Q_1`; um die Vierecke :math:`QABR` und :math:`Q_1A_1BR` lassen sich Kreise beschreiben, und daraus folgt, dass der Kreis :math:`AA_1B` durch :math:`P` geht.
+
+**348.** Gegeben ist eine Gerade :math:`PQ` und auf derselben Seite von dieser die Punkte :math:`A` und :math:`B`; man soll auf der Geraden einen Punkt :math:`X` bestimmen, so dass :math:`\angle BXQ = 2 \angle AXP`.
+
+Man drehe :math:`AX` um :math:`PQ` in die Lage :math:`A_1X` und bestimme die Projection von :math:`B` auf :math:`A_1X`.

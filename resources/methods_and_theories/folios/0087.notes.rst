@@ -1,0 +1,6 @@
+Folio 0087 (p. 71) — Philological & Scan Notes
+================================================
+
+- **Printed page & signature**: ``71`` (centered header); no gathering signature; omitted from body transcription.
+- **Orthography & notation**: Preserves 1879 spellings (``Drehungsverhältniss``, ``multipliciren``, ``heissen``, ``Hülfe``, ``mittelst``, ``Kreisbogen``, ``ebenso gross``). In **1.** the notation ``f_v,`` appears for rotation-multiplication by ratio :math:`f` and angle :math:`v`; in **3.** ``OA = f . Oa`` uses a baseline dot in print, rendered with ``\cdot``.
+- **Continuity**: Continues Paragraph **1.** from fol. ``0086`` (p. 70); breaks at the bottom with hyphenated ``ein-`` in the solution to **4.** onto fol. ``0088`` (p. 72).

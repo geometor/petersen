@@ -1,0 +1,50 @@
+:folio: 0098
+:page: 82
+:book: Methoden und Theorien (1879)
+:section: ch_03_rotation
+:unit: ch_03_rotation
+:title: S. 82 (fol. 0098) — Drehungstheorie (11–12)
+:language: de
+:kind: body
+:status: ok
+
+selbe bleiben, welchen von diesen man auch betrachten möge, denn
+die drei Kreismittelpunkte sind in beiden Fällen homologe Punkte,
+und man erhält das Grunddreieck, wenn man drei solche Punkte
+verbindet. Betrachtet man nun einen Punkt :math:`A` auf dem einen
+Kreise, so werden diesem die beiden homologen Punkte :math:`B` und :math:`C`
+auf den beiden anderen Kreisen entsprechen, wenn man den einen,
+:math:`b` und :math:`c`, wenn man den anderen Drehungspunkt benutzt. Das
+Grunddreieck kann also, wenn sein einer Eckpunkt auf :math:`A` fällt, die
+beiden Lagen :math:`ABC` und :math:`Abc` einnehmen, und man kann leicht be-
+weisen, dass es keine anderen einnehmen kann. Löst man nämlich
+allgemein die Aufgabe, das Grunddreieck mit dem einen Eckpunkt
+auf :math:`A` und mit den beiden anderen auf die beiden Kreise zu legen,
+so erhält man zufolge der oben angegebenen Construction nur zwei
+Lösungen, welche also genau mit den hier auf anderem Wege ge-
+fundenen übereinstimmen müssen.
+
+*Das Grunddreieck kann also nur auf den drei Kreisen gleiten,
+indem es homologen Punkten folgt, aber dieses kann auf zwei
+Arten geschehen.*
+
+**12.** *Wenn ein Polygon, welches einem gegebenen ähnlich
+ist, sich so dreht, dass drei Linien der Figur (welche nicht von
+demselben Punkte ausgehen) jede einen festen Punkt enthalten,
+so wird sich auch auf jeder anderen zur Figur gehörigen Linie
+ein fester Punkt befinden.*
+
+Die drei Linien :math:`AB`, :math:`BC` und :math:`CD`
+mögen beziehungsweise die festen Punkte
+:math:`M`, :math:`N` und :math:`P` enthalten; es kommt
+dann darauf an zu beweisen, dass eine
+vierte Linie :math:`DA` auch einen festen
+Punkt enthalten muss. Zunächst ist
+ersichtlich, das alle Lagen des Polygons
+einen gemeinschaftlichen Drehungspunkt
+haben müssen. Sucht man nämlich
+diesen für zwei Lagen des Polygons,
+:math:`ABCD` und :math:`A_1 B_1 C_1 D_1`, so muss man
+zufolge **5** einen Kreis construiren, welcher durch die homologen
+Punkte :math:`B` und :math:`B_1` und durch den Durchschnittspunkt :math:`M` der ho-
+mologen Linien geht; dieser Kreis muss auch durch :math:`N` gehen, und

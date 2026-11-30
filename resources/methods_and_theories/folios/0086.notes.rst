@@ -1,0 +1,8 @@
+Folio 0086 (p. 70) — Philological & Scan Notes
+================================================
+
+- **Printed page & signature**: Unnumbered chapter-opening page (implied ``70``); no gathering signature; omitted from body transcription.
+- **Headings & layout**: Opens ``Drittes Kapitel.`` / ``Die Drehungstheorie.`` (separated in the 1879 print by a short centered horizontal rule, omitted here).
+- **Plate**: Embeds ``0086.g1.png`` and ``0086.g1.svg`` (woodcut showing center of rotation :math:`O`, curve :math:`k` with point :math:`a`, and rotated/scaled curve :math:`K` with homologous point :math:`A`), placed immediately before Paragraph **1.** around whose left margin the figure wraps in print.
+- **Orthography & compositor anomalies**: Preserved verbatim from the 1879 print: ``muss dass Dreieck`` (``dass`` printed instead of ``das``), ``Verhältniss``, ``Drehungsverhältniss``, ``multiplicirt``, ``heissen``, ``constant``.
+- **Continuity**: Opens Chapter III cleanly at top of page; breaks mid-sentence at the bottom (``... dass die Curve K von``) onto fol. ``0087`` (p. 71).

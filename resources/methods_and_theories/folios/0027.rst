@@ -1,0 +1,27 @@
+:folio: 0027
+:page: 11
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_01_loci_of_points
+:title: Seite 11 (Fol. 0027)
+:language: de
+:kind: body
+:status: ok
+
+Die gesuchten Punkte sollen nun denselben Abstand von :math:`AE` und von einer von diesen Geraden haben und müssen also auf einer von den vier Geraden liegen, welche die Winkel an den beiden Durchschnittspunkten halbiren. Hierdurch ist die Aufgabe auch gelöst, wenn die Differenz der Abstände :math:`a` sein soll; denn bei einer genaueren Untersuchung der Figur findet man leicht, dass für die vier begrenzten Abschnitte :math:`BF`, :math:`FB_1`, :math:`B_1F_1` und :math:`F_1B` die Summe, und für die übrigen unbegrenzten Stücke die Differenz der Abstände :math:`a` sei.
+
+*Anmerkung.* Kommt man überein :math:`CP` als positiv oder negativ zu rechnen, je nachdem :math:`P` auf der einen oder anderen Seite der gegebenen Geraden :math:`AF` liegt und auf ähnliche Weise :math:`EP` als positiv oder negativ, je nachdem :math:`P` auf der einen oder anderen Seite von :math:`AB` liegt, so erhält man eine unendliche Gerade als geometrischen Ort, indem man beziehungsweise für die vier Linien hat
+
+.. math::
+
+   CP + EP = a; \quad CP - EP = a;
+
+   - CP + EP = a; \quad - CP - EP = a.
+
+Mit Hülfe dieser geometrischen Oerter lassen sich die folgenden Aufgaben leicht lösen: man betrachte die beiden für den gesuchten Punkt gestellten Bedingungen jede für sich; dadurch erhält man zwei geometrische Oerter für den Punkt.
+
+**Beispiele.**
+
+**1.** Einen Punkt zu bestimmen, der von drei gegebenen Punkten gleiche Entfernung hat. **(c).**
+
+**2.** Einen Punkt zu bestimmen, welcher von drei gegebenen Geraden gleiche Entfernung hat. **(d).**

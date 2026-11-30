@@ -1,0 +1,35 @@
+:folio: 0077
+:page: 61
+:book: Methoden und Theorien (1879)
+:section: ch_02_transformation
+:unit: ch_02_transformation/sec_02_replacing
+:title: Seite 61 (Fol. 0077)
+:language: de
+:kind: body
+:status: ok
+
+die beiden anliegenden Winkel kennt; der Kreis lässt sich dann leicht zeichnen, da er die drei Seiten dieses Dreiecks berührt.
+
+2) *Die gegebenen Stücke in die Figur einzuführen.*
+
+**313.** Ein Dreieck zu construiren aus :math:`a`, :math:`b` und :math:`A - B`.
+
+Man lege das Dreieck so um, dass :math:`A` auf :math:`B` und :math:`B` auf :math:`A` fällt; dann kann man das Dreieck construiren, in dem :math:`a` und :math:`b` Seiten sind und :math:`A - B` der eingeschlossene Winkel.
+
+**314.** Ein Dreieck zu construiren aus :math:`a`, :math:`h_a` und :math:`B - C`.
+
+Man führe :math:`B - C` ein, indem man das Dreieck so umlegt, dass :math:`B` auf :math:`C`, :math:`C` auf :math:`B` und :math:`A` auf einen Punkt :math:`A_1` fällt. Nun kann man das Parallelogramm zeichnen, dessen eine Diagonale :math:`AA_1`, und dessen dritter Eckpunkt :math:`B` ist, da die von :math:`B` gezogene Diagonale von :math:`A` aus unter einem bekannten Winkel gesehen wird.
+
+**315.** Ein Dreieck zu construiren aus :math:`bc`, :math:`m_a` und :math:`B - C`.
+
+Wird das Dreieck in die Lage :math:`BA_1C` umgelegt, so wird der bekannte Flächeninhalt von :math:`A_1BA` gleich dem Flächeninhalt des gleichschenkeligen Dreiecks, dessen Schenkel :math:`m_a` sind.
+
+3) *Gleichgrosse Linien oder Winkel zur Deckung zu bringen*; dieses thut man am häufigsten, wenn die geichgrossen Stücke unbekannt sind, und die Methode dient dann in gewisser Weise dazu, ein solches Stück zu eliminiren. Einer ähnlichen Methode kann man sich bedienen, wenn das Verhältniss zweier Linien bekannt ist; um dieselben zur Deckung zu bringen lässt man dann den einen Theil der Figur, während man ihn umlegt, in dem gegebenen Verhältniss wachsen.
+
+**316.** Ein Sehnenviereck :math:`ABCD` aus den vier Seiten zu construiren.
+
+Man multiplicire die Seiten des Dreiecks :math:`ABC` mit :math:`AD : AB` nnd lege dasselbe darauf um in die Lage :math:`ADC_1`, wo dann :math:`DC_1` und :math:`CD` eine gerade Linie bilden. Nun kann man das Dreieck :math:`CAC_1` construiren, denn man kennt das Verhältniss :math:`CA : C_1A`, sowie :math:`CD`, :math:`DC_1` und :math:`DA`.
+
+**317.** In einem Kreis ein Dreieck zu beschreiben, wenn die Mitten der drei zugehörigen Bogen gegeben sind.
+
+Das gesuchte Dreieck sei :math:`ABC`, :math:`\gamma` die Mitte von :math:`AB`, :math:`\beta` von

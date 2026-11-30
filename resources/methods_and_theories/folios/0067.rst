@@ -1,0 +1,63 @@
+:folio: 0067
+:page: 51
+:book: Methoden und Theorien (1879)
+:section: ch_02_transformation
+:unit: ch_02_transformation/sec_01_parallel_translation
+:title: Seite 51 (Fol. 0067)
+:language: de
+:kind: body
+:status: ok
+
+**Beispiele.**
+
+**246.** Ein Dreieck aus seinen drei Medianen zu construiren.
+
+Man zeichne :math:`DEC` und bestimme darauf :math:`A` und :math:`B`.
+
+**247.** Ein Dreieck zu construiren aus :math:`m_c`, :math:`h_a` und :math:`h_b`.
+
+Man zeichne :math:`DOC` (35); darauf ziehe man :math:`OB = OA`.
+
+Ein Dreieck zu construiren aus
+
+**248.** :math:`h_a`, :math:`m_a` und :math:`m_b`.
+
+**249.** :math:`h_a`, :math:`m_b` und :math:`h_c`.
+
+**250.** :math:`h_a`, :math:`m_b` und :math:`m_c`.
+
+**251.** :math:`A`, :math:`h_a` und :math:`m_a`.
+
+**252.** :math:`h_a`, :math:`m_a` und :math:`h_c : b`.
+
+**253.** :math:`A`, :math:`h_a` und :math:`m_b`.
+
+**254.** :math:`m_a`, :math:`m_c` und :math:`\angle (m_b, a)`.
+
+**255.** :math:`m_a`, :math:`h_a` und :math:`h_b`.
+
+**256.** :math:`h_a`, :math:`h_b` und :math:`\angle (m_a, b)`.
+
+**257.** :math:`h_a`, :math:`a` und :math:`\angle (m_b, c)`.
+
+**258.** :math:`h_a`, :math:`b + c` und :math:`h_b : h_c`.
+
+.. picture:: 0067.g1.png
+   :alt: Archivalischer Holzschnitt (1879, Folio 0067, S. 51)
+   :caption: Archivalischer Holzschnitt (1879, Folio 0067, S. 51)
+
+.. picture:: 0067.g1.svg
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0067, 0067.g1)
+   :class: euclid-picture
+
+*Das Viereck.* Beim Viereck kann man :math:`AB` und :math:`AD` bis in die Lagen :math:`CB_1` und :math:`CD_1` verschieben; das gebildete Parallelogramm :math:`BB_1D_1D` wird dann viele Stücke des Vierecks in einfacher Verbindung mit einander enthalten:
+
+Die von :math:`C` ausgehenden Linien sind die Seiten des Vierecks.
+
+Die um :math:`C` herum liegenden Winkel sind die Winkel des Vierecks.
+
+Die Seiten des Parallelogramms sind die Diagonalen des Vierecks, und die Winkel desselben, die Winkel zwischen den Diagonalen des Vierecks.
+
+Die Winkel zwischen den von :math:`C` ausgehenden Linien und den Seiten des Parallelogrammes sind die Winkel zwischen den Diagonalen und Seiten des Vierecks.
+
+Der Flächeninhalt des Parallelogrammes ist doppelt so gross wie der des Vierecks.

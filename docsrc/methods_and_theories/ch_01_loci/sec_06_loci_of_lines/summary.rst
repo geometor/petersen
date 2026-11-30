@@ -1,7 +1,7 @@
 :layout: book
 :order: 6
 :folio: 0058
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_06_loci_of_lines-summary:
 .. _petersen-unit-03-loci-of-lines-summary:
@@ -53,3 +53,8 @@ Complete Dictionary of Line Loci (``l`` – ``p``)
    * - **p**
      - Common chords of all circles through :math:`A, B` meeting a fixed circle :math:`\Gamma`
      - Fixed radical-centre point :math:`O \in AB` (*Problem 238*, PPC Apollonius case)
+
+.. picture:: /_static/figures/unit03-equal-chords-envelope.svg
+   :class: euclid-picture
+
+**Figure 3.1 — Petersen's Locus** ``l`` **& Problem 220 (pp. 40, 42).** Every line intercepting a chord of given length :math:`L = 16` from outer circle :g:`( O A )` (:math:`R = 17`) lies at constant distance :math:`r = \sqrt{17^2 - 8^2} = 15` from :g:`O` and therefore touches the concentric envelope circle :g:`( O E0 )`. Drawing tangents :g:`[ P T1 ]` and :g:`[ P T2 ]` from :g:`P` (:math:`(25, 0)`) solves the secant problem directly, intercepting exact chord :g:`/ X1 Y1 /`.

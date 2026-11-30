@@ -1,0 +1,21 @@
+:folio: 0066
+:page: 50
+:book: Methoden und Theorien (1879)
+:section: ch_02_transformation
+:unit: ch_02_transformation/sec_01_parallel_translation
+:title: Seite 50 (Fol. 0066)
+:language: de
+:kind: body
+:status: ok
+
+in neue Lagen verschiebt, die den ursprünglichen parallel sind. Im Besonderen wird sich diese Methode oft anwenden lassen, wenn man von der Figur zwei Linien und den Winkel, welchen sie mit einander bilden, kennt, da man, wenn man die eine Linie so verschiebt, dass ihr einer Endpunkt mit dem einen Endpunkt der anderen zusammenfällt, ein Dreieck erhält, welches sich sofort construiren lässt. Bei einem beliebigen Polygon kann man die Stücke in der Weise zusammenbringen, dass man alle Seiten derartig verschiebt, dass sie alle von demselben Punkte ausgehen. Die Linien können in solcher Richtung gezogen werden, dass die Winkel welche sie mit einander bilden, gleich den Aussenwinkeln des ursprünglichen Polygons sind, deren Summe bekanntlich 4 Rechte beträgt. Verbindet man die Endpunkte der Linien, so erhält man ein neues Polygon, welches oft leichter zu construiren ist als das ursprüngliche. Die folgenden speciellen Fälle werden dieses genauer erläutern.
+
+.. picture:: 0066.g1.png
+   :alt: Archivalischer Holzschnitt (1879, Folio 0066, S. 50)
+   :caption: Archivalischer Holzschnitt (1879, Folio 0066, S. 50)
+
+.. picture:: 0066.g1.svg
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0066, 0066.g1)
+   :class: euclid-picture
+
+*Das Dreieck.* Durch Verschiebung bildet man aus dem Dreieck :math:`ABC` das Dreieck :math:`CDE`, :math:`AE = AB`, und :math:`DB = AC`. Die Linien, welche von :math:`A` ausgehen, sind dann die Seiten des ursprünglichen Dreiecks, und die Winkel bei :math:`A` die Aussenwinkel desselben. Da :math:`DC = 2\,CO`, so sind die Seiten des neuen Dreiecks die doppelten Medianen des ursprünglichen, während umgekehrt :math:`A` der Durchschnittspunkt der Medianen des neuen Dreiecks ist. Da :math:`B` und :math:`D` gleiche Entfernung von :math:`AC` haben, so werden die Höhen des Dreiecks :math:`ABC` auch Höhen der in :math:`A` zusammenstossenden Dreiecke sein. Da die Winkel bei paralleler Verschiebung nicht verändert werden, werden alle Winkel, welche Seiten, Höhen und Medianen mit einander bilden, auch in der neuen Figur vorkommen. Da :math:`\triangle DAC = \triangle ABC`, ist der Flächeninhalt von :math:`DEC` dreimal so gross wie der von :math:`ABC`. Sobald man :math:`\triangle DEC` oder eins der kleinen Dreiecke zeichnen kann, kann man leicht von diesem auf das :math:`\triangle ABC` zurückkommen.

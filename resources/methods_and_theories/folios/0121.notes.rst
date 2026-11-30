@@ -1,0 +1,6 @@
+Folio 0121 — S. 105 (1879)
+==========================
+
+- **Seitenzahl**: ``105`` (ohne Bogensignatur).
+- **Anschluss**: Führt das Titelzitat aus ``0120`` zu Ende (``algebraischen Gleichungen, Kopenhagen, Andr. Fred. Høst & Sohn 1878. Kap. VII.»``); bricht am Seitenende nach Komma ab (``so sieht man,`` → ``0122`` ``dass aus der vorangehenden...``).
+- **Typographie**: Fette Satznummern **1.**–**4.** mit kursiven Lehrsätzen; im Verlagsnamen ``Høst`` erscheint der durchstrichene dänische Buchstabe ``ø`` regulär; historische Orthographie (*Ausser*, *Curven*, *giebt*, *Hülfe*, *Inversionscentrum*, *Im Besonderen*).

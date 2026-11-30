@@ -1,0 +1,6 @@
+Folio 0093 — S. 77 (1879)
+=========================
+
+- **Seitenzahl**: ``77`` (ohne Bogensignatur).
+- **Anschluss**: Setzt ``0092`` (S. 76) in Aufgabe **366.** fort (``dieser Dreiecke...``); bricht am Seitenende in Aufgabe **371.** mitten im Satz ab (``...beziehungsweise die Punkte``).
+- **Typographie & Textkritik**: Fette Aufgabennummern **367.** bis **371.**; kursive Rubrik *Anmerkung.* mit Guillemets ``«de sectione spatii»``; Verweise ``363`` und ``262`` recte; in **369.** Z. 1 steht im Druck ``zwei gerade Linie`` [sic: Linien], diplomatisch beibehalten; historische Orthographie (*Theil*, *construiren*, *Oerter*, *reducirt*, *multiplicire*).

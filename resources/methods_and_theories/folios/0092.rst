@@ -1,0 +1,55 @@
+:folio: 0092
+:page: 76
+:book: Methoden und Theorien (1879)
+:section: ch_03_rotation
+:unit: ch_03_rotation
+:title: S. 76 (fol. 0092) — Anwendungen zur Drehungstheorie (363–366)
+:language: de
+:kind: body
+:status: ok
+
+:math:`X` und :math:`Y` so schneidet, dass die Abschnitte :math:`AX` und :math:`BY` in
+einem gegebenen Verhältniss stehen.
+
+Man bestimme den Drehungspunkt :math:`O` für die gegebenen
+Linien, indem man :math:`A` und :math:`B` sowie :math:`X` und :math:`Y` als homologe
+Punkte betrachtet; das gegebene Verhältniss ist also das
+Drehungsverhältniss. Da nun :math:`\triangle OXY \sim \triangle OAB`, so wird
+die Linie :math:`OP` von dem Punkte :math:`X` aus unter einem bekannten
+Winkel gesehen, und dadurch lässt sich :math:`X` leicht bestimmen.
+
+*Anmerkung.* Diese Aufgabe ist von Apollonius in einer Schrift
+«de sectione rationis» gestellt und behandelt. Die Schrift
+selber ist verloren gegangen, aber von Halley nach einer er-
+haltenen arabischen Uebersetzung wieder hergestellt.
+
+**364.** Durch einen gegebenen Punkt eine gerade Linie zu ziehen,
+welche zwei gegebene ähnliche Curven in zwei homologen
+Punkten schneidet.
+
+Die Aufgabe ist eine einfache Erweiterung der vorhergehenden
+und wird ebenso wie diese gelöst.
+
+**365.** Gegeben sind zwei gerade Linien und auf jeder derselben ein
+Punkt, :math:`A` und :math:`B`, sowie ausserdem ein Punkt :math:`P`. Man soll
+durch :math:`P` eine Gerade ziehen, welche die gegebenen Linien in
+:math:`X` und :math:`Y` so schneidet, dass die Abschnitte :math:`AX` und :math:`BY`
+eine gegebene Summe haben.
+
+Trägt man auf der einen Linie das Stück :math:`BD` gleich der ge-
+gebenen Summe ab, so muss :math:`AX = YD` sein, und dadurch
+ist die Aufgabe auf 363 reducirt.
+
+**366.** Durch einen gegebenen Punkt :math:`P` eine gerade Linie zu ziehen
+welche in Verbindung mit zwei gegebenen Geraden ein Dreieck
+mit gegebenem Flächeninhalt bildet.
+
+:math:`A` sei der Durchschnittspunkt der gegebenen Geraden; man
+stelle den gegebenen Flächeninhalt in Form eines Dreiecks dar,
+dessen eine Seite :math:`AP` ist, und dessen andere Seite auf eine
+der gegebenen Geraden fällt; die gesuchte Linie muss nun so
+gezogen werden, dass das Flächenstück, welches zu dem
+Dreieck hinzukommt, gleich dem ist, welches abgeschnitten
+wird; diese beiden Flächenstücke sind aber zwei Dreiecke,
+deren Höhen bekannt sind, nämlich die Abstände des Punktes
+:math:`P` von den beiden Geraden. Das Verhältniss der Grundlinien

@@ -1,0 +1,27 @@
+:folio: 0052
+:page: 36
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_04_inversion
+:title: Seite 36 (Fol. 0052)
+:language: de
+:kind: body
+:status: ok
+
+das Verhältniss :math:`PB_1 : PD` constant. Man findet deshalb den geometrischen Ort für :math:`B_1`, wenn man den geometrischen Ort für :math:`D` (den gegebenen Kreis) mit einer Constanten mit Beziehung auf :math:`P` multiplicirt. Der Ort ist also ein Kreis, ähnlich liegend gegen den gegebenen, mit :math:`P` als Aehnlichkeitspunkt. Ist die Inversionspotenz gleich der Potenz von :math:`P` mit Beziehung auf den gegebenen Kreis, so wird dieser seine eigene inverse Curve.
+
+Es wurde bewiesen, dass :math:`B` und :math:`B_1` gleichzeitig Kreislinien durchlaufen; indessen muss man beachten, dass sie nicht gleichzeitig ähnliche Bogen durchlaufen; dagegen durchlaufen :math:`B_1` und :math:`D` ähnliche und ähnlich liegende Bogen.
+
+Nun kann man folgende allgemeine Aufgabe lösen:
+
+*Durch einen gegebenen Punkt* :math:`P` *eine Gerade zu ziehen, von welcher zwei gegebene Curven* :math:`K` *und* :math:`K_1` *zwei Stücke* :math:`PX` *und* :math:`PY` *mit gegebenem Product abschneiden.*
+
+Nimmt man nämlich :math:`K_1` fort, so wird der geometrische Ort für :math:`Y` die inverse Curve von :math:`K` mit :math:`P` als Inversionscentrum und dem gegebenen Product als Inversionspotenz. :math:`Y` wird also als Durchschnittspunkt zwischen dieser Curve und :math:`K_1` bestimmt. Die Aufgabe lässt sich mit Zirkel und Lineal lösen, sobald die gegebenen Curven aus geraden Linien und Kreisbogen zusammengesetzt sind.
+
+**192.** Durch einen gegebenen Punkt :math:`P` eine Gerade zu ziehen, welche die Schenkel eines gegebenen Winkels in :math:`A` und :math:`B` so schneidet, dass :math:`PA \cdot PB = a^2`, wo :math:`a` eine gegebene Strecke ist.
+
+**193.** Gegeben ist ein Kreis, in demselben ein Durchmesser und ein Punkt :math:`P`; man soll durch :math:`P` eine Gerade ziehen, welche den Kreis in :math:`X` und den Durchmesser in :math:`Y` so schneidet, dass :math:`PX \cdot PY = a^2`.
+
+**194.** Durch den einen Durchschnittspunkt zweier Kreise eine Gerade so zu ziehen, dass die durch die beiden Kreise abgeschnittenen Sehnen ein gegebenes Product haben.
+
+**195.** Man soll ein Dreieck :math:`ABC` construiren; bekannt sind: Die Seite des einbeschriebenen Quadrats, von dem zwei Eckpunkte auf :math:`BC` liegen, :math:`\angle A` und das Product der beiden Abschnitte in welche :math:`AB` durch einen Eckpunkt des Quadrates getheilt wird.

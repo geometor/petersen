@@ -1,0 +1,6 @@
+Folio 0102 — S. 86 (1879)
+=========================
+
+- **Seitenzahl**: ``86`` (ohne Bogensignatur).
+- **Anschluss**: Beginnt mit dem Beweisabsatz zu Satz **16** nach dem Seitenwechsel von ``0101``; endet mit vollständigem Satz am Schluss des ersten Absatzes von **18.** und setzt auf ``0103`` fort.
+- **Typographie**: Fette Nummern **17.** und **18.**; historische Orthographie (*Verhältniss*, *Producte*, *Aehnlichkeitspunkte*, *giebt*, *Im Besonderen*); kein Komma nach *gelangt* in Satz **18**.

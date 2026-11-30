@@ -1,0 +1,7 @@
+Folio 0066 (p. 50) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``50`` (centered header; omitted from body transcription).
+- **Archival plate**: Woodcut diagram ``0066.g1`` (triangle ``ABC`` extended by parallel translation to ``DEC`` with ``AE = AB``, ``DB = AC``, and median intersection ``O``) placed beside *Das Dreieck.*
+- **Orthography**: 1879 spellings preserved verbatim (*construiren*, *Aussenwinkeln*, *speciellen*, *zusammenstossenden*, *gross*, missing comma in *die Winkel welche sie mit einander bilden*).
+- **Continuity**: Completes the opening sentence of *A. Parallelverschiebung.* from fol. ``0065`` (p. 49) and ends cleanly with the paragraph *Das Dreieck.* before fol. ``0067`` (p. 51).

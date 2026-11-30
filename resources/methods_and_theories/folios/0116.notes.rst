@@ -1,0 +1,6 @@
+Folio 0116 — S. 100 (1879)
+==========================
+
+- **Seitenzahl**: ``100`` (ohne Bogensignatur).
+- **Anschluss**: Beginnt neu mit **398.**; schließt mit der Aufgabenstellung von **402.** (deren Auflösung auf ``0117`` folgt).
+- **Typographie**: Abgesetzte Formelzeile und aufrechte Brüche in **400.**; Verweis ``(**11.** Zusatz 2).`` mit fettem ``11.`` und recte ``Zusatz 2``; Verweis ``238`` recte in **401.**; historische Orthographie (*Multiplicirt*, *Verhältniss*, *reducirt*).

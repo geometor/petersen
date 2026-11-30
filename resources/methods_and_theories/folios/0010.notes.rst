@@ -1,0 +1,7 @@
+Folio 0010 (p. IV) — Notes
+==========================
+
+* **Printed page**: Unnumbered verso page of preface (counted as ``IV``).
+* **Typography & orthography**: Letter-spaced emphasis (*Sperrdruck*) rendered as italics in ``*Methoden*``, ``*durchlesen*``, and ``*durcharbeiten*``. Historical 1879 spelling preserved verbatim (*Studirenden*, *existirenden*, *analysiren*, *existiren*, *practische*, *Entwickelung*, *Discussion*, *Ueberblick*, *grosse*, *grösste*, *Theil*).
+* **Marginalia**: Handwritten pencil vertical stroke in the upper-left margin and pencil underlines beneath ``ein Versuch,`` and ``Constructionsaufgabe anfassen zu lehren.``.
+* **Continuity**: Continues *Vorwort des Verfassers* from fol. ``0009`` (p. III); breaks mid-sentence at bottom (``Es liegen``) onto fol. ``0011`` (p. V).

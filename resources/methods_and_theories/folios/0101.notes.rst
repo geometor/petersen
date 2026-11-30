@@ -1,0 +1,6 @@
+Folio 0101 — S. 85 (1879)
+=========================
+
+- **Seitenzahl**: ``85`` (ohne Bogensignatur).
+- **Anschluss**: Setzt ``0100`` (S. 84) mitten im Wort fort (``...ein-`` → ``ander bilden...``); endet mit vollständigem Satz am Schluss von Satz **16**.
+- **Typographie**: Fette Satznummern **15.** und **16.**; kursivierte Lehrsätze und Folgerung; historische Orthographie (*Drehungsverhältniss*, *Grösse*, *Curve*, *Producte*, *multiplicirt*, *lässt*).

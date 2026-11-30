@@ -1,0 +1,6 @@
+Folio 0089 (p. 73) — Philological & Scan Notes
+================================================
+
+- **Printed page & signature**: ``73`` (centered header); no gathering signature; omitted from body transcription.
+- **Orthography & compositor anomalies**: Preserved verbatim from the 1879 print: ``X nnd Y`` (turned-letter typo for ``und`` in Problem **360.**), ``dass heisst`` (``dass`` printed instead of ``das`` in Paragraph **5.**), ``auf einander``, ``Verhältniss``, ``Multiplicirt``, ``reducirt``, ``Construction``. In **362.**, ``f_v`` appears without a following comma.
+- **Continuity**: Opens cleanly with Problem **357.**; breaks mid-sentence at the bottom of Paragraph **5.** (``... die homologen Linien``) onto fol. ``0090`` (p. 74).

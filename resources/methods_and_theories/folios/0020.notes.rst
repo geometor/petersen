@@ -1,0 +1,7 @@
+Folio 0020 (p. 4) — Philological & Scan Notes
+===============================================
+
+- **Printed page**: ``4`` (centered header; omitted from body transcription).
+- **Typography & math**: Preserves italicized rule paragraphs and clauses, notation symbols rendered with ``:math:`` (``ABC``, ``a``, ``b``, ``c``, ``h_a``, ``m_a``, ``w_a``, ``\angle A``, ``r``, ``\rho``, ``\rho_a``, ``\rho_b``, ``\rho_c``, ``ABCD``, ``\angle (a, b)``). Centered horizontal closing rule at the end of *Einleitung.* omitted from body transcription.
+- **Orthography**: Historical 1879 spelling preserved verbatim (*so weit*, *Kapitel*, *Oerter*, *halbirt*, *äusseren*).
+- **Continuity**: Opens completing hyphenated ``ange-`` / ``wandt`` from fol. ``0019`` (p. 3); concludes ``intro`` (*Einleitung.*) at bottom of page.

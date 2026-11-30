@@ -1,0 +1,56 @@
+:folio: 0094
+:page: 78
+:book: Methoden und Theorien (1879)
+:section: ch_03_rotation
+:unit: ch_03_rotation
+:title: S. 78 (fol. 0094) — Anwendungen zur Drehungstheorie (371–375)
+:language: de
+:kind: body
+:status: ok
+
+:math:`X` und :math:`Y` so bestimmen, dass :math:`BX` und :math:`DY` in einem gege-
+benen Verhältniss stehen, und :math:`\angle XAY` einem gegebenen
+Winkel gleich ist.
+
+Wird :math:`BX` hinüber auf :math:`DY` gedreht, so fällt :math:`A` auf einen be-
+kannten Punkt :math:`A_1`, und der Winkel :math:`AYA_1` ist bekannt.
+
+**372.** Ein Viereck :math:`ABCD` so zu legen, dass :math:`B` und :math:`C` auf gegebene
+Punkte, und :math:`A` und :math:`D` auf gegebene Linien fallen, wenn zu-
+gleich :math:`B - C` und das Verhältniss :math:`BA : CD` gegeben ist.
+
+Lässt sich durch eine Umlegung reduciren (**4**).
+
+**373.** Durch den einen Durchschnittspunkt :math:`S` zweier Kreise sollen
+zwei gerade Linien :math:`ASa` und :math:`BSb` (:math:`A` und :math:`B` auf der einen,
+und :math:`a` und :math:`b` auf der anderen Peripherie), welche einen gege-
+benen Winkel einschliessen, so gezogen werden, dass die
+Dreiecke :math:`ASB` und :math:`aSb` gleich gross sind.
+
+Der Durchschnittspunkt der Kreise ist der Drehungspunkt für
+:math:`Aa` und :math:`Bb`, also auch für :math:`AB` und :math:`ab`. Dreht man :math:`AB` hin-
+über auf :math:`ab`, so fällt :math:`S` auf einen bekannten Punkt :math:`S_1`. :math:`ab`
+hat eine bekannte Länge und Abstände von :math:`S` und :math:`S_1`, die
+in einem bekannten Verhältniss stehen.
+
+Eine einfachere Lösung erhält man, wenn man beachtet, dass
+die in :math:`S` auf den beiden Sehnen errichteten Senkrechten die
+Centrale in gleichen Abständen von deren Mitte schneiden.
+
+**374.** Gegeben sind zwei Kreise, auf dem einen ein Punkt :math:`A`, auf
+dem anderen ein Punkt :math:`B`; man soll durch :math:`A` und :math:`B` einen
+Kreis ziehen, welcher die beiden Kreise in :math:`X` und :math:`Y` so
+schneidet, dass die Bogen :math:`AX` und :math:`BY` ähnlich sind.
+
+Man bestimme den Drehungspunkt für die beiden Kreise, :math:`A`
+und :math:`B` als homologe Punkte genommen. Da :math:`AX` und :math:`BY`
+homologe Linien sind, so schneiden sie sich auf dem Kreise
+:math:`ABO`, aber sie schneiden sich auch auf der Potenzlinie der
+beiden gegebenen Kreise.
+
+**375.** Verbindet man die Mitten der Seiten eines Dreiecks, so ent-
+steht ein Dreieck, welches dem gegebenen ähnlich ist; wie
+leicht ersichtlich ist der Drehungswinkel für diese beiden
+Dreiecke :math:`180^\circ` und das Drehungsverhältniss :math:`\frac{1}{2}`. Der Drehungs-
+punkt muss also jede Linie, welche zwei homologe Punkte
+verbindet, in zwei Abschnitte theilen, die in diesem Verhältniss

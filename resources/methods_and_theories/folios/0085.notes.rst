@@ -1,0 +1,7 @@
+Folio 0085 (p. 69) — Philological & Scan Notes
+================================================
+
+- **Printed page & signature**: ``69`` (centered header); no gathering signature; omitted from body transcription.
+- **Orthography**: 1879 spelling ``Projection`` preserved verbatim.
+- **Layout & ornament**: Closes Problem 348, Section 3 (``Drehung um eine Axe``), and Chapter 2; a faint centered horizontal rule appears below the last line on the printed page (omitted from body RST).
+- **Continuity**: Completes Problem 347 from fol. ``0084`` (p. 68) and concludes ``ch_02_transformation/sec_03_axial_reflection`` cleanly at the foot of the page.

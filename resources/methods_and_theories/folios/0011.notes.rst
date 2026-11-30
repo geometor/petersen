@@ -1,0 +1,7 @@
+Folio 0011 (p. V) — Notes
+=========================
+
+* **Printed page**: Unnumbered recto page concluding *Vorwort des Verfassers* (counted as ``V``; followed by blank verso fol. ``0012``).
+* **Typography & orthography**: Historical 1879 spelling preserved verbatim (*grösseren*, *Publicum*, *theils*, *Hülfsmittel*). ``Kopenhagen 1879.`` is set in italic; ``Julius Petersen.`` is set in bold italic (transcribed as ``*Julius Petersen.*``).
+* **Scan condition**: Small ink speck above the ``n`` of ``anderen`` (line 3); not an apostrophe or punctuation mark.
+* **Continuity**: Opens mid-sentence from fol. ``0010`` (p. IV) and concludes *Vorwort des Verfassers* with dateline and author signature.

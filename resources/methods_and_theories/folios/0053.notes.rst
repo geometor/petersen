@@ -1,0 +1,8 @@
+Folio 0053 (p. 37) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``37`` (centered header; omitted from body transcription).
+- **Typography**: Centered bold section rubric ``**Anwendungen.**`` preserved. Cross-reference ``(Fig. S. 35)`` points to fol. ``0051`` (``0051.g1``).
+- **Marginalia**: Faint pencil dash in left margin beside line 2 of Problem 196.
+- **Orthography**: 1879 spellings preserved verbatim (*Vortheil*, *im Allgemeinen*, *mit einander*, *reducirt*).
+- **Continuity**: Opens cleanly at Problem 196 and closes cleanly at the end of Problem 197 before Problem 198 on fol. ``0054`` (p. 38).

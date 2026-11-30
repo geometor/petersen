@@ -1,0 +1,31 @@
+:folio: 0080
+:page: 64
+:book: Methoden und Theorien (1879)
+:section: ch_02_transformation
+:unit: ch_02_transformation/sec_02_replacing
+:title: Seite 64 (Fol. 0080)
+:language: de
+:kind: body
+:status: ok
+
+die Parallelen, so fällt :math:`AB` in eine neue Lage, deren Richtung bekannt ist. Der Winkel zwischen dieser und :math:`AB` bestimmt den Winkel des Rhombus.
+
+**327.** Ein Dreieck mit gegebener Grundlinie zu construiren, dessen Spitze auf einer gegebenen Linie liegt, wenn zugleich die Differenz der Winkel an der Grundlinie gegeben ist.
+
+Man lege das Dreieck um wie in 313 und benutze die Aehnlichkeitsmethode.
+
+**328.** In einem Dreieck ist eine Linie von der Spitze bis an einen gegebenen Punkt der Grundlinie gezogen; man soll auf dieser Linie einen Punkt bestimmen, von dem aus die beiden Abschnitte der Grundlinie unter gleichgrossen Winkeln gesehen werden.
+
+**329.** In einem Dreieck :math:`ABC` ist :math:`AC` in die Abschnitte :math:`AD` und :math:`DC` getheilt; man soll auf der :math:`AB` einen Punkt :math:`X` bestimmen, von dem aus :math:`AD` und :math:`DC` unter gleichen Winkeln gesehen werden.
+
+Man kann den Punkt auf :math:`AB` bestimmen, welcher symmetrisch zu :math:`C` liegt, :math:`DX` als Symmetrieaxe genommen.
+
+**330.** Durch den Eckpunkt :math:`B` eines Dreiecks soll man eine solche Gerade ziehen, dass die auf dieselbe gefällten Senkrechten :math:`AP` und :math:`CQ` zwei Dreiecke :math:`ABP` und :math:`CBQ` abgrenzen, deren Flächeninhalte ein gegebenes Verhältniss haben.
+
+Man bringe :math:`ABP`, indem man zugleich die Grösse verändert, in die Lage :math:`CBP_1`, und zeichne über :math:`BC` als Durchmesser einen Kreis; die Sehne :math:`P_1 Q` hat dann eine bekannte Länge und wird von :math:`BC` nach einem bekannten Verhältniss getheilt.
+
+**331.** Ein Dreieck zu construiren aus :math:`m_a`, :math:`b^2 - c^2` und :math:`\angle (a, m_a)`.
+
+**332.** Ein Viereck aus den vier Seiten so zu construiren, dass die eine Diagonale den einen Winkel des Vierecks halbirt.
+
+**333.** Zwei Kreise mit den Mittelpunkten :math:`A` und :math:`B` sind gegeben; man zeichne einen Kreis, welcher durch :math:`A` und :math:`B` geht und die beiden Kreise beziehungsweise in :math:`X` und :math:`Y` (auf verschiedenen Seiten von :math:`AB`) schneidet, so dass die Summe der Winkel :math:`ABY` und :math:`BAX` einem gegebenen Winkel gleich ist.

@@ -1,0 +1,7 @@
+Folio 0088 (p. 72) — Philological & Scan Notes
+================================================
+
+- **Printed page & signature**: ``72`` (centered header); no gathering signature; omitted from body transcription.
+- **Orthography & compositor anomalies**: Preserved verbatim from the 1879 print: ``zn`` (turned-letter typo for ``zu`` in Problem **354.**), trailing comma at the end of Problem **355.** (``zwischen den Diagonalen,``), ``concentrische``, ``gleichschenkeliges``, ``Parallelogrammes``, ``Verhältniss``.
+- **Typography**: Centered bold rubric ``**Beispiele.**``; bold problem numbers **349.**–**356.**; degree symbol ``60^\circ`` in **349.**.
+- **Continuity**: Completes hyphenated ``ein-`` / ``schliessenden`` and Paragraph **4.** from fol. ``0087`` (p. 71); concludes cleanly at the end of Problem **356.** before fol. ``0089`` (p. 73).

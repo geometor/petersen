@@ -1,0 +1,7 @@
+Folio 0090 (p. 74) — Philological & Scan Notes
+================================================
+
+- **Printed page & signature**: ``74`` (centered header); no gathering signature; omitted from body transcription.
+- **Figure note**: An unextracted archival woodcut diagram for Paragraph **5.** (two circles intersecting at :math:`O` and :math:`P`, with secants :math:`PBA` and :math:`Pba`) appears at top left beside the opening lines; no ``0090.g1`` plate asset is present in the folio directory, so no ``.. picture::`` directive is emitted here.
+- **Orthography & typography**: 1879 spellings preserved verbatim (``Drehungsverhältniss``, ``giebt``, ``Centrale``, ``theilt``, ``Aehnlichkeitspunkte``, ``Hülfe``). Italicized conclusion of Paragraph **5.** and italicized theorem statement of **6.** preserved; ``\triangle ABC \sim \triangle DOC`` and ``\triangle AOD \sim \triangle BOC`` rendered in ``:math:``.
+- **Continuity**: Completes Paragraph **5.** from fol. ``0089`` (p. 73); breaks mid-sentence at the bottom of **6.** (``... der Drehungspunkt für AD``) onto fol. ``0091`` (p. 75).

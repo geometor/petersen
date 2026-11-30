@@ -1,0 +1,8 @@
+Folio 0024 (p. 8) — Philological & Scan Notes
+===============================================
+
+- **Printed page**: ``8`` (centered header; omitted from body transcription).
+- **Plates**: ``0024.g1`` (harmonic division construction with :math:`A`, :math:`C`, :math:`B`, :math:`C_1`, :math:`D`, :math:`E`, :math:`F`) embedded before the opening paragraph; ``0024.g2`` (harmonic pencil with :math:`O`, :math:`A_1`, :math:`A`, :math:`P_1`, :math:`P`, :math:`B_1`, :math:`B`) embedded before the proof of **g.**.
+- **Typography & math**: Bold locus references/labels ``**c**``, ``**f**``, ``**g.**``, ``**b**``, ``**d**``; display proportion via ``.. math::``; triangle symbols rendered via ``\triangle``.
+- **Orthography**: Historical 1879 spelling preserved verbatim (*Construction*, *Verhältniss*, *Hülfe*, *specieller*, *hiergenannte*, *constant*).
+- **Continuity**: Opens cleanly after fol. ``0023`` (p. 7); concludes **g** *Zusatz.* at the bottom of the page before fol. ``0025`` (p. 9).

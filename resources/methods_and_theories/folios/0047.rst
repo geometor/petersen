@@ -1,0 +1,33 @@
+:folio: 0047
+:page: 31
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_03_similitude
+:title: Seite 31 (Fol. 0047)
+:language: de
+:kind: body
+:status: ok
+
+Sehne :math:`BC` gegeben. Man soll eine Sehne :math:`AD` ziehen, welche :math:`BC` in :math:`E` so schneidet, dass :math:`DE` und :math:`DC` in einem gegebenen Verhältniss stehen.
+
+Man kennt die Form des Dreiecks :math:`CED` und zeichnet ein diesem ähnliches Dreieck, indem man :math:`C` als Aehnlichkeitspunkt nimmt.
+
+**164.** In einem Kreise sind zwei Radien gegeben; man ziehe eine Sehne, welche von diesen in drei gleiche Theile getheilt wird.
+
+**165.** In ein Viereck einen Rhombus zu beschreiben, dessen Seiten den Diagonalen des Vierecks parallel sind.
+
+**166.** Ein Dreieck :math:`XYZ` soll in ein gegebenes Dreieck beschrieben werden; man kennt die Richtung von :math:`YZ`, den Punkt von :math:`BC`, auf welchen :math:`X` fallen soll und das Verhältniss :math:`XY : XZ`.
+
+Man betrachte :math:`BC` als nicht vorhanden (aber nicht die Linie von :math:`A` durch den auf :math:`BC` gegebenen Punkt) und nehme :math:`A` als Aehnlichkeitspunkt.
+
+**167.** Eine Linie mit gegebener Richtung zu ziehen, welche das eine Paar gegenüberliegender Seiten eines Vierecks nach gleichem Verhältniss theilt (154).
+
+**168.** In einem Dreieck soll eine Linie parallel der einen Seite so gezogen werden, dass sie die mittlere Proportionale zwischen den Stücken ist, in welche sie eine von den anderen Seiten theilt.
+
+**169.** Gegeben sind ein Punkt :math:`B` und zwei Parallelen, die eine durch :math:`A`. Durch :math:`A` und :math:`B` sollen zwei neue Parallelen gezogen werden, welche in Verbindung mit den gegebenen 1) einen Rhombus bilden; 2) ein Parallelogramm mit gegebenem Umfang; 3) ein Parallelogramm mit gegebenem Verhältniss der Seiten.
+
+**170.** In ein Dreieck einen Rhombus zu beschreiben, dessen einer Winkel mit einem Winkel des Dreiecks zusammenfällt.
+
+**171.** In einen Kreis ein gleichschenkeliges Dreieck zu beschreiben, wenn die Summe aus Höhe und Grundlinie gegeben ist.
+
+Man nehme :math:`\triangle ABC` als das verlangte an und führe die gegebene Summe in die Figur ein, indem man die Höhe :math:`BD` bis :math:`E` verlängert; dann muss :math:`DE = 2 AD` sein, so dass die

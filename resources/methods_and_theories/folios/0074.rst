@@ -1,0 +1,37 @@
+:folio: 0074
+:page: 58
+:book: Methoden und Theorien (1879)
+:section: ch_02_transformation
+:unit: ch_02_transformation/sec_01_parallel_translation
+:title: Seite 58 (Fol. 0074)
+:language: de
+:kind: body
+:status: ok
+
+:math:`N` und ein Punkt :math:`P`; man soll durch :math:`P` eine Gerade ziehen, welche die gegebenen beziehungsweise in den Punkten :math:`A`, :math:`B` und :math:`C` so schneidet, dass :math:`AB` und :math:`CP` in einem gegebenen Verhältniss stehen.
+
+Man verschiebe :math:`AB` und :math:`CP` in die Lagen :math:`A_1Q` und :math:`QP_1`, wo :math:`Q` den Durchschnittspunkt zwischen :math:`M` und :math:`N` bedeutet, und bestimme :math:`P_1`.
+
+**295.** In einem Dreieck :math:`AXBYC` soll die :math:`XY` in gegebener Richtung so gezogen werden, dass :math:`AX` und :math:`YC` eine gegebene Summe haben.
+
+**296.** Ein Trapez aus den Diagonalen und den nicht parallelen Seiten zu construiren (142).
+
+**297.** Man löse die Aufgaben in 169, wenn :math:`A` ein beliebiger Punkt ist.
+
+**298.** Ein Viereck zu construiren aus den Diagonalen, zwei gegenüberliegenden Seiten und dem Winkel zwischen diesen.
+
+**299.** Ein Viereck zu construiren aus der Linie, welche die Mitten von zwei gegenüberliegenden Seiten verbindet, den Diagonalen, dem Verhältnisse von zwei gegenüberliegenden Seiten und der Summe der Quadrate der beiden anderen.
+
+Das gewöhnliche Parallelogramm lässt sich construiren, da man die Seiten und eine Diagonale kennt.
+
+**300.** Ein Viereck zu construiren aus den vier Seiten und der Linie, welche die Mitten der Diagonalen verbindet.
+
+Analog der vorhergehenden oder 261.
+
+**301.** Ein Dreieck zu construiren aus zwei Medianen und dem Winkel zwischen der dritten Mediane und der zugehörigen Seite.
+
+**302.** Ein Trapez zu construiren aus den parallelen Seiten und den Diagonalen.
+
+**303.** In einen gegebenen Kreis ein Trapez zu beschreiben, von dem die Höhe und die Differenz der parallelen Seiten gegeben ist.
+
+**304.** Ein Viereck zu construiren aus zwei gegenüberliegenden Seiten, der Linie, welche die beiden anderen gegenüberliegen Seiten nach einem gegebenen Verhältniss theilt, dem Winkel zwischen diesen und ihrem Verhältniss.

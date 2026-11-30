@@ -1,0 +1,31 @@
+:folio: 0039
+:page: 23
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_02_multiplication
+:title: Seite 23 (Fol. 0039)
+:language: de
+:kind: body
+:status: ok
+
+liegend betrachtet werden. Die beiden Aehnlichkeitspunkte heissen dann der äussere und der innere Aehnlichkeitspunkt der beiden Kreise.
+
+Mit Hülfe des hier gesagten kann man eine allgemeine Aufgabe lösen, welche eine sehr häufige Anwendung findet:
+
+*Durch einen Punkt* :math:`P` *eine Gerade zu ziehen, welche zwei gegebene Curven* :math:`K` *und* :math:`K'` *in den Punkten* :math:`A` *und* :math:`a` *so schneidet, dass* :math:`PA` *und* :math:`Pa` *in einem gegebenen Verhältniss* :math:`m : n` *stehen.*
+
+Man betrachtet nämlich den gegebenen Punkt als Aehnlichkeitspunkt und zeichnet eine Curve :math:`k`, ähnlich liegend gegen :math:`K` und in dem Verhältniss :math:`n : m`; diese wird dann :math:`K'` in dem gesuchten Punkte schneiden. Die Anzahl der Lösungen ist gleich der Anzahl von Durchschnittspunkten zwischen :math:`K'` und :math:`k`. Die Aufgabe lässt sich immer mit Zirkel und Lineal lösen, sobald die gegebenen Curven aus geraden Linien und Kreisbogen zusammengesetzt sind.
+
+Soll der gegebenen Punkt auf derselben Seite von :math:`A` und :math:`a` liegen (:math:`m : n` positiv), so zeichnet man :math:`k` direct ähnlich liegend gegen :math:`K`, soll er dagegen zwischen :math:`A` und :math:`a` liegen (:math:`m : n` negativ), so zeichnet man :math:`k` umgekehrt ähnlich liegend gegen :math:`K`.
+
+Eine Curve in ähnlicher Lage gegen eine gegebene im Verhältniss :math:`m : n` zu zeichnen, nenne ich der Kürze wegen: dieselbe mit Beziehung auf den Aehnlichkeitspunkt mit :math:`\pm \frac{m}{n}` zu multipliciren, nämlich :math:`+` oder :math:`-`, je nachdem die ähnliche Lage direct oder umgekehrt ist.
+
+Soll eine gerade Linie multiplicirt werden, so bleibt die Richtung unverändert, und man hat also nur nöthig einen ihrer Punkte zu multipliciren.
+
+Soll ein Kreis multiplicirt werden, so muss man Mittelpunkt und Radius oder Mittelpunkt und einen Punkt der Peripherie multipliciren.
+
+**Beispiele.**
+
+**117.** Durch einen gegebenen Punkt :math:`O` eine Gerade zu ziehen, welche zwei gegebene gerade Linien so schneidet, dass die Abstände der Durchschnittspunkte von :math:`O` sich wie :math:`m : n` verhalten.
+
+Man nehme :math:`O` als Aehnlichkeitspunkt, multiplicire die eine

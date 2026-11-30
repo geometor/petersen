@@ -1,0 +1,29 @@
+:folio: 0053
+:page: 37
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_04_inversion
+:title: Seite 37 (Fol. 0053)
+:language: de
+:kind: body
+:status: ok
+
+**196.** Ein Dreieck zu construiren aus :math:`a`, :math:`A` und :math:`BD \cdot BA`, wo :math:`D` der Fusspunkt von :math:`h_c` ist.
+
+Oft wendet man mit Vortheil Inversion an, wenn man eine Construction ausführen oder einen Beweis führen soll, da die inverse Figur oft einfacher ist als die gegebene; namentlich sind hier folgende Verbindungen zwischen zwei inversen Figuren zu merken:
+
+a) *Falls zwei Curven sich in* :math:`A` *schneiden oder berühren, werden die inversen Curven sich in dem* :math:`A` *correspondirenden Punkte* :math:`A_1` *schneiden oder berühren.*
+
+Liegt nämlich :math:`A` auf beiden Curven, so muss :math:`A_1` auf beiden inversen Curven liegen, und fallen zwei Durchschnittspunkte in :math:`A` zusammen, so müssen die entsprechenden in :math:`A_1` zusammenfallen.
+
+Fällt :math:`A` auf das Inversionscentrum so gilt der Satz nicht, indem dieser Punkt im Allgemeinen nicht einem Punkt, sondern der unendlich fernen Geraden entspricht.
+
+b) *Schneiden zwei Curven sich in* :math:`A` *unter einem gewissen Winkel (dem Winkel zwischen den Tangenten), so werden die inversen Curven sich in* :math:`A_1` *unter demselben Winkel schneiden, (mit entgegengesetztem Vorzeichen, sobald man den Winkel von einer bestimmten der beiden Curven bis zur anderen misst).*
+
+Man sieht leicht (Fig. S. 35), dass der Satz gilt, sobald die eine Curve ein Kreis und die andere eine Gerade durch das Inversionscentrum ist. Derselbe gilt dann auch für zwei beliebige Kreise, denn eine gerade Linie von :math:`A` nach dem Inversionscentrum geht durch :math:`A_1`. Hierdurch zeigt man dann wieder leicht, dass der Satz für zwei beliebige Curven gilt, denn diese bilden in :math:`A` denselben Winkel mit einander wie zwei beliebige Kreise, von denen jeder eine der beiden Curven in :math:`A` berührt.
+
+**Anwendungen.**
+
+**197.** Einen Kreis zu construiren, der durch einen gegebenen Punkt :math:`P` geht und zwei gegebene Kreise berührt.
+
+Durch Inversion mit :math:`P` als Inversionscentrum wird die Aufgabe darauf reducirt, an zwei gegebene Kreise die gemeinschaftlichen Tangenten zu ziehen. Die Inversionspotenz kann so gewählt werden, dass der eine gegebene Kreis nicht verändert wird.

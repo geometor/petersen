@@ -1,0 +1,8 @@
+Folio 0057 (p. 41) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``41`` (centered header; omitted from body transcription).
+- **Orthography & scan observations**:
+  - 1879 spellings preserved (*einschliessen*, *Parallelogrammes*, *Verhältniss*, *getheilt*).
+  - Minor ink smudge over the ``n`` of ``Winkel`` in line 2; tiny margin specks on the left edge near Problems 212 and 215.
+- **Continuity**: Completes the hyphenated word from fol. ``0056`` (``ab-`` → ``geschnitten``) in Problem 209 and closes cleanly at the end of Problem 216 before Problem 217 on fol. ``0058`` (p. 42).

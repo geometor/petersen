@@ -1,7 +1,7 @@
 :layout: book
 :order: 2
 :folio: 0076
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_02_transformation-sec_02_replacing:
 .. _petersen-ch_02_transformation-sec_02_replacing-en:
@@ -28,8 +28,24 @@ B. Replacing (pp. 60–64, Problems 309–335)
 2. **To introduce given sums or differences of angles/sides** (*Problem 313, p. 57*): Construct :math:`\triangle ABC` from :math:`a, b`, and :math:`A - B` by replacing :math:`\triangle ABC` with :math:`A` and :math:`B` interchanged.
 3. **To make equal or proportional unknown lines cover each other** (*Problem 316, p. 57*): *Construct an inscribable (cyclic) quadrilateral* :math:`ABCD` *whose four sides* :math:`a, b, c, d` *are given* — scale :math:`\triangle ABC` by :math:`d : a` and flip it into position :math:`ADC_1`; because :math:`\angle B + \angle D = 180^\circ`, :math:`DC` and :math:`DC_1` become collinear, eliminating the unknown circumcircle and yielding :math:`\triangle CAC_1` directly via Locus **f**!
 
+.. folio:: 0077
+   :page: 61
+
+.. folio:: 0078
+   :page: 62
+
+.. folio:: 0079
+   :page: 63
+
+.. folio:: 0080
+   :page: 64
+
+.. folio:: 0081
+   :page: 65
+
 .. toctree::
    :hidden:
 
+   de
    summary
    notes

@@ -1,0 +1,57 @@
+:folio: 0033
+:page: 17
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_01_loci_of_points
+:title: Seite 17 (Fol. 0033)
+:language: de
+:kind: body
+:status: ok
+
+**57.** Ein einbeschriebenes Viereck :math:`ABCD` zu construiren aus :math:`\angle A`, :math:`\angle ABD`, :math:`AC` und :math:`BD`.
+
+Man zeichne :math:`\triangle ABD`; dadurch wird der umbeschriebene Kreis bestimmt, und man erhält nun :math:`C` durch **a**.
+
+**58.** Ein Parallelogramm aus :math:`AB`, :math:`AC` und :math:`AD` zu construiren.
+
+**59.** Ein Dreieck zu construiren aus :math:`A`, :math:`h_a` und :math:`w_a`.
+
+Das Dreieck, dessen Seiten :math:`h_a` und :math:`w_a` sind, lässt sich sofort construiren.
+
+**60.** Ein Dreieck zu construiren aus :math:`h_a`, :math:`m_a` und :math:`r`.
+
+Man zeichne das Dreieck, dessen Seiten :math:`h_a` und :math:`m_a` sind, und bestimme darauf den Mittelpunkt des umbeschriebenen Kreises durch **a** und **c**.
+
+**61.** Ein Dreieck aus :math:`a`, :math:`r` und :math:`h_b` zu construiren.
+
+Man construire das Dreieck, dessen Seiten :math:`a` und :math:`h_b` sind, und bestimme darauf den Mittelpunkt des umbeschriebenen Kreises durch **a**.
+
+**62.** Man construire ein Dreieck aus :math:`B`, :math:`a` und :math:`\rho`.
+
+**63.** Zeichne ein Dreieck aus :math:`a`, :math:`b + c` und :math:`h_b`.
+
+**64.** Ein Parallelogramm aus der einen Seite und den beiden Diagonalen zu construiren.
+
+**65.** Ein Dreieck aus :math:`h_a` und :math:`m_a` zu construiren, wenn zugleich :math:`a = 2b`.
+
+**66.** Ein Viereck zu construiren aus :math:`AC`, :math:`\angle CAB`, :math:`\angle ACD`, :math:`CD` und :math:`DB`.
+
+Man zeichne :math:`\triangle ADC` und bestimme darauf :math:`B`.
+
+**67.** Man soll durch einen gegebenen Punkt eine Gerade ziehen, welche zwei Seiten eines gegebenen Dreiecks so schneidet, dass die Durchschnittspunkte mit den Endpunkten der dritten Seite auf derselben Kreisperipherie liegen.
+
+Ein Dreieck zu construiren aus
+
+**68.** :math:`a`, :math:`h_b` und :math:`m_a`.
+
+**69.** :math:`h_a`, :math:`m_a` und :math:`b`.
+
+**70.** :math:`h_a`, :math:`h_b` und :math:`B`.
+
+**71.** :math:`h_a`, :math:`m_a` und :math:`a : b`.
+
+**72.** :math:`h_a`, :math:`B` und :math:`C`.
+
+**73.** Ein Dreieck zu construiren aus :math:`a`, :math:`A` und :math:`b + c`.
+
+Man führe :math:`b + c` in die Figur ein, indem man :math:`AC` über :math:`A` hinaus um ein Stück :math:`AD = c` verlängert, und verbinde dann

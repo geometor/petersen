@@ -1,0 +1,31 @@
+:folio: 0048
+:page: 32
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_03_similitude
+:title: Seite 32 (Fol. 0048)
+:language: de
+:kind: body
+:status: ok
+
+Form von :math:`\triangle ADE` bekannt ist; die Aufgabe ist dann leicht gelöst, wenn man :math:`E` als Aehnlichkeitspunkt nimmt.
+
+**172.** In ein Dreieck ein Rechteck mit gegebenem Umfang zu beschreiben.
+
+Man führe den halben Umfang in die Figur ein.
+
+**173.** In ein Dreieck ein anderes zu beschreiben, dessen einer Eckpunkt :math:`A` auf einen gegebenen Punkt der einen Seite fällt; ferner ist :math:`\angle A` gegeben, und die diesem Winkel gegenüberliegende Seite soll einer gegebenen Geraden parallel sein.
+
+**174.** In ein Dreieck ein Parallelogramm zu beschreiben, dessen Seiten in einem gegebenen Verhältniss stehen. Die eine Seite soll auf :math:`BC` fallen und zwar der eine Endpunkt auf einen gegebenen Punkt.
+
+**175.** Man soll auf der einen Seite eines gegebenen Dreiecks einen solchen Punkt bestimmen, dass die von ihm aus in gegebener Richtung bis an die beiden anderen Seiten gezogenen Geraden eine gegebene Summe haben.
+
+**176.** Gegeben sind ein Punkt :math:`B` und zwei Parallelen :math:`AX` und :math:`CY`. Man soll durch :math:`B` eine Gerade ziehen, welche die beiden Parallelen in zwei Punkten :math:`X` und :math:`Y` so schneidet, dass :math:`AX` und :math:`AY` in einem gegebenen Verhältniss stehen.
+
+Man betrachte :math:`B` als nicht vorhanden, wähle auf :math:`AX` den Punkt :math:`X_1` beliebig statt :math:`X`, und bestimme den :math:`Y` entsprechenden Punkt :math:`Y_1` auf :math:`AY`.
+
+**177.** Gegeben sind ein Winkel und ein Punkt. Man soll durch letzteren eine Gerade :math:`XY` ziehen, welche die Schenkel des Winkels in :math:`X` und :math:`Y` so schneidet, dass der Abstand des Scheitelpunkts des Winkels von :math:`XY` in einem gegebenen Verhältniss zu der :math:`XZ` steht, welche eine gegebene Richtung hat und :math:`X` mit einem Punkte :math:`Z` auf dem anderen Schenkel des Winkels verbindet.
+
+Man nehme :math:`P` fort und wähle auf :math:`AX` den Punkt :math:`X_1` beliebig statt :math:`X`.
+
+**178.** In einem Dreieck :math:`ABC` eine Linie mit gegebener Richtung zu ziehen, welche :math:`AB` in :math:`X`, :math:`BC` in :math:`Y` so schneidet, dass :math:`AX` und :math:`CY` in einem gegebenen Verhältniss stehen.

@@ -1,0 +1,7 @@
+Folio 0038 (p. 22) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``22`` (centered header; omitted from body transcription).
+- **Unit break**: Closes ``ch_01_loci/sec_01_loci_of_points`` after the conclusion of Problem 116 and opens ``ch_01_loci/sec_02_multiplication`` via ``.. unit-break::`` right before ``Multiplication von Curven.``.
+- **Archival plate**: Woodcut diagram ``0038.g1`` (homothetic curves ``K`` and ``k`` from centre ``P`` with rays ``PA``, ``PA_1``, ``PA_2``, ``PA_3``) placed immediately after the section heading alongside the italicized definition.
+- **Continuity**: Completes Problem 116 from fol. ``0037`` (p. 21) and breaks mid-sentence at the bottom (``... als direct und umgekehrt ähnlich``) onto fol. ``0039`` (p. 23).

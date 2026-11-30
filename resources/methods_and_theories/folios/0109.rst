@@ -1,0 +1,53 @@
+:folio: 0109
+:page: 93
+:book: Methoden und Theorien (1879)
+:section: ch_03_rotation
+:unit: ch_03_rotation
+:title: S. 93 (fol. 0109) — Aufgaben 392–396
+:language: de
+:kind: body
+:status: ok
+
+welche :math:`a` fällt, in zwei Punkten schneiden, nämlich in :math:`a` und
+einem anderen Punkte :math:`d`. Man kennt nun alle Seiten des
+Dreiecks :math:`dbc`.
+
+**393.** Man soll drei Kreise zeichnen, wenn der Punkt gegeben ist,
+von dem aus die Kreise gleich gross erscheinen, ein Punkt
+auf jeder Kreisperipherie, das Verhältniss zwischen den Radien
+der Kreise und die Winkel, unter denen die Centralen von
+dem gegebenen Punkte aus gesehen werden.
+
+Man kennt den gemeinschaftlichen Drehungspunkt der drei
+Kreise, ihre Drehungsverhältnisse und Drehungswinkel. Des-
+halb kann man die zwei gegebenen Punkte auf denselben Kreis
+hinüberdrehen, auf dem der dritte liegt, und dann kennt man
+drei Punkte dieses Kreises.
+
+**394.** Gegeben sind zwei Kreise, welche sich in :math:`A` und :math:`B` schneiden
+sowie zwei Punkte :math:`P` und :math:`R`; man soll in jedem der Kreise
+eine Sehne so ziehen, dass jede von diesen Sehnen durch
+einen der gegebenen Punkte geht, und dass die beiden Linien,
+welche die Endpunkte der Sehnen verbinden, durch :math:`A` gehen.
+
+Betrachtet man die beiden Sehnen als ähnliche Figuren, so
+wird :math:`B` der Drehungspunkt für diese und für die Kreise.
+Man kennt den Drehungswinkel und das Drehungsverhältniss
+und kann also den einen der gegebenen Punkte auf die Sehne
+hinüber drehen, welche den anderen Punkt enthält; nun
+kennt man zwei Punkte dieser Sehne.
+
+**395.** :math:`X` ist der Drehungspunkt für :math:`AB` und :math:`CY`, wo :math:`A`, :math:`B` und :math:`C`
+gegebene Punkte sind; was für eine Curve beschreibt :math:`X`, wenn
+:math:`Y` eine gegebene Curve durchläuft?
+
+Man bringe das Dreieck :math:`BAX` durch Parallelverschiebung in
+die Lage :math:`B_1 C X_1`. Die ähnlichen Dreiecke :math:`B_1 C X_1` und :math:`YCX`
+zeigen dann, dass :math:`B_1 Y` und :math:`CX_1` ein constantes Product
+haben und sich in entgegengesetzten Richtungen mit gleicher
+Winkelgeschwindigkeit drehen. :math:`X` und :math:`Y` beschreiben deshalb
+inverse Curven.
+
+**396.** Ein Feldmesser kann drei Punkte :math:`A`, :math:`B` und :math:`C` auf dem
+Felde sehen; die entsprechenden Punkte :math:`a`, :math:`b` und :math:`c` sind auf
+dem Messtisch abgetragen. Er soll den Punkt auf dem Mess-

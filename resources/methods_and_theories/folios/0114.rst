@@ -1,0 +1,51 @@
+:folio: 0114
+:page: 98
+:book: Methoden und Theorien (1879)
+:section: appendix/sec_02_circle_systems
+:unit: appendix/sec_02_circle_systems
+:title: S. 98 (fol. 0114) — Systeme von Kreisen (10)
+:language: de
+:kind: body
+:status: ok
+
+wird :math:`OF` ihre gemeinsame Potenzlinie, und sie haben also noch
+einen gemeinschaftlichen, auf der :math:`OF` belegenen, Durchschnittspunkt.
+Da die drei Kreise auf solche Art zwei Punkte gemeinsam haben,
+müssen ihre Mittelpunkte auf einer Geraden liegen. Da :math:`ACF` und
+:math:`BDF` durch die Berührungspunkte gehen, schneidet jeder von ihnen
+die gemeinschaftliche Tangente und die Tangente in :math:`F` unter gleichen
+Winkeln, und ihre Mittelpunkte liegen deshalb auf einer Linie,
+welche den Winkel zwischen den beiden Tangenten halbirt. Da
+nun der Kreis :math:`EF` seinen Mittelpunkt auf derselben Linie hat, muss
+er auch die gemeinschaftliche Tangente und die Tangente in :math:`F` oder
+den Kreis :math:`S` unter gleichen Winkeln schneiden.
+
+.. unit-break:: appendix/sec_02_circle_systems
+
+Systeme von Kreisen.
+--------------------
+
+Von den Bedingungen, durch welche ein Kreis bestimmt werden
+kann, sind besonders zu bemerken, 1) dass der Kreis durch einen
+gegebenen Punkt gehen soll, 2) dass er eine gegebene gerade Linie
+berühren soll und 3) dass er einen gegebenen Kreis berühren soll.
+Wählt man die drei Bedingungen, welche einen Kreis bestimmen,
+unter diesen aus, so erhält man eine Gruppe von Aufgaben, welche
+indessen, mit Ausnahme von vieren, in dem vorhergehenden gelöst
+worden sind. Bevor nun aber an die Auflösung dieser und einiger
+anderer damit verwandter Aufgaben gegangen wird, sollen zwei Sätze
+angeführt werden, welche Anwendung finden werden.
+
+**10.** *Berührt ein Kreis zwei andere Kreise in* :math:`A` *und* :math:`B`, *so
+geht die Linie* :math:`AB` *durch einen der Aehnlichkeitspunkte der beiden
+Kreise.*
+
+:math:`AB` möge den Kreis durch :math:`B` zum zweiten Male in :math:`b` schnei-
+den. Man sieht dann leicht, dass der Radius nach :math:`b` parallel dem
+in dem anderen Kreise nach :math:`A` gezogenen Radius ist. :math:`A` und :math:`b`
+sind deshalb homologe Punkte in den beiden ähnlichliegenden
+Kreisen, und :math:`Ab` geht deshalb durch den Aehnlichkeitspunkt.
+
+Berührt der Kreis die beiden Kreise gleichartig, dass heisst so,
+dass er beide ausschliessend oder einschliessend berührt, so geht
+die Linie durch den äusseren Aehnlichkeitspunkt; berührt dagegen

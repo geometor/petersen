@@ -1,0 +1,53 @@
+:folio: 0101
+:page: 85
+:book: Methoden und Theorien (1879)
+:section: ch_03_rotation
+:unit: ch_03_rotation
+:title: S. 85 (fol. 0101) — Drehungstheorie (15–16)
+:language: de
+:kind: body
+:status: ok
+
+ander bilden, werden nämlich die Kreise in den homologen Punkten
+berühren. (Zwei Auflösungen).
+
+**15.** *Eine Drehung um einen gegebenen Punkt kann immer
+durch eine Drehung um einen beliebigen Punkt und eine Parallel-
+verschiebung ersetzt werden*, wobei das Drehungsverhältniss und der
+Drehungswinkel unverändert bleiben, und die Parallelverschiebung
+nur von diesen Grössen und der Lage des Drehungspunktes ab-
+hängig wird.
+
+Da das Drehungsverhältniss unverändert beibehalten ist, erhält
+nämlich die Figur durch die neue Drehung die richtige Grösse, und
+da der Drehungswinkel unverändert beibehalten ist, werden die
+Linien der Figur in die richtigen Richtungen fallen. Die Parallel-
+verschiebung wird also der Grösse und Richtung nach durch die
+Linie bestimmt, welche die beiden Lagen verbindet, in welche irgend
+ein beliebiger Punkt der Curve durch die beiden Drehungen gelangt.
+
+Nun sei :math:`O` der gegebene Drehungspunkt, :math:`O_1` der neue. Durch
+die Drehung um :math:`O` wird der Punkt :math:`O_1`, den man als zu der gege-
+benen Curve gehörig betrachten kann, auf einen neuen Punkt :math:`O_2`
+kommen, während er bei der Drehung um :math:`O_1` liegen bleibt. Die
+Linie :math:`O_1 O_2` bestimmt also die Parallelverschiebung. *Die Parallel-
+verschiebung wird also durch die Linie bestimmt, welche der neue
+Drehungspunkt durchläuft, wenn man ihn um den gegebenen Dre-
+hungspunkt dreht.*
+
+Umgekehrt kann eine Parallelverschiebung und eine Drehung
+immer durch eine Drehung um einen neuen Punkt ersetzt werden,
+welcher sich nach obiger Auseinandersetzung leicht bestimmen
+lässt.
+
+**16.** *Die Reihenfolge, in der zwei auf einander folgende Dre-
+hungen vorgenommen werden sollen, kann umgekehrt werden, wenn
+man eine Parallelverschiebung hinzufügt.*
+
+Denn welche Reihenfolge man auch wählen möge, jede Linie des
+Systems wird um einen Winkel gedreht, welcher gleich der Summe
+der gegebenen Drehungswinkel ist, und wird mit dem Producte der
+gegebenen Drehungsverhältnisse multiplicirt. Die beiden erhaltenen
+Figuren müssen deshalb dieselbe Grösse, und ihre homologen Seiten
+dieselbe Richtung bekommen; eine Parallelverschiebung kann des-
+halb die eine zur Deckung mit der anderen bringen.

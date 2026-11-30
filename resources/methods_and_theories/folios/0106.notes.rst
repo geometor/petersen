@@ -1,0 +1,6 @@
+Folio 0106 — S. 90 (1879)
+=========================
+
+- **Seitenzahl**: ``90`` (ohne Bogensignatur).
+- **Anschluss**: Schließt den Satz von Aufgabe **382** aus ``0105`` ab und endet vollständig mit Aufgabe **385**.
+- **Typographie**: Aufgabennummern **383.**–**385.**; historische Orthographie (*Verhältniss*, *congruent*, *Curven*, *multiplicire*, *Grösse*, *ausser*, *Fusspunkte*); Verweis ``(analog 378)`` recte.

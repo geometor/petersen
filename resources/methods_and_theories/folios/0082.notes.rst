@@ -1,0 +1,6 @@
+Folio 0082 (p. 66) — Philological & Scan Notes
+================================================
+
+- **Printed page & signature**: ``66`` (centered header); no gathering signature; omitted from body transcription.
+- **Orthography & typography**: 1879 spellings preserved verbatim (``Gesammtweg``, ``reducirt``, ``aneinanderstossende``, ``stossen``). In Problem 339, ``eines n ecks`` is printed with an italic ``n`` separated by a space from ``ecks`` without a hyphen. Emphasis on *auf dem kürzesten Wege* preserved.
+- **Continuity**: Continues the *Anmerkung* to Problem 338 from fol. ``0081`` (p. 65); breaks mid-sentence in the solution to Problem 340 (``... dass es der Fall wäre. Die``) onto fol. ``0083`` (p. 67).

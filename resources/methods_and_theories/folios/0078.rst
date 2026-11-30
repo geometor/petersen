@@ -1,0 +1,29 @@
+:folio: 0078
+:page: 62
+:book: Methoden und Theorien (1879)
+:section: ch_02_transformation
+:unit: ch_02_transformation/sec_02_replacing
+:title: Seite 62 (Fol. 0078)
+:language: de
+:kind: body
+:status: ok
+
+:math:`AC` und :math:`\alpha` von :math:`BC`. Dreht man den Punkt :math:`A` um :math:`\gamma`, und darauf um :math:`\alpha` und :math:`\beta`, so muss er wieder auf :math:`A` fallen, während ein beliebiger Punkt der Kreisperipherie, welcher in einer gewissen Entfernung von :math:`A` liegt, durch die gleiche Operation wieder in dieselbe Entfernung von :math:`A` kommen wird, aber nach der entgegengesetzten Seite. :math:`A` lässt sich also bestimmen indem man von einem beliebigen Punkt ausgeht, da :math:`A` in der Mitte zwischen den beiden Lagen dieses Punktes liegen muss. Die Aufgabe lässt sich auf ein :math:`n`\ eck ausdehnen; man sieht leicht, dass sie unbestimmt oder unmöglich wird für ein gerades :math:`n`, aber bestimmt für ein ungerades :math:`n`.
+
+**318.** Gegeben ist eine Gerade und darauf ein Punkt :math:`A`; man ziehe von dem Mittelpunkte :math:`O` eines gegebenen Kreises eine Gerade, welche die Peripherie in :math:`Y` und die gegebene Gerade in :math:`X` so schneidet, dass :math:`XY` und :math:`XA` in einem gegebenen Verhältniss stehen.
+
+Bringt man :math:`XY` (wachsend) zur Deckung mit :math:`XA`, so fällt :math:`O` auf einen bekannten Punkt :math:`O_1`, und :math:`AY` ist der :math:`O_1 O` parallel.
+
+**319.** Ein Viereck :math:`ABCD` zu construiren aus :math:`AB`, :math:`AD`, :math:`\angle B`, :math:`\angle D` und dem Verhältniss :math:`BC : CD`.
+
+Man benutze dieselbe Umlegung wie bei 316.
+
+4) *Eine symmetrische Figur hervorzubringen, so dass ein gesuchter Punkt auf der Symmetrieaxe liegt.*
+
+**320.** Auf einer gegebenen Geraden einen Punkt zu bestimmen, welcher gleiche Abstände von einem gegebenen Punkte derselben Geraden und von einer anderen gegebenen geraden Linie hat.
+
+Man errichte eine Senkrechte in dem gegebenen Punkte und halbire den Winkel zwischen dieser und der anderen gegebenen Geraden.
+
+**321.** Einen Kreis zu construiren, welcher eine gegebene Gerade in einem gegebenen Punkte berührt und einen gegebenen Kreis unter einem gegebenen Winkel schneidet.
+
+Legt man den gegebenen Kreis so um, dass er die gegebene Gerade in dem gegebenen Punkte unter dem gegebenen

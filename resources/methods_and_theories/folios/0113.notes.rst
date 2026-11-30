@@ -1,0 +1,6 @@
+Folio 0113 — S. 97 (1879)
+=========================
+
+- **Seitenzahl & Signatur**: ``97``; Bogensignatur ``7`` unten rechts (nicht in die Transkription übernommen); schwach erkennbarer Bibliotheksstempel ``BAYERISCHE STAATS-BIBLIOTHEK MÜNCHEN`` am unteren Rand.
+- **Anschluss**: Beginnt neu mit Satz **6.**; bricht am Seitenende mitten im Satz ab (``gemeinsam haben,`` → ``0114`` ``wird OF ihre gemeinsame Potenzlinie...``).
+- **Typographie & Textkritik**: Fette Satznummern **6.**–**9.** sowie fette Verweise **4**, **1**, **7** (mit Komma nach ``(**7**),``); Verweis ``(198)`` recte; in Z. 24 ist ``inE`` im Druck ohne Wortabstand gesetzt (hier ``in :math:`E```).

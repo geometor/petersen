@@ -1,0 +1,43 @@
+:folio: 0030
+:page: 14
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_01_loci_of_points
+:title: Seite 14 (Fol. 0030)
+:language: de
+:kind: body
+:status: ok
+
+Seiten so zu beschreiben, dass der eine Eckpunkt auf einen gegebenen Punkt fällt. **(a).**
+
+**34.** Einen Kreis zu construiren, der drei gegebene gleich grosse Kreise umschliessend berührt. (1).
+
+**35.** Ein Dreieck zu construiren aus :math:`a`, :math:`h_b` und :math:`h_c`. (**e** und **a**).
+
+**36.** Einen Punkt zu bestimmen, dessen Abstand von dem Scheitelpunkt eines gegebenen Winkels gleich einer gegebenen Strecke, und dessen Abstände von den Schenkeln des Winkels in einem gegebenen Verhältniss stehen. (**a** und **g**).
+
+Ein Dreieck zu construiren aus
+
+**37.** :math:`a`, :math:`A` und :math:`b^2 - c^2`. (**e** und **h**).
+
+**38.** :math:`a`, :math:`h_a` und :math:`b^2 + c^2`. (**b** und **i**).
+
+**39.** Für die Construction eines rechtwinkeligen Dreiecks sind gegeben: Die Höhe auf der Hypotenuse, zwei Punkte der Hypotenuse und ein Punkt von jeder der Katheten. (**b** und **e**).
+
+**40.** Um ein gleichseitiges Dreieck ein Quadrat zu beschreiben, so dass die beiden Figuren einen Eckpunkt gemeinsam haben.
+
+Man suche den gegenüberliegenden Eckpunkt des Quadrats zu bestimmen. (**e** und **c**).
+
+**41.** Ein Dreieck zu construiren aus :math:`a`, :math:`A` und :math:`\rho`. (**e**, Zus. 2).
+
+**42.** Eine gegebene Gerade in zwei Abschnitte zu theilen, welche eine gegebene Strecke zur mittleren Proportionale haben. (**e** und **b**).
+
+**43.** Gegeben ist ein rechtwinkeliges Dreieck; man soll einen Kreis construiren, welcher die Hypotenuse berührt, durch den Scheitelpunkt des rechten Winkels geht und seinen Mittelpunkt auf der einen Kathete hat. **(d).**
+
+**44.** Gegeben sind zwei Parallelen, auf der einen ein Punkt :math:`A` und ausserdem irgendwo ein Punkt :math:`O`. Man soll durch :math:`O` eine Gerade ziehen, welche die Parallele durch :math:`A` in :math:`X`, die andere in :math:`Y` schneidet, so dass :math:`AX = AY`.
+
+Man suche den Mittelpunkt von :math:`XY` zu bestimmen.
+
+**45.** Einen Punkt zu bestimmen, von dem aus man die drei Abschnitte :math:`AB`, :math:`BC` und :math:`CD` einer gegebenen Geraden unter gleichen Winkeln sieht. **(f).**
+
+**46.** In einem Dreieck einen Punkt zu bestimmen, von dem aus

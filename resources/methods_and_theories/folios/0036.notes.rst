@@ -1,0 +1,9 @@
+Folio 0036 (p. 20) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``20`` (centered header; omitted from body transcription).
+- **Emended printer errors**:
+  - Problem 100, line 2: printed ``nnd`` (turned ``u``), emended to ``und``.
+  - Problem 101, line 4: printed ``nnd`` (turned ``u``), emended to ``und``.
+- **Marginalia**: Vertical ink/pencil bar in the upper-left margin beside Problem 96.
+- **Continuity**: Opens cleanly at Problem 96 and breaks mid-sentence in Problem 104 (``... welche``) onto fol. ``0037`` (p. 21).

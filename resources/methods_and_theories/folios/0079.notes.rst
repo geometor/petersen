@@ -1,0 +1,7 @@
+Folio 0079 (p. 63) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``63`` (centered header; omitted from body transcription).
+- **Printer error**: In Problem 324, ``das`` is printed for ``dass`` (``Man lege das Dreieck so um, das B auf C...``); preserved verbatim.
+- **Section heading**: ``Vermischte Beispiele für Umlegung.`` marks the closing exercise group of Section 2 (Umlegung).
+- **Continuity**: Completes Problem 321 from fol. ``0078`` (p. 62); breaks mid-sentence at the end of Problem 326 (``... mit den beiden anderen Seiten auf``) onto fol. ``0080`` (p. 64).

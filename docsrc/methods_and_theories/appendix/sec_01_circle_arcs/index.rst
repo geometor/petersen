@@ -1,7 +1,7 @@
 :layout: book
 :order: 1
 :folio: 0111
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-appendix-sec_01_circle_arcs:
 .. _petersen-appendix-sec_01_circle_arcs-en:
@@ -26,8 +26,18 @@ Appendix I — Intersection of Arcs of Circles (pp. 95–97)
 
 By decomposing complex contact systems into circular-arc triangles and applying the angle-sum invariant, the contact relations between mutually tangent circles can be evaluated directly without solving transcendental or high-order equations.
 
+.. folio:: 0112
+   :page: 96
+
+.. folio:: 0113
+   :page: 97
+
+.. folio:: 0114
+   :page: 98
+
 .. toctree::
    :hidden:
 
+   de
    summary
    notes

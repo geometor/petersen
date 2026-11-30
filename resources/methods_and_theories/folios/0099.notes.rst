@@ -1,0 +1,6 @@
+Folio 0099 — S. 83 (1879)
+=========================
+
+- **Seitenzahl**: ``83``; Bogensignatur ``6*`` am unteren Rand (im Haupttext ausgelassen).
+- **Anschluss**: Setzt ``0098`` (S. 82) in Satz **12.** fort (``man kann ihn...``); bricht am Seitenende in Satz **13.** mitten im Satz ab (``...zwischen den``).
+- **Typographie & Textkritik**: Fette Satznummer **13.**; in Z. 34 steht im Druck ``Man sieht leicht, das der gegebene Punkt`` [sic: dass], diplomatisch beibehalten; historische Orthographie (*construirt*, *naturgemäss*, *Curve*, *generiren*, *constanten*, *Verhältniss*).

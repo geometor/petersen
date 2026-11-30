@@ -2,6 +2,14 @@
 changelog
 =========
 
+0.2.0 (2026-11-30)
+------------------
+
+- **added**: Upgraded ``docsrc/methods_and_theories/`` to a synchronized **4-track Book Codex** (*English · German · Summary · Notes*, plus ``title-de.rst``) backed by all 129 BSB Munich 1879 German Fischer-Benzon scans (117 content + 12 non-content) classified in ``resources/methods_and_theories/structure_map.json``, with page-by-page visually verified ``<NNNN>.rst`` transcriptions covering all 410 problems verbatim, ``<NNNN>.notes.rst`` philological logs, 11 graphic manifests covering 13 paired plates, and ``resources/folio_reviews.json`` (117/117 verified).
+- **added**: Deterministic ``src/geometor/petersen/assemble.py`` compiler (wired to ``publish assemble``) and ``tests/test_assemble.py`` compiling ``title-de.rst`` and all 14 canonical ``de.rst`` sections, synchronizing English/German ``.. folio::`` milestones, and injecting GitHub PR provenance tables into all 14 ``notes.rst`` files.
+- **added**: Universal ``summary.rst`` coverage across all 4 container nodes; relocated 8 modern ``/_static/figures/unit*.svg`` diagrams out of primary tracks into sibling ``summary.rst`` files.
+- **fixed**: Removed 4 duplicate child ``.. toctree::`` blocks on ``.. collection::`` containers and corrected an erroneous blank-flyleaf ``.. folio:: 0125`` reference to ``0124``; retired stale OCR ``resources/methods_and_theories/extracted_text/`` dumps.
+
 0.1.4 (2026-11-15)
 ------------------
 

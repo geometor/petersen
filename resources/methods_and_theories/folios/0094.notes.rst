@@ -1,0 +1,6 @@
+Folio 0094 — S. 78 (1879)
+=========================
+
+- **Seitenzahl**: ``78`` (ohne Bogensignatur).
+- **Anschluss**: Setzt ``0093`` (S. 77) in Aufgabe **371.** fort (``X und Y so bestimmen...``); bricht am Seitenende in **375.** mitten im Satz ab (``...die in diesem Verhältniss``).
+- **Typographie**: Fette Aufgabennummern **372.** bis **375.**; fetter Verweis ``(**4**)`` in **372.**; Winkelzeichen :math:`\angle XAY`, Gradzahl :math:`180^\circ` und Bruch :math:`\frac{1}{2}`; historische Orthographie (*Verhältniss*, *reduciren*, *Centrale*, *Potenzlinie*, *theilen*).

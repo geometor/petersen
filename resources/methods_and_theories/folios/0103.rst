@@ -1,0 +1,49 @@
+:folio: 0103
+:page: 87
+:book: Methoden und Theorien (1879)
+:section: ch_03_rotation
+:unit: ch_03_rotation
+:title: S. 87 (fol. 0103) — Drehungstheorie (18–19)
+:language: de
+:kind: body
+:status: ok
+
+:math:`A`, :math:`B` und :math:`C` seien drei beliebige Punkte des einen Systems,
+und :math:`a`, :math:`b` und :math:`c` die entsprechenden Punkte des anderen Systems.
+:math:`M` sei ein beliebiger Punkt des ersten Systems, der nur nicht auf
+der Kreisperipherie :math:`ABC` liegen darf. Den beiden Kreisen :math:`ABM`
+und :math:`BCM` entsprechen zwei Kreise :math:`abm` und :math:`bcm` des anderen Sy-
+stems, und :math:`M` muss deshalb :math:`m` entsprechen. Die Abhängigkeit
+zwischen den beiden Systemen ist also vollständig bestimmt durch
+drei Punktenpaare. Nun beschreibe man in den Kreis :math:`ABC` ein
+Dreieck :math:`a_1 b_1 c_1 \sim abc` derartig, dass :math:`Aa_1`, :math:`Bb_1` und :math:`Cc_1` sich in
+einem Punkte :math:`O` schneiden. Diese Aufgabe lässt sich leicht lösen,
+da die Winkel bei :math:`O` bekannt sind. Hieraus geht hervor, dass man
+durch Inversion aus dem System :math:`ABC` ein dem System :math:`abc` ähn-
+liches System bilden kann, und dieses kann dann wieder durch eine
+Drehung (und nöthigenfalls durch eine Drehung um eine Axe) in
+das System :math:`abc` transformirt werden.
+
+Dadurch ist bewiesen, dass *zwei Systeme, in denen Punkt und
+Punkt, Kreis und Kreis sich gegenseitig entsprechen, immer durch
+Drehung und Inversion in einander transformirt werden können.*
+
+**19.** Aus den in der Drehungstheorie bewiesenen Sätzen lassen sich
+neue Sätze von allgemeinerer Bedeutung durch die Methoden der
+neueren Geometrie ableiten. Da diese Anwendungen dem Plane
+dieses Buches fremd sind, mag es genügen ein Beispiel anzuführen.
+In **11** wurde bewiesen, dass eine gerade Linie, welche sich so be-
+wegt, dass das Verhältniss der Abschnitte :math:`ab` und :math:`bc`, welche auf
+derselben durch drei feste Linien abgeschnitten werden, constant ist,
+sich um einen festen Drehungspunkt dreht, woraus folgt, dass jeder
+Punkt der Linie, welcher durch das Verhältniss bestimmt ist, nach
+welchem er z. B. :math:`ab` theilt, auch eine gerade Linie beschreibt. Die
+genannten Verhältnisse lassen sich durch Doppelverhältnisse aus-
+drücken, wenn der Durchschnittspunkt der beweglichen Linie mit
+der unendlich fernen geraden Linie mit in Betracht gezogen wird.
+In der Form, welche der Satz dadurch erhält, drückt er eine pro-
+jectivische Eigenschaft aus, nämlich:
+
+*Wenn eine bewegliche Gerade vier feste gerade Linien in Punkten
+mit constantem Doppelverhältniss schneidet, beschreibt jeder Punkt der
+Geraden* (bestimmt durch Doppelverhältnisse) *eine ge-*

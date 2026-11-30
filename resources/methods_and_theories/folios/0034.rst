@@ -1,0 +1,47 @@
+:folio: 0034
+:page: 18
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_01_loci_of_points
+:title: Seite 18 (Fol. 0034)
+:language: de
+:kind: body
+:status: ok
+
+:math:`D` mit :math:`B`; wie leicht ersichtlich lässt sich nun :math:`\triangle CDB` sofort construiren, da :math:`\angle D = \frac{1}{2} A`. Den Eckpunkt :math:`A` bestimmt man dann mittelst **c**.
+
+Zugleich ersieht man hieraus, dass, wenn :math:`BC` eine gegebene Sehne ist, und man eine Sehne :math:`BA` bis :math:`D` um ein Stück :math:`AD = DC` verlängert, der geometrische Ort für :math:`D` ein Kreis ist, dessen Mittelpunkt auf der Mitte des Bogens :math:`BC` liegt.
+
+**74.** Ein Dreieck zu construiren aus :math:`A`, :math:`b` und :math:`a - c`.
+
+Man verlängere :math:`c` über :math:`A` hinaus um das Stück :math:`a - c`.
+
+**75.** Einen gegebenen Bogen in zwei andere so zu theilen, dass die Summe der zugehörigen Sehnen ein Maximum werde.
+
+**76.** Man construire ein Dreieck aus :math:`A`, :math:`b + c` und :math:`h_b + DC`, wo :math:`D` den Fusspunkt von :math:`h_b` bedeutet.
+
+**77.** Ein Dreieck zu construiren aus :math:`a`, :math:`b + c` und :math:`B - C`.
+
+**78.** Ein Dreieck zu construiren aus :math:`a`, :math:`A` und :math:`b - c`.
+
+**79.** Um ein gegebenes Quadrat ein anderes gegebenes Quadrat zu beschreiben (73).
+
+**80.** Um ein gegebenes regelmässiges *n*\ eck ein anderes gegebenes regelmässiges *n*\ eck zu beschreiben.
+
+**81.** Ein Viereck zu construiren aus :math:`AB`, :math:`BC`, :math:`BD`, :math:`\angle A` und :math:`\angle B`.
+
+**82.** Man construire ein Viereck aus :math:`AB`, :math:`AC`, :math:`\angle A`, :math:`\angle D` und :math:`\angle C`.
+
+**83.** Ein einbeschriebenes Viereck zu construiren aus :math:`r`, :math:`AC`, :math:`BD` und :math:`AB \pm BC`.
+
+Man zeichne den Kreis, trage :math:`AC` hinein und bestimme :math:`B` (73); dann findet man :math:`D`.
+
+**84.** Ein einbeschriebenes Viereck zu construiren aus :math:`AB`, :math:`BC`, :math:`AC` und :math:`CD \pm DA`.
+
+**85.** Ein Viereck zu construiren aus :math:`AB`, :math:`CD`, :math:`AC`, :math:`\angle BAC` und :math:`\angle ABD`.
+
+**86.** Ein einbeschriebenes Viereck zu construiren aus :math:`AB \pm BC`, :math:`DA`, :math:`BD` und :math:`\angle A`.
+
+**87.** Ein Dreieck zu construiren aus :math:`a`, :math:`b - c` und :math:`B - C`.
+
+Man ziehe :math:`BD`, so dass :math:`AD = AB` und also :math:`DC = b - c`; es ergiebt sich dann leicht, dass :math:`\angle DBC = \frac{1}{2} (B - C)`. Das

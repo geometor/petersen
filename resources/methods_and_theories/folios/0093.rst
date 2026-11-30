@@ -1,0 +1,58 @@
+:folio: 0093
+:page: 77
+:book: Methoden und Theorien (1879)
+:section: ch_03_rotation
+:unit: ch_03_rotation
+:title: S. 77 (fol. 0093) — Anwendungen zur Drehungstheorie (366–371)
+:language: de
+:kind: body
+:status: ok
+
+dieser Dreiecke ist also bekannt, und dadurch ist die Aufgabe
+auf 363 zurückgeführt.
+
+*Anmerkung.* Auch diese Aufgabe rührt von Apollonius her;
+die davon handelnde Schrift «de sectione spatii» ist verloren
+gegangen und nur zum Theil von Halley wieder hergestellt.
+
+**367.** Gegeben sind zwei Kreisperipherien, auf der einen ein Punkt
+:math:`A`, auf der anderen ein Punkt :math:`B`; man soll auf den beiden
+Peripherien beziehungsweise die Punkte :math:`X` und :math:`Y` bestimmen,
+so dass die Bogen :math:`AX` und :math:`BY` ähnlich sind, und :math:`XY` eine
+gegebene Länge hat.
+
+Man bestimme den Drehungspunkt der beiden Kreise für :math:`A`
+und :math:`B` als homologe Punkte; :math:`X` und :math:`Y` sind dann auch ho-
+mologe Punkte und die Dreiecke :math:`ABO` und :math:`XYO` deshalb
+ähnlich.
+
+Hierin ist 262 mit einbegriffen, wo der zweite Durchschnitts-
+punkt der Kreise der Drehungspunkt ist.
+
+**368.** Ein Rechteck zu construiren, dessen vier Seiten jede einen
+gegebenen Punkt enthalten, und dessen Diagonale eine gege-
+bene Länge hat.
+
+Zeichnet man die beiden Kreise, welche die geometrischen
+Oerter für zwei gegenüberliegende Eckpunkte des Rechtecks
+sind, so wird die Aufgabe auf die vorhergehende reducirt.
+
+**369.** Gegeben sind zwei gerade Linie :math:`AB` und :math:`CD`; man soll einen
+Kreis zeichnen, welcher durch ihren Durchschnittspunkt geht,
+und :math:`AB` in :math:`X`, :math:`CD` in :math:`Y` so schneidet, dass :math:`AX : CY` und
+:math:`XB : YD` gegebenen Verhältnissen gleich sind.
+
+Der Kreis geht durch den Drehungspunkt von :math:`AX` und :math:`CY`,
+und durch den Drehungspunkt von :math:`XB` und :math:`YD`.
+
+**370.** Durch zwei gegebene Punkte :math:`A` und :math:`B` zwei gerade Linien
+zu ziehen, welche einen gegebenen Winkel :math:`v` einschliessen,
+und eine gegebene Gerade und einen gegebenen Kreis be-
+ziehungsweise in :math:`X` und :math:`Y` so schneiden, dass :math:`AX : BY`
+einem gegebenen Verhältniss :math:`1 : k` gleich sei.
+
+Man multiplicire die gegebene Gerade mit :math:`k`, mit Beziehung
+auf den Drehungspunkt von :math:`AX` und :math:`BY`.
+
+**371.** Gegeben sind ein Punkt :math:`A` und zwei gerade Linien :math:`BC` und
+:math:`DE`; man soll auf diesen Linien beziehungsweise die Punkte

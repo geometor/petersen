@@ -1,0 +1,6 @@
+Folio 0119 — S. 103 (1879)
+==========================
+
+- **Seitenzahl**: ``103`` (ohne Bogensignatur).
+- **Anschluss**: Setzt Aufgabe **404** aus ``0118`` fort; bricht am Seitenende mitten im Wort ab (``hal-`` → ``0120`` ``birt (die Potenzkreise)...``).
+- **Typographie**: Fetter Verweis **9** in Z. 2; Gleichungs- und Winkelausdrücke mit griechischen Buchstaben und Indizes; historische Orthographie (*gleichgrosse*, *halbirt*, *zusammen fallen*, *concentrischen*, *Aenderungen*, *Inversionscentrum*, *Halbirungslinien*).

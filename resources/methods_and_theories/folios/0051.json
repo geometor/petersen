@@ -1,0 +1,28 @@
+{
+  "folio": "0051",
+  "page": "35",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0051.g1.png",
+      "svg_file": "0051.g1.svg",
+      "type": "diagram",
+      "size": [
+        1200,
+        898
+      ],
+      "unit": "ch_01_loci/sec_04_inversion"
+    },
+    {
+      "id": "g2",
+      "file": "0051.g2.png",
+      "svg_file": "0051.g2.svg",
+      "type": "diagram",
+      "size": [
+        1200,
+        578
+      ],
+      "unit": "ch_01_loci/sec_04_inversion"
+    }
+  ]
+}

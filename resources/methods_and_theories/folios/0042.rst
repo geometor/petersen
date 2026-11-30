@@ -1,0 +1,25 @@
+:folio: 0042
+:page: 26
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_02_multiplication
+:title: Seite 26 (Fol. 0042)
+:language: de
+:kind: body
+:status: ok
+
+eine durch die Endpunkte von zwei parallelen Radien gezogene Gerade geht durch den äusseren oder inneren Aehnlichkeitspunkt, je nachdem die Radien gleich oder entgegengesetzt gerichtet sind. Eine Tangente von dem einen Aehnlichkeitspunkt an den einen Kreis berührt auch den anderen.
+
+**138.** Gegeben sind ein Punkt :math:`O` und zwei Kreise; man soll an jeden der Kreise eine Tangente so ziehen, dass die beiden Tangenten parallel sind und dass ihre Abstände von :math:`O` in einem gegebenen Verhältniss stehen.
+
+Durch eine Multiplication des einen Kreises mit Beziehung auf :math:`O` wird die Aufgabe auf 137 reducirt.
+
+**139.** Ein Dreieck zu construiren aus :math:`A`, :math:`m_b` und :math:`\angle (a, m_c)`.
+
+**140.** Auf einer Kreisperipherie sind die Punkte :math:`A` und :math:`B` gegeben; man bestimme auf der Peripherie einen Punkt :math:`X`, so dass :math:`XA` und :math:`XB` einen gegebenen Durchmesser in zwei Punkten :math:`Y` und :math:`Z` schneiden, deren Abstände vom Kreismittelpunkt in einem gegebenen Verhältniss stehen.
+
+Multiplicirt man :math:`AX` mit Beziehung auf den Kreismittelpunkt, so dass :math:`Y` auf :math:`Z` fällt, so fällt :math:`A` auf einen bekannten Punkt :math:`A_1` und :math:`\angle A_1ZB` ist bekannt.
+
+**141.** Ein Dreieck zu zeichnen, wenn man die Lage von drei Punkten kennt, welche die drei Seiten nach gegebenen Verhältnissen theilen.
+
+:math:`ABC` sei das gesuchte Dreieck, :math:`D`, :math:`E` und :math:`F` die gegebenen Punkte und :math:`BD : DA = m : n`; :math:`AF : FC = p : q`; :math:`CE : EB = r : s`. Nimmt man :math:`D` als Aehnlichkeitspunkt und multiplicirt :math:`BD` mit :math:`-\frac{n}{m}`, so bleibt :math:`D` liegen, und :math:`B` fällt auf den unbekannten Punkt :math:`A`; multiplicirt man darauf :math:`DA` mit :math:`-\frac{q}{p}` mit Beziehung auf :math:`F`, so fällt :math:`A` auf :math:`C`, und :math:`D` kommt auf einen bekannten Punkt :math:`D_1`; multiplicirt man darauf :math:`D_1C` mit :math:`-\frac{s}{r}` mit Beziehung auf :math:`E`, so fällt :math:`C` auf :math:`B` und :math:`D_1` auf einen neuen bekannten Punkt :math:`D_2`. Da die Richtung einer Geraden durch Multiplication nicht verändert wird, muss :math:`BD_2`

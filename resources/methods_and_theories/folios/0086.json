@@ -1,0 +1,17 @@
+{
+  "folio": "0086",
+  "page": "70",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0086.g1.png",
+      "svg_file": "0086.g1.svg",
+      "type": "diagram",
+      "size": [
+        1200,
+        1122
+      ],
+      "unit": "ch_03_rotation"
+    }
+  ]
+}

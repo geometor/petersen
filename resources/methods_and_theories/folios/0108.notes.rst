@@ -1,0 +1,6 @@
+Folio 0108 — S. 92 (1879)
+=========================
+
+- **Seitenzahl**: ``92`` (ohne Bogensignatur).
+- **Anschluss**: Schließt den Satz von Aufgabe **387** aus ``0107`` ab und bricht am Ende von **392.** mitten im Satz ab (``auf`` → ``0109`` ``welche a fällt...``).
+- **Typographie**: Aufgabennummern **388.**–**392.**; fetter Verweis **14** und recte Verweise ``364`` in **388** und **390**; historische Orthographie (*Verhältniss*, *specieller*, *reducirt*).

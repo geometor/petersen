@@ -1,0 +1,6 @@
+Folio 0096 — S. 80 (1879)
+=========================
+
+- **Seitenzahl**: ``80`` (ohne Bogensignatur).
+- **Anschluss**: Setzt ``0095`` (S. 79) in Satz **8.** fort (``das Grundpolygon...``); bricht am Seitenende in Satz **10.** mit Semikolon ab (``...homologe Linien;``).
+- **Typographie**: Fette Satznummern **9.** und **10.**; fette Satzverweise **6** in **10.**; recte Aufgabenverweis ``154`` in **9.**; historische Orthographie (*Aehnlichkeitspunkt*, *giebt*, *willkürlich*, *durchschnittspunkt*).

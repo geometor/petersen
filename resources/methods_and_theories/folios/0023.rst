@@ -1,0 +1,37 @@
+:folio: 0023
+:page: 7
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_01_loci_of_points
+:title: Seite 7 (Fol. 0023)
+:language: de
+:kind: body
+:status: ok
+
+Linie durch :math:`A` bis zur Linie durch :math:`B` gleich dem Winkel von der Tangente in :math:`A` bis :math:`AB`.
+
+*Zusatz 1.* Der geometrische Ort für die Mittelpunkte aller durch einen gegebenen Punkt gezogenen Sehnen ist ein Kreis, denn die Linien, welche den Mittelpunkt der Sehne mit dem Mittelpunkt des Kreises und mit dem gegebenen Punkte verbinden, schliessen einen rechten Winkel ein.
+
+*Zusatz 2.* Zeichnet man in einen Kreis Dreiecke :math:`ABC` mit einer gemeinschaftlichen Seite :math:`AB` und beschreibt in diese Dreiecke Kreise, so wird der geometrische Ort für die Mittelpunkte dieser ein Kreisbogen über :math:`AB` als Sehne, beschrieben von der Mitte des Bogens :math:`AB`; der übrige Theil des Kreises ist der geometrische Ort für die Mittelpunkte der äusseren Berührungskreise. :math:`AB` wird nämlich von den gesuchten Mittelpunkten aus unter Winkeln gesehen, die beziehungsweise :math:`R + \frac{1}{2} C` und :math:`R - \frac{1}{2} C` sind, und :math:`AB` wird von der Mitte des Bogens :math:`AB` unter einem Winkel gesehen, welcher gleich :math:`2R - C` ist.
+
+.. picture:: 0023.g1.png
+   :alt: Archivalischer Holzschnitt (1879, Folio 0023, S. 7)
+   :caption: Archivalischer Holzschnitt (1879, Folio 0023, S. 7)
+
+.. picture:: 0023.g1.svg
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0023, 0023.g1)
+   :class: euclid-picture
+
+**f.** *Der geometrische Ort aller Punkte, deren Entfernungen von 2 gegebenen Punkten in einem gegebenen Verhältniss* :math:`m : n` *stehen, ist eine Kreislinie.*
+
+:math:`A` und :math:`B` seien die gegebenen Punkte, :math:`P` einer der gesuchten. Man halbire :math:`\angle APB` und dessen Nebenwinkel durch :math:`PC` und :math:`PC_1`. Dann hat man
+
+.. math::
+
+   \frac{AC}{CB} = \frac{AC_1}{BC_1} = \frac{m}{n}; \quad \angle CPC_1 = R.
+
+Die Punkte :math:`C` und :math:`C_1` theilen also die Linie :math:`AB` innen und aussen nach dem gegebenen Verhältniss und bleiben dieselben für jedes :math:`P`. Da die Strecke :math:`CC_1` von :math:`P` aus unter einem rechten Winkel gesehen wird, so muss zufolge **e** der geometrische Ort für :math:`P` ein Kreis mit dem Durchmesser :math:`CC_1` sein.
+
+Man sagt, dass die Punkte :math:`C` und :math:`C_1` die :math:`AB` harmonisch nach dem Verhältniss :math:`m : n` theilen, und die Aufgabe ist also darauf zurück geführt
+
+*Eine gegebene Linie harmonisch nach einem gegebenen Verhältniss zu theilen.*

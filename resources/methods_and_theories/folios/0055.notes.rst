@@ -1,0 +1,8 @@
+Folio 0055 (p. 39) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``39`` (centered header; omitted from body transcription).
+- **Unit break**: Closes ``ch_01_loci/sec_04_inversion`` after Problem 201 and opens ``ch_01_loci/sec_05_loci_in_general`` via ``.. unit-break::`` immediately before ``Geometrische Oerter im Allgemeinen.``.
+- **Orthography**: 1879 spellings preserved verbatim (*invertire*, *Ausser*, *giebt*, *practisches*, *Hülfsmittel*, *Theil*, *willkührlichen*).
+- **Scan observations**: Minor ink speck in the right margin near line 5 of Problem 201 and a tiny dot in the left margin; neither affects the text.
+- **Continuity**: Opens cleanly with Problem 201 and breaks mid-sentence at the bottom of the page (``... durch paralleles Verschieben``) onto fol. ``0056`` (p. 40).

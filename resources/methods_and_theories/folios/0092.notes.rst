@@ -1,0 +1,6 @@
+Folio 0092 — S. 76 (1879)
+=========================
+
+- **Seitenzahl**: ``76`` (ohne Bogensignatur).
+- **Anschluss**: Schließt nahtlos an ``0091`` (S. 75) in Aufgabe **363.** an (``...in`` → ``X und Y so schneidet...``); bricht am Seitenende in Aufgabe **366.** mitten im Satz ab (``Das Verhältniss der Grundlinien``).
+- **Typographie**: Fette Aufgabennummern **364.** bis **366.**; kursive Rubrik *Anmerkung.*; Guillemets ``«de sectione rationis»``; Verweis ``363`` in **365.** recte; Ähnlichkeitszeichen :math:`\sim` in :math:`\triangle OXY \sim \triangle OAB`; historische Orthographie (*Verhältniss*, *Uebersetzung*, *Curven*, *reducirt*, *Flächeninhalt*).

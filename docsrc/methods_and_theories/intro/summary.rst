@@ -1,7 +1,7 @@
 :layout: book
 :order: 1
 :folio: 0017
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-intro-summary:
 .. _petersen-unit-01-anatomy-of-construction-summary:
@@ -61,3 +61,10 @@ Symbolic Schema Matrix (Problem 42, p. 15)
    * - **4. Discussion**
      - Discriminant :math:`\Delta = (a/2)^2 - h^2`: two solutions (:math:`h < a/2`), one at apex :math:`K = (5, 5)` (:math:`h = a/2`), zero (:math:`h > a/2`).
      - Exact discriminant ``25 - 16 = 9 > 0`` verified symbolically in :math:`\mathbb{Q}`.
+
+.. _figure-petersen-unit1:
+
+.. picture:: /_static/figures/unit01-discussion-schema.svg
+   :class: euclid-picture
+
+**Figure 1.1 — The Four-Part Schema & Discussion of Solutions (Problem 42, p. 15).** Dividing hypotenuse :g:`[ B C ]` (:math:`a = 10`) so that altitude :g:`/ A1 D1 /` (:math:`h = 4`) is mean proportional between :g:`B`–:g:`D1` and :g:`D1`–:g:`C`. Intersecting the Thales semicircle :g:`( M B )` (Locus ``e``) with parallel line :g:`[ H Lh ]` (Locus ``b``) yields **two symmetric solutions** :g:`A1` and :g:`A2` when :math:`h < \tfrac{1}{2}a`, **one tangent solution** :g:`K` when :math:`h = \tfrac{1}{2}a`, and **none** when :math:`h > \tfrac{1}{2}a`.

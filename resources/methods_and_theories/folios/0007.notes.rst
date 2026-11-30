@@ -1,0 +1,7 @@
+Folio 0007 — Notes
+===================
+
+* **Printed page**: Unnumbered title page (``title``).
+* **Printer's device**: Centered publisher monogram of Andr. Fred. Høst & Sohn combining interlaced letters ``H`` and ``S`` with dates ``1836`` (left vertical) and ``1873`` (right vertical).
+* **Typography & orthography**: Preserves Danish ``ø`` in ``Høst`` and historical ``Constructionsaufgaben``. Condensed/bold display typography used for title, author, translator, and ``Kopenhagen.``.
+* **Marginalia**: Handwritten pencil ``C`` in the upper-left margin.

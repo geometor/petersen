@@ -1,0 +1,7 @@
+Folio 0058 (p. 42) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``42`` (centered header; omitted from body transcription).
+- **Unit break**: Closes ``ch_01_loci/sec_05_loci_in_general`` after Problem 219 and opens ``ch_01_loci/sec_06_loci_of_lines`` via ``.. unit-break::`` immediately before ``B. Geometrische Oerter für Linien.``.
+- **Orthography**: 1879 spellings preserved verbatim (*construiren*, *reducirt*, *Theil*, *giebt*, *Punkte*).
+- **Continuity**: Opens cleanly at Problem 217 and concludes cleanly at item ``2.`` (``... an einen Kreis zu ziehen. (16).``) before item ``3.`` on fol. ``0059`` (p. 43).

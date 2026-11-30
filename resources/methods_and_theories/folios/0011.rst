@@ -1,0 +1,16 @@
+:folio: 0011
+:page: V
+:book: Methoden und Theorien (1879)
+:section: 00_frontmatter
+:unit: title-de
+:title: Vorwort des Verfassers (p. V)
+:language: de
+:kind: frontmatter
+:status: ok
+
+viele Beweise dafür vor, dass es einen bedeutenden Einfluss auf das Studium der Geometrie gehabt hat, nicht nur in Dänemark, sondern auch in den beiden anderen nordischen Reichen. Hierin liegt auch der Grund dafür, dass ich es wage, dasselbe einem grösseren Publicum vorzulegen.
+Ich hoffe, dass man es auch dort brauchbar finden wird, theils als Hülfsmittel für den Unterricht in der elementaren Geometrie, theils als Vorbereitung auf das Studium der neueren Geometrie.
+
+*Kopenhagen 1879.*
+
+*Julius Petersen.*

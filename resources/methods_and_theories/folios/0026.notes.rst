@@ -1,0 +1,10 @@
+Folio 0026 (p. 10) — Philological & Scan Notes
+===============================================
+
+- **Printed page**: ``10`` (centered header; omitted from body transcription).
+- **Plates**: ``0026.g1`` (locus **i** construction with :math:`A`, :math:`E`, :math:`C`, :math:`E_1`, :math:`B`, :math:`P`, :math:`D`, :math:`D_1`) embedded before the proof of **i.**.
+- **Printing anomaly**: In the 1879 edition, ``*Zusatz 3.*`` is printed at the top of the page *before* ``*Zusatz 2.*`` (transposed numbering relative to ``Zusatz 1.`` on fol. ``0025``, and reflected in later cross-references on fol. ``0031``); preserved verbatim.
+- **Typography & math**: Bold locus labels ``**i.**`` and ``**k.**``; segment-square overbars rendered as ``\overline{...}^2`` inside ``.. math::``. Note that ``E`` and ``E_1`` in ``ihre Fusspunkte E und E_1`` are set in upright roman in the original type, normalized to ``:math:`` inline variables.
+- **Marginalia**: Faint pencil vertical strokes in the left margin beside *Zusatz 3.*, *Zusatz 2.*, and **i.**; ignored in body transcription.
+- **Orthography**: Historical 1879 spelling preserved verbatim (*Centrale*, *rechtwinkelig*, *Fusspunkte*).
+- **Continuity**: Opens at *Zusatz 3.* following fol. ``0025``; ends with complete sentence ``Diese seien BD und D_1B_1.`` before fol. ``0027`` (p. 11).

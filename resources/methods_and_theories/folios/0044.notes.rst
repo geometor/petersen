@@ -1,0 +1,8 @@
+Folio 0044 (p. 28) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``28`` (centered header; omitted from body transcription).
+- **Unit break**: Closes ``ch_01_loci/sec_02_multiplication`` after the completion of Problem 145 and opens ``ch_01_loci/sec_03_similitude`` via ``.. unit-break::`` immediately before ``Die Aehnlichkeitsmethode.``.
+- **Orthography**: 1879 spellings preserved verbatim (*hieher*, *im Uebrigen*, *Centriwinkel*, *getheilt*).
+- **Textual note**: Problem 150 omits comma after ``Tangente`` (``eine Tangente welche...``); preserved verbatim.
+- **Continuity**: Completes Problem 145 from fol. ``0043`` (p. 27) and closes cleanly at the end of Problem 150 before Problem 151 on fol. ``0045`` (p. 29).

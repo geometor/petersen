@@ -1,0 +1,46 @@
+:folio: 0119
+:page: 103
+:book: Methoden und Theorien (1879)
+:section: appendix/sec_02_circle_systems
+:unit: appendix/sec_02_circle_systems
+:title: S. 103 (fol. 0119) — Aufgabe 404 (Fortsetzung)
+:language: de
+:kind: body
+:status: ok
+
+Punkte :math:`D` und bildet gleichgrosse Winkel mit :math:`AB` und :math:`AC`
+(**9**). Die Tangenten desselben in :math:`c_2` und :math:`D` schneiden sich
+deshalb auf der Linie, welche :math:`\angle A` halbirt, und bilden mit
+den beiden Seiten ein einbeschriebenes Viereck, so dass der
+Bogen :math:`c_2 D` gleich dem Winkel :math:`A` ist. Der Kreis :math:`c_2 \alpha \beta` geht
+auch durch :math:`c_1`. Dieser Kreis und der Kreis :math:`\beta D b_2` mögen
+sich in :math:`E` schneiden. Nun ist :math:`\angle c_1 E b_2 = \angle c_1 c_2 \beta`
+:math:`+ \angle b_2 D \beta = 180^\circ - \frac{1}{2} A`; hieraus folgt, dass der Kreis
+:math:`c_1 E b_2` seinen Mittelpunkt in :math:`A` hat. Der Kreis :math:`c_1 c_2 \alpha \beta`
+schneidet :math:`AB`, :math:`AE` und die Tangente in :math:`c_2` unter gleichen
+Sehnen, denn :math:`Ac_1 = AE`, und der Kreis schneidet :math:`AB` und
+:math:`D \beta c_2` unter gleichen Winkeln. Auf dieselbe Weise ist er-
+sichtlich, dass der Kreis :math:`E \beta D b_2` die :math:`AE` und die Tangente
+in :math:`D` unter gleichen Sehnen schneidet. Nun mögen die Tan-
+genten in :math:`c_2` und :math:`D` sich in :math:`F` schneiden, während sie :math:`AE`
+bezüglich in :math:`G` und :math:`H` schneiden. Aus :math:`c_2 F = DF`, :math:`c_2 G`
+:math:`= EG`, :math:`DH = EH` folgt, dass die eine Seite des Dreiecks
+:math:`GFH` gleich der Summe der beiden anderen ist. Die Punkte
+:math:`G` und :math:`H` müssen deshalb mit :math:`F` zusammen fallen, so dass
+:math:`AEF` den Winkel :math:`A` halbirt. Der Kreis :math:`c_1 c_2 \alpha \beta` schneidet
+also :math:`AB`, :math:`AE` und die Tangenten in :math:`\alpha` und :math:`\beta` unter gleichen
+Winkeln, und man kann deshalb einen diesem concentrischen
+Kreis zeichnen, der die vier Linien berührt. Auf dieselbe
+Weise wird bewiesen, dass dieser Kreis auch die Linie be-
+rührt, welche den Winkel :math:`B` halbirt, und damit ist dann der
+Steinersche Satz abgeleitet. Will man auch solche Kreise in
+Betracht ziehen, welche die Verlängerungen der Seiten be-
+rühren, so erhält die Aufgabe andere Lösungen, welche sich
+durch einfache Aenderungen des hier Entwickelten ergeben.
+Wenn man in der Aufgabe an Stelle der Seiten des Dreiecks
+drei Kreise setzt, so kann man die inverse Figur betrachten
+mit einem Durchschnittspunkt von zwei von den Kreisen als
+Inversionscentrum. Man schliesst dann leicht, dass der oben
+bewiesene Satz sich auf diesen Fall erweitern lässt, wenn man
+an Stelle der Halbirungslinien der Winkel die Kreise setzt,
+welche die Winkel zwischen je zwei von den gegebenen hal-

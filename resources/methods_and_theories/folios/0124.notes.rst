@@ -1,0 +1,6 @@
+Folio 0124 — S. 108 (1879)
+==========================
+
+- **Seitenzahl**: ``108`` (ohne Bogensignatur); unten links schwach erkennbarer Bibliotheksstempel ``BAYERISCHE STAATS-BIBLIOTHEK MÜNCHEN`` (nicht in die Transkription übernommen).
+- **Anschluss**: Setzt die Winkeldreiteilung **409.** aus ``0123`` fort und schließt mit Problem **410.** sowie einer zentrierten Schlusslinie (``----``) das gesamte Werk ab (es folgen nur noch leere Nachsatzblätter ``0125``–``0128`` und das BSB-Digitalisierungskolophon ``0129``).
+- **Typographie & Anmerkung**: Historische Orthographie (*nothwendige*, *grösser*, *quadriren*, *gleichgrosse*, *construiren*, *reducirt*); Petersens Bemerkung zur Quadratur des Kreises (*bis dahin Niemandem gelungen*, 1879) steht drei Jahre vor Lindemanns Transzendenzbeweis (1882).

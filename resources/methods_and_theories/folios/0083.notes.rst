@@ -1,0 +1,6 @@
+Folio 0083 (p. 67) — Philological & Scan Notes
+================================================
+
+- **Printed page & signature**: ``67`` (centered header) and gathering signature ``5*`` at bottom right; both omitted from body transcription.
+- **Orthography & compositor anomalies**: Preserved verbatim from the 1879 print: ``der gesuchte Figur`` (missing ``-n``), ``an einander`` (two words, line break after ``an`` without hyphen), ``von einem bestimmte Endpunkt`` (missing ``-n``), ``so mus`` (single ``s``, Problem 341 solution), as well as 1879 spellings ``sämmtliche``, ``reducirt``, ``Discussion``, ``zusammenstossen``.
+- **Continuity**: Completes the solution to Problem 340 from fol. ``0082`` (p. 66) and gives Problem 341 complete on the page.

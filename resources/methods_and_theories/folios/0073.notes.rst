@@ -1,0 +1,7 @@
+Folio 0073 (p. 57) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``57`` (centered header; omitted from body transcription).
+- **Typography & math**: Bold problem labels ``**281.**``–``**294.**``; squared segment overbars ``\overline{AX}^2 + \overline{XY}^2 + \overline{YC}^2`` and bold locus reference ``**a**`` in **283.**.
+- **Orthography**: 1879 spellings preserved verbatim (*construiren*, *aneinanderstossender*, *Verhältniss*, *grösstmögliche*).
+- **Continuity**: Opens cleanly with Problem **281.** after **280.** on fol. ``0072`` (p. 56) and breaks mid-sentence in Problem **294.** (``... eine dritte Gerade``) onto fol. ``0074`` (p. 58).

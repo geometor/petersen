@@ -1,0 +1,7 @@
+Folio 0120 — S. 104 (1879)
+==========================
+
+- **Seitenzahl**: ``104`` (ohne Bogensignatur).
+- **Einheitsgrenze**: Die ersten zwei Zeilen beenden Aufgabe **404** aus ``appendix/sec_02_circle_systems``; vor der Überschrift *Ueber die Möglichkeit, eine gegebene Aufgabe mit Hülfe von Zirkel und Lineal zu lösen.* steht ``.. unit-break:: appendix/sec_03_constructibility``.
+- **Anschluss**: Bricht am Seitenende mitten im zitierten Buchtitel ab (``Theorie der`` → ``0121`` ``algebraischen Gleichungen...``).
+- **Typographie & Textkritik**: Im dänischen Titelzitat am Seitenfuß ist ``loses`` (für *løses*) ohne Querstrich im ``ø`` gedruckt (diplomatisch bewahrt); historische Orthographie (*Hülfe*, *complicirt*, *Coordinaten*, *construirt*, *nöthig*, *nothwendige*, *mittelst*).

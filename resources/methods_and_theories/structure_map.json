@@ -1,0 +1,662 @@
+{
+  "edition": "methods_and_theories",
+  "title": "Methoden und Theorien zur Auflösung geometrischer Constructionsaufgaben",
+  "title_en": "Methods and Theories for the Solution of Problems of Geometrical Constructions",
+  "author": "Julius Petersen",
+  "translator_de": "Dr. R. von Fischer-Benzon",
+  "translator_en": "Sophus Haagensen",
+  "year": 1879,
+  "source": "Authorized German Edition by Dr. R. von Fischer-Benzon, Kopenhagen: Andr. Fred. Høst & Sohn, 1879 (BSB München bsb11390623, 129 folios)",
+  "total_scans": 129,
+  "language": "de",
+  "tracks": [
+    "index",
+    "de",
+    "summary",
+    "notes"
+  ],
+  "folios": {
+    "0001": {
+      "kind": "archive_boilerplate",
+      "note": "BSB marbled front cover with shelfmark Math. P. 418 n"
+    },
+    "0002": {
+      "kind": "archive_boilerplate",
+      "note": "Front flyleaf with handwritten BSB shelfmark Petersen Math. P. 418 n"
+    },
+    "0003": {
+      "kind": "blank",
+      "note": "Blank front flyleaf recto"
+    },
+    "0004": {
+      "kind": "blank",
+      "note": "Blank front flyleaf verso"
+    },
+    "0005": {
+      "kind": "frontmatter",
+      "page": "half-title",
+      "unit": "title-de",
+      "note": "Half-title: Methoden und Theorien."
+    },
+    "0006": {
+      "kind": "frontmatter",
+      "page": "notice",
+      "unit": "title-de",
+      "note": "Simultaneous English/French edition notice and Høst publisher list"
+    },
+    "0007": {
+      "kind": "frontmatter",
+      "page": "title",
+      "unit": "title-de",
+      "note": "German title page (Fischer-Benzon, Kopenhagen: Andr. Fred. Høst & Sohn, 1879)"
+    },
+    "0008": {
+      "kind": "frontmatter",
+      "page": "imprint",
+      "unit": "title-de",
+      "note": "Title verso: Bibliotheca Regia Monacensis stamp & Bianco Lunos Buchdruckerei"
+    },
+    "0009": {
+      "kind": "frontmatter",
+      "page": "III",
+      "unit": "title-de",
+      "note": "Vorwort des Verfassers (p. III)"
+    },
+    "0010": {
+      "kind": "frontmatter",
+      "page": "IV",
+      "unit": "title-de",
+      "note": "Vorwort des Verfassers (p. IV)"
+    },
+    "0011": {
+      "kind": "frontmatter",
+      "page": "V",
+      "unit": "title-de",
+      "note": "Vorwort des Verfassers (p. V, Kopenhagen 1879)"
+    },
+    "0012": {
+      "kind": "blank",
+      "note": "Blank verso following Vorwort des Verfassers"
+    },
+    "0013": {
+      "kind": "frontmatter",
+      "page": "VI",
+      "unit": "title-de",
+      "note": "Vorbemerkung des Uebersetzers (p. VI, Kiel im Mai 1879)"
+    },
+    "0014": {
+      "kind": "blank",
+      "note": "Blank verso following Vorbemerkung des Uebersetzers"
+    },
+    "0015": {
+      "kind": "index",
+      "page": "VII",
+      "unit": "title-de",
+      "note": "Inhalt (Table of Contents)"
+    },
+    "0016": {
+      "kind": "blank",
+      "note": "Blank verso following Inhalt"
+    },
+    "0017": {
+      "kind": "body",
+      "page": "1",
+      "unit": "intro"
+    },
+    "0018": {
+      "kind": "body",
+      "page": "2",
+      "unit": "intro"
+    },
+    "0019": {
+      "kind": "body",
+      "page": "3",
+      "unit": "intro"
+    },
+    "0020": {
+      "kind": "body",
+      "page": "4",
+      "unit": "intro"
+    },
+    "0021": {
+      "kind": "body",
+      "page": "5",
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    },
+    "0022": {
+      "kind": "body",
+      "page": "6",
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    },
+    "0023": {
+      "kind": "body",
+      "page": "7",
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    },
+    "0024": {
+      "kind": "body",
+      "page": "8",
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    },
+    "0025": {
+      "kind": "body",
+      "page": "9",
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    },
+    "0026": {
+      "kind": "body",
+      "page": "10",
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    },
+    "0027": {
+      "kind": "body",
+      "page": "11",
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    },
+    "0028": {
+      "kind": "body",
+      "page": "12",
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    },
+    "0029": {
+      "kind": "body",
+      "page": "13",
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    },
+    "0030": {
+      "kind": "body",
+      "page": "14",
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    },
+    "0031": {
+      "kind": "body",
+      "page": "15",
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    },
+    "0032": {
+      "kind": "body",
+      "page": "16",
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    },
+    "0033": {
+      "kind": "body",
+      "page": "17",
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    },
+    "0034": {
+      "kind": "body",
+      "page": "18",
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    },
+    "0035": {
+      "kind": "body",
+      "page": "19",
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    },
+    "0036": {
+      "kind": "body",
+      "page": "20",
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    },
+    "0037": {
+      "kind": "body",
+      "page": "21",
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    },
+    "0038": {
+      "kind": "body",
+      "page": "22",
+      "unit": "ch_01_loci/sec_02_multiplication"
+    },
+    "0039": {
+      "kind": "body",
+      "page": "23",
+      "unit": "ch_01_loci/sec_02_multiplication"
+    },
+    "0040": {
+      "kind": "body",
+      "page": "24",
+      "unit": "ch_01_loci/sec_02_multiplication"
+    },
+    "0041": {
+      "kind": "body",
+      "page": "25",
+      "unit": "ch_01_loci/sec_02_multiplication"
+    },
+    "0042": {
+      "kind": "body",
+      "page": "26",
+      "unit": "ch_01_loci/sec_02_multiplication"
+    },
+    "0043": {
+      "kind": "body",
+      "page": "27",
+      "unit": "ch_01_loci/sec_02_multiplication"
+    },
+    "0044": {
+      "kind": "body",
+      "page": "28",
+      "unit": "ch_01_loci/sec_03_similitude"
+    },
+    "0045": {
+      "kind": "body",
+      "page": "29",
+      "unit": "ch_01_loci/sec_03_similitude"
+    },
+    "0046": {
+      "kind": "body",
+      "page": "30",
+      "unit": "ch_01_loci/sec_03_similitude"
+    },
+    "0047": {
+      "kind": "body",
+      "page": "31",
+      "unit": "ch_01_loci/sec_03_similitude"
+    },
+    "0048": {
+      "kind": "body",
+      "page": "32",
+      "unit": "ch_01_loci/sec_03_similitude"
+    },
+    "0049": {
+      "kind": "body",
+      "page": "33",
+      "unit": "ch_01_loci/sec_03_similitude"
+    },
+    "0050": {
+      "kind": "body",
+      "page": "34",
+      "unit": "ch_01_loci/sec_04_inversion"
+    },
+    "0051": {
+      "kind": "body",
+      "page": "35",
+      "unit": "ch_01_loci/sec_04_inversion"
+    },
+    "0052": {
+      "kind": "body",
+      "page": "36",
+      "unit": "ch_01_loci/sec_04_inversion"
+    },
+    "0053": {
+      "kind": "body",
+      "page": "37",
+      "unit": "ch_01_loci/sec_04_inversion"
+    },
+    "0054": {
+      "kind": "body",
+      "page": "38",
+      "unit": "ch_01_loci/sec_04_inversion"
+    },
+    "0055": {
+      "kind": "body",
+      "page": "39",
+      "unit": "ch_01_loci/sec_05_loci_in_general"
+    },
+    "0056": {
+      "kind": "body",
+      "page": "40",
+      "unit": "ch_01_loci/sec_05_loci_in_general"
+    },
+    "0057": {
+      "kind": "body",
+      "page": "41",
+      "unit": "ch_01_loci/sec_05_loci_in_general"
+    },
+    "0058": {
+      "kind": "body",
+      "page": "42",
+      "unit": "ch_01_loci/sec_06_loci_of_lines"
+    },
+    "0059": {
+      "kind": "body",
+      "page": "43",
+      "unit": "ch_01_loci/sec_06_loci_of_lines"
+    },
+    "0060": {
+      "kind": "body",
+      "page": "44",
+      "unit": "ch_01_loci/sec_06_loci_of_lines"
+    },
+    "0061": {
+      "kind": "body",
+      "page": "45",
+      "unit": "ch_01_loci/sec_06_loci_of_lines"
+    },
+    "0062": {
+      "kind": "body",
+      "page": "46",
+      "unit": "ch_01_loci/sec_06_loci_of_lines"
+    },
+    "0063": {
+      "kind": "body",
+      "page": "47",
+      "unit": "ch_01_loci/sec_06_loci_of_lines"
+    },
+    "0064": {
+      "kind": "body",
+      "page": "48",
+      "unit": "ch_01_loci/sec_06_loci_of_lines"
+    },
+    "0065": {
+      "kind": "body",
+      "page": "49",
+      "unit": "ch_02_transformation/sec_01_parallel_translation"
+    },
+    "0066": {
+      "kind": "body",
+      "page": "50",
+      "unit": "ch_02_transformation/sec_01_parallel_translation"
+    },
+    "0067": {
+      "kind": "body",
+      "page": "51",
+      "unit": "ch_02_transformation/sec_01_parallel_translation"
+    },
+    "0068": {
+      "kind": "body",
+      "page": "52",
+      "unit": "ch_02_transformation/sec_01_parallel_translation"
+    },
+    "0069": {
+      "kind": "body",
+      "page": "53",
+      "unit": "ch_02_transformation/sec_01_parallel_translation"
+    },
+    "0070": {
+      "kind": "body",
+      "page": "54",
+      "unit": "ch_02_transformation/sec_01_parallel_translation"
+    },
+    "0071": {
+      "kind": "body",
+      "page": "55",
+      "unit": "ch_02_transformation/sec_01_parallel_translation"
+    },
+    "0072": {
+      "kind": "body",
+      "page": "56",
+      "unit": "ch_02_transformation/sec_01_parallel_translation"
+    },
+    "0073": {
+      "kind": "body",
+      "page": "57",
+      "unit": "ch_02_transformation/sec_01_parallel_translation"
+    },
+    "0074": {
+      "kind": "body",
+      "page": "58",
+      "unit": "ch_02_transformation/sec_01_parallel_translation"
+    },
+    "0075": {
+      "kind": "body",
+      "page": "59",
+      "unit": "ch_02_transformation/sec_01_parallel_translation"
+    },
+    "0076": {
+      "kind": "body",
+      "page": "60",
+      "unit": "ch_02_transformation/sec_02_replacing"
+    },
+    "0077": {
+      "kind": "body",
+      "page": "61",
+      "unit": "ch_02_transformation/sec_02_replacing"
+    },
+    "0078": {
+      "kind": "body",
+      "page": "62",
+      "unit": "ch_02_transformation/sec_02_replacing"
+    },
+    "0079": {
+      "kind": "body",
+      "page": "63",
+      "unit": "ch_02_transformation/sec_02_replacing"
+    },
+    "0080": {
+      "kind": "body",
+      "page": "64",
+      "unit": "ch_02_transformation/sec_02_replacing"
+    },
+    "0081": {
+      "kind": "body",
+      "page": "65",
+      "unit": "ch_02_transformation/sec_03_axial_reflection"
+    },
+    "0082": {
+      "kind": "body",
+      "page": "66",
+      "unit": "ch_02_transformation/sec_03_axial_reflection"
+    },
+    "0083": {
+      "kind": "body",
+      "page": "67",
+      "unit": "ch_02_transformation/sec_03_axial_reflection"
+    },
+    "0084": {
+      "kind": "body",
+      "page": "68",
+      "unit": "ch_02_transformation/sec_03_axial_reflection"
+    },
+    "0085": {
+      "kind": "body",
+      "page": "69",
+      "unit": "ch_02_transformation/sec_03_axial_reflection"
+    },
+    "0086": {
+      "kind": "body",
+      "page": "70",
+      "unit": "ch_03_rotation"
+    },
+    "0087": {
+      "kind": "body",
+      "page": "71",
+      "unit": "ch_03_rotation"
+    },
+    "0088": {
+      "kind": "body",
+      "page": "72",
+      "unit": "ch_03_rotation"
+    },
+    "0089": {
+      "kind": "body",
+      "page": "73",
+      "unit": "ch_03_rotation"
+    },
+    "0090": {
+      "kind": "body",
+      "page": "74",
+      "unit": "ch_03_rotation"
+    },
+    "0091": {
+      "kind": "body",
+      "page": "75",
+      "unit": "ch_03_rotation"
+    },
+    "0092": {
+      "kind": "body",
+      "page": "76",
+      "unit": "ch_03_rotation"
+    },
+    "0093": {
+      "kind": "body",
+      "page": "77",
+      "unit": "ch_03_rotation"
+    },
+    "0094": {
+      "kind": "body",
+      "page": "78",
+      "unit": "ch_03_rotation"
+    },
+    "0095": {
+      "kind": "body",
+      "page": "79",
+      "unit": "ch_03_rotation"
+    },
+    "0096": {
+      "kind": "body",
+      "page": "80",
+      "unit": "ch_03_rotation"
+    },
+    "0097": {
+      "kind": "body",
+      "page": "81",
+      "unit": "ch_03_rotation"
+    },
+    "0098": {
+      "kind": "body",
+      "page": "82",
+      "unit": "ch_03_rotation"
+    },
+    "0099": {
+      "kind": "body",
+      "page": "83",
+      "unit": "ch_03_rotation"
+    },
+    "0100": {
+      "kind": "body",
+      "page": "84",
+      "unit": "ch_03_rotation"
+    },
+    "0101": {
+      "kind": "body",
+      "page": "85",
+      "unit": "ch_03_rotation"
+    },
+    "0102": {
+      "kind": "body",
+      "page": "86",
+      "unit": "ch_03_rotation"
+    },
+    "0103": {
+      "kind": "body",
+      "page": "87",
+      "unit": "ch_03_rotation"
+    },
+    "0104": {
+      "kind": "body",
+      "page": "88",
+      "unit": "ch_03_rotation"
+    },
+    "0105": {
+      "kind": "body",
+      "page": "89",
+      "unit": "ch_03_rotation"
+    },
+    "0106": {
+      "kind": "body",
+      "page": "90",
+      "unit": "ch_03_rotation"
+    },
+    "0107": {
+      "kind": "body",
+      "page": "91",
+      "unit": "ch_03_rotation"
+    },
+    "0108": {
+      "kind": "body",
+      "page": "92",
+      "unit": "ch_03_rotation"
+    },
+    "0109": {
+      "kind": "body",
+      "page": "93",
+      "unit": "ch_03_rotation"
+    },
+    "0110": {
+      "kind": "body",
+      "page": "94",
+      "unit": "ch_03_rotation"
+    },
+    "0111": {
+      "kind": "body",
+      "page": "95",
+      "unit": "appendix/sec_01_circle_arcs"
+    },
+    "0112": {
+      "kind": "body",
+      "page": "96",
+      "unit": "appendix/sec_01_circle_arcs"
+    },
+    "0113": {
+      "kind": "body",
+      "page": "97",
+      "unit": "appendix/sec_01_circle_arcs"
+    },
+    "0114": {
+      "kind": "body",
+      "page": "98",
+      "unit": "appendix/sec_02_circle_systems"
+    },
+    "0115": {
+      "kind": "body",
+      "page": "99",
+      "unit": "appendix/sec_02_circle_systems"
+    },
+    "0116": {
+      "kind": "body",
+      "page": "100",
+      "unit": "appendix/sec_02_circle_systems"
+    },
+    "0117": {
+      "kind": "body",
+      "page": "101",
+      "unit": "appendix/sec_02_circle_systems"
+    },
+    "0118": {
+      "kind": "body",
+      "page": "102",
+      "unit": "appendix/sec_02_circle_systems"
+    },
+    "0119": {
+      "kind": "body",
+      "page": "103",
+      "unit": "appendix/sec_02_circle_systems"
+    },
+    "0120": {
+      "kind": "body",
+      "page": "104",
+      "unit": "appendix/sec_03_constructibility"
+    },
+    "0121": {
+      "kind": "body",
+      "page": "105",
+      "unit": "appendix/sec_03_constructibility"
+    },
+    "0122": {
+      "kind": "body",
+      "page": "106",
+      "unit": "appendix/sec_03_constructibility"
+    },
+    "0123": {
+      "kind": "body",
+      "page": "107",
+      "unit": "appendix/sec_03_constructibility"
+    },
+    "0124": {
+      "kind": "body",
+      "page": "108",
+      "unit": "appendix/sec_03_constructibility"
+    },
+    "0125": {
+      "kind": "blank",
+      "note": "Blank back flyleaf 1"
+    },
+    "0126": {
+      "kind": "blank",
+      "note": "Blank back flyleaf 2"
+    },
+    "0127": {
+      "kind": "blank",
+      "note": "Blank back flyleaf 3"
+    },
+    "0128": {
+      "kind": "blank",
+      "note": "BSB marbled back cover"
+    },
+    "0129": {
+      "kind": "archive_boilerplate",
+      "note": "BSB MDZ digitization colophon (urn:nbn:de:bvb:12-bsb11390623-8)"
+    }
+  }
+}

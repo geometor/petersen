@@ -1,0 +1,35 @@
+:folio: 0046
+:page: 30
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_03_similitude
+:title: Seite 30 (Fol. 0046)
+:language: de
+:kind: body
+:status: ok
+
+lichen Dreiecken genügt, welche :math:`A` als Aehnlichkeitspunkt haben. Zeichnet man irgend eines von diesen Dreiecken, etwa :math:`a_1 b_1 c_1`, so wird :math:`Aa_1` die Seite :math:`BC` in :math:`a` schneiden.
+
+**155.** Ein Quadrat zu beschreiben in ein gegebenes Dreieck, Sector oder Segment.
+
+**156.** In ein gegebenes Dreieck ein Parallelogramm zu beschreiben, welches einem gegebenen ähnlich ist.
+
+**157.** Durch einen gegebenen Punkt eine Gerade zu ziehen, welche mit zwei gegebenen Geraden gleiche Winkel bildet.
+
+**158.** Durch einen gegebenen Punkt eine Gerade zu ziehen, so dass drei gegebene durch einen Punkt gehende Gerade auf derselben zwei Stücke abschneiden, welche in einem gegebenen Verhältniss stehen.
+
+Anstatt des gegebenen Punktes nehme man einen beliebigen Punkt auf einer der gegebenen Geraden. (117).
+
+**159.** Durch einen gegebenen Punkt eine Gerade zu ziehen, welche von den Schenkeln eines gegebenen Winkels Stücke abschneidet, die in einem gegebenen Verhältniss stehen.
+
+**160.** In einem Dreieck soll man zu einer der Seiten eine Parallele ziehen, welche in einem gegebenen Verhältniss zu einem der Stücke steht, die sie von einer der anderen Seiten abschneidet.
+
+**161.** Eine gerade Linie in gegebener Richtung zu ziehen, auf welcher die Schenkel zweier gegebener Winkel zwei Stücke abschneiden die in einem gegebenen Verhältniss stehen.
+
+Sind die Winkel :math:`BAC` und :math:`DEF`, und ist :math:`X` der gesuchte Punkt auf :math:`EF`, so wird :math:`X`, wenn :math:`EF` fortgenommen wird, eine gerade Linie durch den Punkt von :math:`DE` beschreiben, der auf einer Geraden durch :math:`A` in der gegebenen Richtung liegt.
+
+**162.** Ein gleichschenkeliges Dreieck aus der zu einem der Schenkel gehörigen Höhe und Mediane zu construiren.
+
+Das Dreieck, in dem die gegebenen Linien Seiten sind, kann sofort gezeichnet werden, und man kennt dann die Form des Dreiecks, in welchem die Mediane die eine Seite und die Spitze des gleichschenkeligen Dreiecks die gegenüberliegende Ecke ist.
+
+**163.** Auf einer Kreislinie ist ein Punkt :math:`A` und ausserdem eine

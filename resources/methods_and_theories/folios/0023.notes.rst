@@ -1,0 +1,9 @@
+Folio 0023 (p. 7) — Philological & Scan Notes
+===============================================
+
+- **Printed page**: ``7`` (centered header; omitted from body transcription).
+- **Plates**: ``0023.g1`` (Apollonian circle diagram with points :math:`A`, :math:`C`, :math:`B`, :math:`C_1`, :math:`P`) embedded before **f.**.
+- **Marginalia & reader annotations**: In *Zusatz 2.*, a reader has dotted beneath ``R + 1/2 C`` and ``R - 1/2 C`` and written a manuscript ``2`` overlapping the left side of ``R`` in ``R - 1/2 C``; the printed text ``R - \frac{1}{2} C`` is preserved verbatim. A faint vertical pencil stroke also appears in the right margin beside *Zusatz 2.*.
+- **Typography & math**: Bold locus labels/references ``**f.**`` and ``**e**``; italicized corollaries and harmonic-division task; display equation via ``.. math::``.
+- **Orthography**: Historical 1879 spelling preserved verbatim (*Theil*, *äusseren*, *Verhältniss*, *halbire*, *theilen*, *zurück geführt*).
+- **Continuity**: Opens mid-sentence from fol. ``0022`` (p. 6); ends cleanly after the italicized task statement before fol. ``0024`` (p. 8).

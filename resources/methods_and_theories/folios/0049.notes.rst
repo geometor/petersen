@@ -1,0 +1,8 @@
+Folio 0049 (p. 33) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``33`` (centered header; omitted from body transcription).
+- **Printer signature**: ``3`` at bottom right beneath the last line of Problem 183 (omitted from body transcription).
+- **Notation**: Problem 180 uses overbars for squared segment lengths (``\overline{XY}^2``, ``\overline{XB}``, ``\overline{YC}``).
+- **Orthography**: 1879 spellings preserved verbatim (*statt findet*, *Durchschnittspunkt*, *Excentricität*, *Verhältnisse*).
+- **Continuity**: Provides the construction hint for Problem 178 from fol. ``0048`` (p. 32) and breaks mid-sentence in Problem 183 (``... von dem gesuchten Punkte``) onto fol. ``0050`` (p. 34).

@@ -1,0 +1,6 @@
+Folio 0112 — S. 96 (1879)
+=========================
+
+- **Seitenzahl**: ``96`` (ohne Bogensignatur).
+- **Anschluss**: Setzt den Beweis zu Satz **1** aus ``0111`` fort; endet mit vollständigem Satz am Schluss von Satz **5**.
+- **Typographie & Textkritik**: Fette Satznummern **2.**–**5.** sowie fette Verweise **2** in **4.** und **5.**; Z. 26 hat den Druckfehler ``engegengesetztem`` statt *entgegengesetztem* (diplomatisch bewahrt); historische Orthographie (*theils*, *ein Mal*, *gross*, *getheilt*, *andern*).

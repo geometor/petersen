@@ -1,0 +1,6 @@
+Folio 0095 — S. 79 (1879)
+=========================
+
+- **Seitenzahl**: ``79`` (ohne Bogensignatur).
+- **Anschluss**: Setzt ``0094`` (S. 78) in **375.** fort (``stehen...``); bricht am Seitenende in Satz **8.** mitten im Satz ab (``...Da``).
+- **Typographie & Textkritik**: Fette Aufgabennummer **376.** und Satznummer **8.**; Kursivierung ``*das Grunddreieck*``; in Z. 29 steht im Druck ``daraus folgt, das die Form`` [sic: dass], diplomatisch beibehalten; kleiner Druckfleck nach ``Winkel,`` in Z. 28 ohne Textbedeutung; historische Orthographie (*grosse*, *umbeschriebenen*, *constant*, *constanter*).

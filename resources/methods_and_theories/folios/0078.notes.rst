@@ -1,0 +1,7 @@
+Folio 0078 (p. 62) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``62`` (centered header; omitted from body transcription).
+- **Greek letters & notation**: ``\alpha``, ``\beta``, ``\gamma`` in Problem 317's solution; ``n``eck rendered as ``:math:`n`\ eck`` (italic *n* followed immediately by roman *eck* without hyphen).
+- **Orthography**: 1879 spellings preserved verbatim (*Verhältniss*, *halbire*, *Symmetrieaxe*, *construiren*, missing comma in *bestimmen indem*).
+- **Continuity**: Completes Problem 317 from fol. ``0077`` (p. 61); breaks mid-sentence at the end of Problem 321 (``... unter dem gegebenen``) onto fol. ``0079`` (p. 63).

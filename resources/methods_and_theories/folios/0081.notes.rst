@@ -1,0 +1,8 @@
+Folio 0081 (p. 65) — Philological & Scan Notes
+================================================
+
+- **Printed page & signature**: ``65`` (centered header) and gathering signature ``5`` at bottom right; both omitted from body transcription.
+- **Unit break**: Closes ``ch_02_transformation/sec_02_replacing`` after Problem 335 and inserts ``.. unit-break:: ch_02_transformation/sec_03_axial_reflection`` immediately before ``Drehung um eine Axe``.
+- **Typographic note**: The centered heading ``Drehung um eine Axe`` has no trailing period and serves directly as the grammatical subject of the opening line (``ist nur ein besonderer Fall der Umlegung...``).
+- **Punctuation**: In Problem 338's solution, printed ``bis in die Lage A_1 so ist BXA_1`` lacks a comma after ``A_1``; preserved verbatim.
+- **Continuity**: Supplies the solution to Problem 333 from fol. ``0080`` (p. 64); breaks mid-sentence in the *Anmerkung* to Problem 338 (``... gegen eine Ebene gestossen``) onto fol. ``0082`` (p. 66).

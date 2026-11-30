@@ -1,0 +1,11 @@
+:folio: 0008
+:page: imprint
+:book: Methoden und Theorien (1879)
+:section: 00_frontmatter
+:unit: title-de
+:title: Imprint Verso — Bianco Lunos Buchdruckerei
+:language: de
+:kind: frontmatter
+:status: ok
+
+Bianco Lunos Buchdruckerei.

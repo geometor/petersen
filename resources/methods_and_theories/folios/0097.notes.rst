@@ -1,0 +1,6 @@
+Folio 0097 — S. 81 (1879)
+=========================
+
+- **Seitenzahl**: ``81``; Bogensignatur ``6`` am unteren Rand (im Haupttext ausgelassen).
+- **Anschluss**: Setzt ``0096`` (S. 80) in Satz **10.** fort (``das Dreieck...``); bricht am Seitenende mit Worttrennung ab (``das-``).
+- **Typographie**: Fette Satznummer **11.** mit kursiviertem Lehrsatz; fette Satzverweise **8** und **9**; historische Orthographie (*constante*, *Curven*, *nothwendig*).

@@ -1,0 +1,6 @@
+Folio 0062 (p. 46) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``46`` (centered header; omitted from body transcription).
+- **Scan observations**: Minor print specks in the left margin beside Problems 233, 235, and 236, and in the right margin beside Problem 233; a faint ink dot appears over ``e`` in ``gefunden`` (line 5) and under ``D`` in ``ABCD`` (line 9).
+- **Continuity**: Completes the solution of Problem 232 from fol. ``0061`` (p. 45) and breaks mid-sentence at the bottom of Problem 237 (``... Erweiterung der vorhergehenden``) onto fol. ``0063`` (p. 47).

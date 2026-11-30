@@ -1,0 +1,25 @@
+:folio: 0086
+:page: 70
+:book: Methoden und Theorien (1879)
+:section: ch_03_rotation
+:unit: ch_03_rotation
+:title: Seite 70 (Fol. 0086)
+:language: de
+:kind: body
+:status: ok
+
+Drittes Kapitel.
+================
+
+Die Drehungstheorie.
+--------------------
+
+.. picture:: 0086.g1.png
+   :alt: Archivalischer Holzschnitt (1879, Folio 0086, S. 70)
+   :caption: Archivalischer Holzschnitt (1879, Folio 0086, S. 70)
+
+.. picture:: 0086.g1.svg
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0086, 0086.g1)
+   :class: euclid-picture
+
+**1.** Wenn man von einem gegebenen Punkte :math:`O` gerade Linien nach den Punkten einer gegebenen Curve :math:`k` zieht und diese Linien um einen Winkel :math:`v` um :math:`O` dreht, während man sie gleichzeitig nach einem gegebenen Verhältniss :math:`f` wachsen lässt, so erhält man eine neue Curve :math:`K` als geometrischen Ort für die Endpunkte der gedrehten Linien. Diese muss :math:`k` ähnlich sein, denn man kann sich die Operation in der Weise denken, dass man zuerst nur die Drehung ausführt, wodurch nur die Lage der Curve verändert wird, und darauf die Curve mit :math:`f` mit Beziehung auf :math:`O` multiplicirt. Ein Punkt :math:`a` der Curve :math:`k` wird durch die Drehung einen Punkt :math:`A` der Curve :math:`K` bestimmen. Zwei solche Punkte heissen homolog. Homologe Linien sind solche, welche homologe Punkte verbinden, und homologe Winkel solche, welche von homologen Linien gebildet werden. Der Punkt :math:`O` möge der Drehungspunkt heissen, :math:`v` der Drehungswinkel, :math:`f` das Drehungsverhältniss. Für zwei beliebige homologe Punkte :math:`A` und :math:`a` muss dass Dreieck :math:`AOa` dieselbe Form haben, da :math:`\angle aOA = v` und :math:`\frac{AO}{aO} = f` constant sind. Man kann deshalb auch sagen, dass die Curve :math:`K` von
