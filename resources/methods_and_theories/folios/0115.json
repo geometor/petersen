@@ -11,7 +11,8 @@
         1200,
         903
       ],
-      "unit": "appendix/sec_02_circle_systems"
+      "unit": "appendix/sec_02_circle_systems",
+      "publish_png": false
     }
   ]
 }

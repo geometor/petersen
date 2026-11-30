@@ -2,6 +2,11 @@
 changelog
 =========
 
+0.2.1 (2026-11-30)
+------------------
+
+- **changed**: Adopted ``photon-platform/publish`` ``v0.9.0``–``v0.10.0`` across all 13 geometric diagram manifests, ``src/geometor/petersen/assemble.py``, and ``units_en.py``: replaced all 13 routine diagram PNGs in ``docsrc/methods_and_theories/`` with calibrated ``.euclid-graphic`` ``.g*.svg`` vectors (preserving original archival crops untouched in ``resources/``), removed inline ``.. folio::`` body milestones for unbroken reading prose, and moved all source-folio links into ``:folios:`` frontmatter for the bottom navigation bar.
+
 0.2.0 (2026-11-30)
 ------------------
 

@@ -2,15 +2,13 @@
 :layout: book
 :order: 2
 :folio: 0114
+:folios: 0114, 0115, 0116, 0117, 0118, 0119, 0120
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-appendix-sec_02_circle_systems-de:
 
 Section 2: Systems of Circles (Deutsch, 1879)
 =============================================
-
-.. folio:: 0114
-   :page: p. 98
 
 Systeme von Kreisen.
 --------------------
@@ -41,19 +39,12 @@ dass er beide ausschliessend oder einschliessend berührt, so geht
 die Linie durch den äusseren Aehnlichkeitspunkt; berührt dagegen der Kreis die beiden Kreise ungleichartig, so geht die Linie durch
 den inneren Aehnlichkeitspunkt.
 
-.. folio:: 0115
-   :page: p. 99
-
 Bedeutet :math:`O` den Aehnlichkeitspunkt, so sind die beiden Kreise
 inverse Curven mit :math:`O` als Inversionscentrum, und das Product
 :math:`OA \cdot OB` ist deshalb constant.
 
 **11.** *Die drei äusseren Aehnlichkeitspunkte für je zwei von drei
 Kreisen liegen auf einer geraden Linie.*
-
-.. picture:: 0115.g1.png
-   :alt: Archivalischer Holzschnitt (1879, Folio 0115, S. 99)
-   :caption: Archivalischer Holzschnitt (1879, Folio 0115, S. 99)
 
 .. picture:: 0115.g1.svg
    :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0115, 0115.g1)
@@ -90,9 +81,6 @@ Beispiele.
 **397.** Einen Kreis zu zeichnen, welcher zwei gegebene Kreise be-
 rührt, so dass die Linie, welche die beiden Berührungspunkte
 verbindet, durch einen gegebenen Punkt geht.
-
-.. folio:: 0116
-   :page: p. 100
 
 **398.** Einen Kreis zu zeichnen, welcher zwei gegebene Kreise gleich-
 artig berührt und eine durch den äusseren Aehnlichkeitspunkt
@@ -138,9 +126,6 @@ die Aufgabe ist nun auf 238 reducirt.
 **402.** Einen Kreis zu zeichnen, welcher durch einen gegebenen
 Punkt geht und eine gegebene Gerade sowie einen gegebenen
 Kreis berührt.
-
-.. folio:: 0117
-   :page: p. 101
 
 Die Aufgabe ist ein specieller Fall der vorhergehenden, denn
 man kann die gegebene Gerade als einen Kreis mit unendlich
@@ -191,9 +176,6 @@ punkt. Die übrigen Aufgaben, in denen der Kreis durch drei
 der oben genannten Bedingungen bestimmt wird, können
 sämmtlich als specielle Fälle dieser Aufgabe betrachtet
 werden.
-
-.. folio:: 0118
-   :page: p. 102
 
 **404.** In ein Dreieck :math:`ABC` sollen drei Kreise :math:`S_a`, :math:`S_b` und :math:`S_c` be-
 schrieben werden, so dass jeder von ihnen die beiden anderen
@@ -261,9 +243,3 @@ bewiesene Satz sich auf diesen Fall erweitern lässt, wenn man
 an Stelle der Halbirungslinien der Winkel die Kreise setzt,
 welche die Winkel zwischen je zwei von den gegebenen halbirt (die Potenzkreise), und an Stelle der Tangente in :math:`\beta` den
 dieser entsprechenden Kreis in der inversen Figur u. s. w.
-
-.. folio:: 0119
-   :page: p. 103
-
-.. folio:: 0120
-   :page: p. 104

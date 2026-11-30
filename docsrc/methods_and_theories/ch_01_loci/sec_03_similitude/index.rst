@@ -1,6 +1,7 @@
 :layout: book
 :order: 3
 :folio: 0044
+:folios: 0044, 0045, 0046, 0047, 0048, 0049, 0050
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_03_similitude:
@@ -11,9 +12,6 @@ Section 3: The Method of Similitude
 ===================================
 
 .. rubric:: Julius Petersen — *Methods and Theories* (Authorized Translation by Sophus Haagensen, 1879 · pp. 28–33)
-
-.. folio:: 0044
-   :page: 28
 
 .. contents:: In This Section
    :local:
@@ -34,15 +32,6 @@ The Method of Similitude (pp. 28–33, Problems 150–191)
 * **Case b — Positional Similitude by Omitting One Boundary Condition (pp. 28–33, Problems 154–191)**:
   *[pp. 28–29]* Even when the sought figure must be inscribed in or placed upon a given figure, *if omitting one condition leaves a system of figures that remain similar and similarly situated with respect to a fixed* :term:`centre of similitude <centre-of-similitude>`, then **every point of the variable figure describes a straight line (or scaled curve) through that centre of similitude**! Drawing *any one* convenient prototype figure fixes that straight-line locus, whose intersection with the omitted boundary immediately gives the true figure!
 
-.. folio:: 0045
-   :page: 29
-
-.. folio:: 0046
-   :page: 30
-
-.. folio:: 0047
-   :page: 31
-
 Flagship Homothety Constructions (Problems 154–191)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -52,15 +41,6 @@ Flagship Homothety Constructions (Problems 154–191)
 * **Problem 166** (*p. 30*): *In a given triangle* :math:`ABC` *to inscribe another* :math:`XYZ`\ *, knowing the direction of* :math:`YZ`\ *, the fixed point* :math:`X \in BC`\ *? — or knowing the ray* :math:`AX` *on which* :math:`X` *falls, the direction of* :math:`YZ`\ *, and the ratio* :math:`XY : XZ`. Remove :math:`BC` (retaining ray :math:`AX`) and take :math:`A` as centre of similitude!
 * **Problem 170** (*p. 30*): *In a triangle to inscribe a rhombus, one vertex of which coincides with one of the vertices of the triangle* (homothety from :math:`A`, coinciding with the internal angle bisector :math:`v_A`).
 * **Problem 181** (*p. 31*): *Construct a circle passing through a given point* :math:`P` *and touching two given intersecting straight lines* — take the intersection of the two lines as centre of similitude, draw *any* prototype circle touching both lines, intersect ray :math:`OP` with the prototype circle at :math:`P_1, P_2`, and scale by :math:`OP / OP_1` and :math:`OP / OP_2` (**two solutions**)!
-
-.. folio:: 0048
-   :page: 32
-
-.. folio:: 0049
-   :page: 33
-
-.. folio:: 0050
-   :page: 34
 
 .. toctree::
    :hidden:

@@ -2,6 +2,7 @@
 :layout: book
 :canonical_id: Titel
 :folio: 0005
+:folios: 0005, 0006, 0007, 0008, 0009, 0010, 0011, 0013, 0015
 :type: book_title
 :book_title: Methoden und Theorien zur Auflösung geometrischer Constructionsaufgaben
 :book_subtitle: Angewandt auf etwa 400 Aufgaben — Dr. Jul. Petersen (Kopenhagen, 1879)
@@ -13,13 +14,7 @@
 Methoden und Theorien zur Auflösung geometrischer Constructionsaufgaben
 =======================================================================
 
-.. folio:: 0005
-   :page: p. half-title
-
 Methoden und Theorien.
-
-.. folio:: 0006
-   :page: p. notice
 
 Eine englisch-amerikanische Ausgabe (London: Low & Co., New York: Harpers Brothers.) und eine französische Ausgabe der „Methoden und Theorien“ sind gleichzeitig mit der deutschen erschienen. — Uebersetzungen in andere Sprachen behalten sich Verfasser und Verleger vor.
 
@@ -52,9 +47,6 @@ par
 **Mr. le Docteur H. G. Zeuthen**
 
 Kopenhagen 1877. Preis 5 RM.
-
-.. folio:: 0007
-   :page: p. title
 
 Methoden und Theorien
 
@@ -92,13 +84,7 @@ Kommissionäre d. kgl. dän. Gesellschaft der Wissenschaften.
 
 1879.
 
-.. folio:: 0008
-   :page: p. imprint
-
 Bianco Lunos Buchdruckerei.
-
-.. folio:: 0009
-   :page: p. III
 
 Vorwort des Verfassers.
 =======================
@@ -107,9 +93,6 @@ Bereits mehrere hundert Jahre vor Christi Geburt nahm die Geometrie einen sehr h
 
 Die Auflösung von Constructionsaufgaben wird deshalb von vielen als eine Art Räthselrathen betrachtet, welches nur Einzelnen von der Natur besonders Begünstigten gelingt. Die Folge hiervon ist gewesen, dass die Constructionsaufgaben zum Theil nur wenig Eingang in die Schulen gefunden haben, wo sie doch vor allen anderen hingehören, denn keine anderen Aufgaben tragen in so hohem Grade dazu bei, das Beobachtungs- und Combinationsvermögen zu schärfen und das Nachdenken klar und logisch zu machen, und keine Art von Aufgaben wirkt in so hohem Grade anziehend auf den, der sich damit beschäftigt, wie diese.
 
-.. folio:: 0010
-   :page: p. IV
-
 Das vorliegende Buch ist nun ein Versuch, die Studirenden eine Constructionsaufgabe anfassen zu lehren. Es ist auf die Weise entstanden, dass ich eine grosse Menge von Aufgaben gelöst habe, von denen viele original sind, der grösste Theil aber aus den vielen existirenden Sammlungen entnommen ist. Ich habe dann nach der Lösung einer Aufgabe versucht, die Idee zu finden, welche zur Lösung führte, und die Gedankenbewegung zu analysiren, welche zu dieser Idee führte, um daraus mehr oder weniger allgemeine Methoden zu entnehmen. Daraus folgt, dass ich nur selten die Lösungen Anderer habe benutzen können, da man nur selten aus einer solchen ersehen kann, auf welchem Wege der Verfasser sie gefunden hat. Indessen folgt es von selbst, dass meine Lösungen, namentlich bei leichteren Aufgaben, oft mit denen Anderer übereinstimmen. Vielleicht wird man finden, dass von einigen Aufgaben leichtere Lösungen als die meinigen existiren; hierzu muss ich bemerken, dass ich immer eine Auflösung, deren Idee einfach und deutlich war, einer anderen vorgezogen habe, welche mehr das Gepräge des Zufalls trägt, selbst wenn die practische Ausführung der letzteren vielleicht etwas leichter ist.
 
 Da also *Methoden* mein Ziel sind, sind die Lösungen nur angedeutet, während eine vollständigere Entwickelung und Discussion dem Leser oder Lehrer überlassen bleibt. Von Figuren sind nur wenige beigegeben, da man doch am leichtesten Ueberblick über die Figur erhält, wenn man sie entstehen sieht. Im Allgemeinen ist es nicht meine Meinung, dass man mein Buch *durchlesen*, sondern dass man es *durcharbeiten* soll.
@@ -117,15 +100,9 @@ Da also *Methoden* mein Ziel sind, sind die Lösungen nur angedeutet, während e
 „Methoden und Theorien etc.“ erschienen zum ersten Male in dänischer Sprache 1866. Das Buch hat also eine Probe durchgemacht, und ich darf sagen, dass es dieselbe bestanden hat. Es liegen viele Beweise dafür vor, dass es einen bedeutenden Einfluss auf das Studium der Geometrie gehabt hat, nicht nur in Dänemark, sondern auch in den beiden anderen nordischen Reichen. Hierin liegt auch der Grund dafür, dass ich es wage, dasselbe einem grösseren Publicum vorzulegen.
 Ich hoffe, dass man es auch dort brauchbar finden wird, theils als Hülfsmittel für den Unterricht in der elementaren Geometrie, theils als Vorbereitung auf das Studium der neueren Geometrie.
 
-.. folio:: 0011
-   :page: p. V
-
 *Kopenhagen 1879.*
 
 *Julius Petersen.*
-
-.. folio:: 0013
-   :page: p. VI
 
 Vorbemerkung des Uebersetzers.
 ==============================
@@ -137,9 +114,6 @@ Noch eine Bemerkung muss ich mir in Betreff einzelner zur Anwendung gekommener A
 *Kiel, im Mai 1879.*
 
 *Der Uebersetzer.*
-
-.. folio:: 0015
-   :page: p. VII
 
 Inhalt.
 =======

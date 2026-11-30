@@ -11,7 +11,8 @@
         1200,
         898
       ],
-      "unit": "ch_01_loci/sec_04_inversion"
+      "unit": "ch_01_loci/sec_04_inversion",
+      "publish_png": false
     },
     {
       "id": "g2",
@@ -22,7 +23,8 @@
         1200,
         578
       ],
-      "unit": "ch_01_loci/sec_04_inversion"
+      "unit": "ch_01_loci/sec_04_inversion",
+      "publish_png": false
     }
   ]
 }

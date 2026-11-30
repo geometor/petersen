@@ -2,15 +2,13 @@
 :layout: book
 :order: 1
 :folio: 0021
+:folios: 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0038
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_01_loci_of_points-de:
 
 Section 1: A. Geometrical Loci for Points (Loci a–k) (Deutsch, 1879)
 ====================================================================
-
-.. folio:: 0021
-   :page: p. 5
 
 Erstes Kapitel.
 ===============
@@ -33,9 +31,6 @@ A. Geometrische Oerter für Punkte.
 
 *Zusatz 1.* Der geometrische Ort für die Spitzen aller gleich grossen Dreiecke über derselben Grundlinie ist eine der Grundlinie parallele Gerade, denn die Dreiecke müssen alle dieselbe Höhe haben.
 
-.. folio:: 0022
-   :page: p. 6
-
 **c.** *Der geometrische Ort für alle Punkte, welche von zwei gegebenen Punkten dieselbe Entfernung haben, ist eine Gerade, senkrecht auf der Mitte der Verbindungslinie der beiden Punkte.*
 
 **d.** *Der geometrische Ort für alle Punkte, welche von zwei gegebenen Geraden dieselbe Entfernung haben, wird von zwei auf einander senkrechten Geraden gebildet, welche die Winkel zwischen den gegebenen Geraden halbiren.*
@@ -48,16 +43,9 @@ Der Bogen wird ein Halbkreis, wenn der gegebene Winkel ein Rechter ist.
 
 *Anmerkung.* Wenn man nicht weiss, auf welcher Seite der gegebenen Linie der gesuchte Punkt liegt, muss man zwei Bogen construiren, welche den Winkel fassen, einen auf jeder Seite der Linie. Die beiden anderen Bogen der beiden Kreise fassen dann den Supplementwinkel des gegebenen Winkels. Spricht man nicht von dem Winkel zwischen zwei Linien, sondern von dem Winkel von einer Linie bis zu einer anderen und nimmt man diesen Winkel mit Vorzeichen, indem man eine der beiden Umlaufsrichtungen als positiv einführt, so wird der geometrische Ort ein Vollkreis. Sind die gegebenen Punkte :math:`A` und :math:`B`, so wird der Winkel von der Linie durch :math:`A` bis zur Linie durch :math:`B` gleich dem Winkel von der Tangente in :math:`A` bis :math:`AB`.
 
-.. folio:: 0023
-   :page: p. 7
-
 *Zusatz 1.* Der geometrische Ort für die Mittelpunkte aller durch einen gegebenen Punkt gezogenen Sehnen ist ein Kreis, denn die Linien, welche den Mittelpunkt der Sehne mit dem Mittelpunkt des Kreises und mit dem gegebenen Punkte verbinden, schliessen einen rechten Winkel ein.
 
 *Zusatz 2.* Zeichnet man in einen Kreis Dreiecke :math:`ABC` mit einer gemeinschaftlichen Seite :math:`AB` und beschreibt in diese Dreiecke Kreise, so wird der geometrische Ort für die Mittelpunkte dieser ein Kreisbogen über :math:`AB` als Sehne, beschrieben von der Mitte des Bogens :math:`AB`; der übrige Theil des Kreises ist der geometrische Ort für die Mittelpunkte der äusseren Berührungskreise. :math:`AB` wird nämlich von den gesuchten Mittelpunkten aus unter Winkeln gesehen, die beziehungsweise :math:`R + \frac{1}{2} C` und :math:`R - \frac{1}{2} C` sind, und :math:`AB` wird von der Mitte des Bogens :math:`AB` unter einem Winkel gesehen, welcher gleich :math:`2R - C` ist.
-
-.. picture:: 0023.g1.png
-   :alt: Archivalischer Holzschnitt (1879, Folio 0023, S. 7)
-   :caption: Archivalischer Holzschnitt (1879, Folio 0023, S. 7)
 
 .. picture:: 0023.g1.svg
    :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0023, 0023.g1)
@@ -77,13 +65,6 @@ Man sagt, dass die Punkte :math:`C` und :math:`C_1` die :math:`AB` harmonisch na
 
 *Eine gegebene Linie harmonisch nach einem gegebenen Verhältniss zu theilen.*
 
-.. folio:: 0024
-   :page: p. 8
-
-.. picture:: 0024.g1.png
-   :alt: Archivalischer Holzschnitt (1879, Folio 0024, S. 8)
-   :caption: Archivalischer Holzschnitt (1879, Folio 0024, S. 8)
-
 .. picture:: 0024.g1.svg
    :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0024, 0024.g1)
    :class: euclid-picture
@@ -93,10 +74,6 @@ Diese Construction ist in nebenstehender Figur ausgeführt. :math:`AD` und :math
 **c** ist ein besonderer Fall von **f**, wenn nämlich :math:`m = n`.
 
 **g.** *Der geometrische Ort für alle Punkte, deren Entfernungen von zwei gegebenen Geraden in einem gegebenen Verhältniss* :math:`m : n` *stehen, wird von zwei geraden Linien gebildet, die durch den Schnittpunkt der gegebenen Geraden gehen.*
-
-.. picture:: 0024.g2.png
-   :alt: Archivalischer Holzschnitt (1879, Folio 0024, S. 8)
-   :caption: Archivalischer Holzschnitt (1879, Folio 0024, S. 8)
 
 .. picture:: 0024.g2.svg
    :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0024, 0024.g2)
@@ -113,13 +90,6 @@ Die Linie lässt sich also ziehen, sobald man einen Punkt derselben kennt; diese
 **d** ist ein specieller Fall von **g**, nämlich für :math:`m = n`.
 
 *Zusatz.* Sind zwei gerade Linien :math:`AB` und :math:`CD` gegeben, und wird ein solcher Punkt :math:`P` gesucht, dass :math:`\triangle PAB` und :math:`\triangle PCD` in einem gegebenen Verhältniss stehen, so muss der geometrische Ort für :math:`P` der hiergenannte sein, denn das Verhältniss der Höhen ist constant.
-
-.. folio:: 0025
-   :page: p. 9
-
-.. picture:: 0025.g1.png
-   :alt: Archivalischer Holzschnitt (1879, Folio 0025, S. 9)
-   :caption: Archivalischer Holzschnitt (1879, Folio 0025, S. 9)
 
 .. picture:: 0025.g1.svg
    :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0025, 0025.g1)
@@ -145,18 +115,11 @@ Zeichnet man ein beliebiges rechtwinkeliges Dreieck, dessen eine Kathete :math:`
 
 *Zusatz 1.* Der geometrische Ort aller Punkte, von denen aus man gleich grosse Tangenten an zwei Kreise ziehen kann (welche dieselbe Potenz haben mit Beziehung auf die beiden Kreise), ist eine Gerade, senkrecht auf der Centrale (Radicalaxe, Potenzlinie der Kreise); man sieht nämlich leicht, dass die Punkte solche Entfernungen von den Kreismittelpunkten haben müssen, dass die Differenz der Quadrate derselben gleich der Differenz der Quadrate der Radien ist. Wenn die Kreise sich schneiden, geht die Potenzlinie durch die Durchschnittspunkte derselben. Die drei Potenzlinien für drei Kreise gehen durch denselben Punkt, das Potenzcentrum (Radicalcentrum). Dadurch bestimmt man leicht einen Punkt der Potenzlinie für 2 Kreise, welche sich nicht schneiden; man hat nur nöthig einen beliebigen Kreis zu zeichnen, der beide schneidet.
 
-.. folio:: 0026
-   :page: p. 10
-
 *Zusatz 3.* Der geometrische Ort für die Mittelpunkte der Kreise, welche zwei gegebene Kreise unter einem Durchmesser schneiden, ist eine Gerade, senkrecht auf der Centrale in demselben Abstand von dem einen Kreismittelpunkt wie die Potenzlinie von dem anderen.
 
 *Zusatz 2.* Der geometrische Ort für die Mittelpunkte aller Kreise, welche zwei gegebene Kreise rechtwinkelig schneiden (so dass die im Durchschnittspunkt an beide gelegten Tangenten rechte Winkel bilden), ist die Potenzlinie der Kreise.
 
 **i.** *Der geometrische Ort aller Punkte, für welche die Quadrate der Entfernungen von zwei gegebenen Punkten eine constante Summe* :math:`a^2` *haben, ist ein Kreis, dessen Mittelpunkt auf der Mitte der Verbindungslinie der beiden Punkte liegt.*
-
-.. picture:: 0026.g1.png
-   :alt: Archivalischer Holzschnitt (1879, Folio 0026, S. 10)
-   :caption: Archivalischer Holzschnitt (1879, Folio 0026, S. 10)
 
 .. picture:: 0026.g1.svg
    :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0026, 0026.g1)
@@ -182,9 +145,6 @@ Die gesuchten Punkte haben also constanten Abstand von :math:`C`. Um auf :math:`
 
 Die gegebenen Geraden seien :math:`AB` und :math:`AC`, :math:`P` einer der gesuchten Punkte, also :math:`PC + PE = a`. Macht man :math:`PD = PE`, muss der geometrische Ort für :math:`D` aus zwei Geraden bestehen, die der :math:`AC` im Abstande :math:`a` parallel sind. Diese seien :math:`BD` und :math:`D_1B_1`.
 
-.. folio:: 0027
-   :page: p. 11
-
 Die gesuchten Punkte sollen nun denselben Abstand von :math:`AE` und von einer von diesen Geraden haben und müssen also auf einer von den vier Geraden liegen, welche die Winkel an den beiden Durchschnittspunkten halbiren. Hierdurch ist die Aufgabe auch gelöst, wenn die Differenz der Abstände :math:`a` sein soll; denn bei einer genaueren Untersuchung der Figur findet man leicht, dass für die vier begrenzten Abschnitte :math:`BF`, :math:`FB_1`, :math:`B_1F_1` und :math:`F_1B` die Summe, und für die übrigen unbegrenzten Stücke die Differenz der Abstände :math:`a` sei.
 
 *Anmerkung.* Kommt man überein :math:`CP` als positiv oder negativ zu rechnen, je nachdem :math:`P` auf der einen oder anderen Seite der gegebenen Geraden :math:`AF` liegt und auf ähnliche Weise :math:`EP` als positiv oder negativ, je nachdem :math:`P` auf der einen oder anderen Seite von :math:`AB` liegt, so erhält man eine unendliche Gerade als geometrischen Ort, indem man beziehungsweise für die vier Linien hat
@@ -202,9 +162,6 @@ Mit Hülfe dieser geometrischen Oerter lassen sich die folgenden Aufgaben leicht
 **1.** Einen Punkt zu bestimmen, der von drei gegebenen Punkten gleiche Entfernung hat. **(c).**
 
 **2.** Einen Punkt zu bestimmen, welcher von drei gegebenen Geraden gleiche Entfernung hat. **(d).**
-
-.. folio:: 0028
-   :page: p. 12
 
 **3.** Ein Dreieck aus seinen drei Seiten zu construiren. **(a).**
 
@@ -248,9 +205,6 @@ Ein Dreieck zu construiren aus
 
 **21.** Einen Punkt zu bestimmen, dessen Abstände von drei gegebenen Geraden in gegebenen Verhältnissen stehen. **(g).**
 
-.. folio:: 0029
-   :page: p. 13
-
 **22.** In einem Dreieck einen Punkt zu bestimmen, dessen Abstände von den drei Eckpunkten in gegebenen Verhältnissen stehen. **(f).**
 
 **23.** Durch einen gegebenen Punkt eine gerade Linie so durch einen gegebenen Kreis zu ziehen, dass die Abstände der Durchschnittspunkte von einer gegebenen Geraden eine gegebene Summe haben.
@@ -278,9 +232,6 @@ Man bestimme den Mittelpunkt der Sehne. (**e** Zus. 1 und **b**).
 Das Dreieck sei :math:`ABC`, der gesuchte Punkt :math:`O`. Sind :math:`\triangle AOB` und :math:`\triangle AOC` inhaltsgleich, so muss der geometrische Ort für :math:`O` eine durch :math:`A` gehende Gerade sein. Da die Mediane das Dreieck halbirt, muss die Mitte von :math:`BC` ein Punkt des geometrischen Ortes sein, und dieser ist also die Mediane selber. Der gesuchte Punkt ist folglich der Durchschnittspunkt der Medianen.
 
 **33.** In ein gegebenes Dreieck ein anderes mit zwei gegebenen Seiten so zu beschreiben, dass der eine Eckpunkt auf einen gegebenen Punkt fällt. **(a).**
-
-.. folio:: 0030
-   :page: p. 14
 
 **34.** Einen Kreis zu construiren, der drei gegebene gleich grosse Kreise umschliessend berührt. (1).
 
@@ -314,9 +265,6 @@ Man suche den Mittelpunkt von :math:`XY` zu bestimmen.
 
 **46.** In einem Dreieck einen Punkt zu bestimmen, von dem aus die drei Seiten gleich gross erscheinen (unter gleichen Winkeln gesehen werden). **(e).**
 
-.. folio:: 0031
-   :page: p. 15
-
 **47.** Einen Punkt zu bestimmen, von dem aus drei gegebene Kreise gleich gross erscheinen.
 
 Die Abstände des Punktes von den Kreismittelpunkten müssen sich wie die Radien verhalten; man findet deshalb den Punkt durch **f**.
@@ -341,9 +289,6 @@ Bei den vorhergehenden Aufgaben konnte man ohne weiteres geometrische Oerter anw
 
 *Man führe die gegebenen Stücke in die Figur ein; ist z. B. die Summe zweier Linien gegeben, so genügt es nicht, dass diese Linien einzeln vorkommen, sondern man muss die gegebene Summe* *selber einführen; in der Regel macht man dies so, dass der eine Endpunkt auf einen gegebenen Punkt fällt.*
 
-.. folio:: 0032
-   :page: p. 16
-
 *Man unterwerfe die Figur einer sorgfältigen Untersuchung um die Linien und Winkel zu finden, welche sich, ohne gegeben zu sein, leicht mit Hülfe der gegebenen Stücke bestimmen lassen.*
 
 *Darauf suche man einen solchen Theil der Figur ausfindig zu machen, welcher für sich durch die gegebenen Stücke bestimmt ist, und welcher also, wenn man ihn gleich zeichnet, als Ausgangspunkt für die Bestimmung des übrigen Theils der Figur dienen kann.* Hier kann man die Wahl zwischen mehreren Theilen haben und muss dann in der Regel den wählen, wodurch man gleich den grössten Theil der gesuchten Figur gezeichnet erhält. Besonders wird oft das Princip angewandt, nach **Dreiecken** mit drei bekannten Stücken zu suchen.
@@ -361,9 +306,6 @@ c) Der innere und der eine äussere Berührungskreis berühren :math:`a` in Punk
 **56.** Ein Viereck :math:`ABCD` zu construiren aus :math:`AB`, :math:`BC`, :math:`AC`, :math:`BD` und :math:`\angle D`.
 
 :math:`\triangle ABC` kann sofort gezeichnet werden; darauf bestimme man :math:`D`. (**a** und **e**).
-
-.. folio:: 0033
-   :page: p. 17
 
 **57.** Ein einbeschriebenes Viereck :math:`ABCD` zu construiren aus :math:`\angle A`, :math:`\angle ABD`, :math:`AC` und :math:`BD`.
 
@@ -413,9 +355,6 @@ Ein Dreieck zu construiren aus
 
 Man führe :math:`b + c` in die Figur ein, indem man :math:`AC` über :math:`A` hinaus um ein Stück :math:`AD = c` verlängert, und verbinde dann :math:`D` mit :math:`B`; wie leicht ersichtlich lässt sich nun :math:`\triangle CDB` sofort construiren, da :math:`\angle D = \frac{1}{2} A`. Den Eckpunkt :math:`A` bestimmt man dann mittelst **c**.
 
-.. folio:: 0034
-   :page: p. 18
-
 Zugleich ersieht man hieraus, dass, wenn :math:`BC` eine gegebene Sehne ist, und man eine Sehne :math:`BA` bis :math:`D` um ein Stück :math:`AD = DC` verlängert, der geometrische Ort für :math:`D` ein Kreis ist, dessen Mittelpunkt auf der Mitte des Bogens :math:`BC` liegt.
 
 **74.** Ein Dreieck zu construiren aus :math:`A`, :math:`b` und :math:`a - c`.
@@ -452,9 +391,6 @@ Man zeichne den Kreis, trage :math:`AC` hinein und bestimme :math:`B` (73); dann
 
 Man ziehe :math:`BD`, so dass :math:`AD = AB` und also :math:`DC = b - c`; es ergiebt sich dann leicht, dass :math:`\angle DBC = \frac{1}{2} (B - C)`. Das :math:`\triangle BDC` lässt sich also ohne weiteres construiren, und man bestimmt dann :math:`A` mit Hülfe von **c**.
 
-.. folio:: 0035
-   :page: p. 19
-
 **88.** Ein Dreieck zu construiren aus :math:`c`, :math:`w_a` und :math:`B - C`.
 
 Das Dreieck, in dem :math:`c` und :math:`w_a` Seiten sind, lässt sich sofort construiren, da :math:`\angle (w_a, a) = 90^\circ - \frac{1}{2} (B - C)`.
@@ -484,9 +420,6 @@ Trägt man die gegebenen Differenzen als :math:`AD` und :math:`AE` auf :math:`AB
 **95.** Gegeben sind drei Punkte :math:`A`, :math:`B`, :math:`C` und eine durch :math:`A` gehende Gerade. Man soll einen Kreis beschreiben, der durch :math:`A` und :math:`B` geht und die gegebene Gerade in einem solchen Punkte :math:`D` schneidet, dass :math:`DC` eine Tangente des Kreises ist.
 
 :math:`\angle BDC = \angle BAD`, wonach sich :math:`D` leicht auffinden lässt.
-
-.. folio:: 0036
-   :page: p. 20
 
 **96.** Ein Dreieck zu construiren aus :math:`r`, :math:`h_a` und :math:`B - C`.
 
@@ -519,9 +452,6 @@ Der Winkel zwischen den auf zwei gegenüberliegenden Seiten errichteten Senkrech
 Man bestimme die Mitte von :math:`XY`, wenn :math:`Y` ein Punkt auf :math:`XB` und :math:`AX = AY`.
 
 **104.** Durch einen gegebenen Punkt eine Gerade zu ziehen, welche von einem gegebenen Winkel ein Dreieck von gegebenem Umfang abschneidet.
-
-.. folio:: 0037
-   :page: p. 21
 
 Einer der äusseren Berührungskreise des Dreiecks lässt sich construiren.
 
@@ -568,6 +498,3 @@ Der Winkel zwischen :math:`BC` und der Centrale der beiden Kreise ist bekannt.
 Da die Mittelpunkte des inneren und äusseren Berührungskreises und die Durchschnittspunkte ihrer gemeinschaftlichen Tangenten harmonische Punkte sind, so müssen die Projectionen derselben auf :math:`AB` auch harmonische Punkte sein. Von diesen vier Punkten kennt man drei und bestimmt also leicht den vierten.
 
 Leichter lässt sich die Aufgabe lösen, wenn man :math:`w_a` hinlegt und :math:`B` und :math:`C` dadurch bestimmt, dass ihre Abstände von den Endpunkten von :math:`w_a` in demselben bekannten Verhältniss :math:`(b + c) : a` stehen.
-
-.. folio:: 0038
-   :page: p. 22

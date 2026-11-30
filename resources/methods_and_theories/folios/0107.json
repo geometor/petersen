@@ -11,7 +11,8 @@
         1200,
         1074
       ],
-      "unit": "ch_03_rotation"
+      "unit": "ch_03_rotation",
+      "publish_png": false
     }
   ]
 }
