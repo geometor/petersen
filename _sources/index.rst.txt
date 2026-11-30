@@ -54,7 +54,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`Master Concordance <methods_and_theories/concordance>` — Cross-repository links to Euclid, Altshiller-Court, Hilbert, and Pappus
-      * :doc:`People <methods_and_theories/people/index>` & :doc:`Bibliography <methods_and_theories/bibliography>` — Biographies of cited geometers and primary Danish/English editions
+      * :doc:`People <methods_and_theories/people/index>` & :doc:`Bibliography </bibliography/index>` — Biographies of cited geometers and primary Danish/English editions
       * :doc:`Technical Glossary <methods_and_theories/glossary>` — Analytical and transformational vocabulary
 
    .. container:: home-col
@@ -75,3 +75,5 @@ Reference & Project
    usage/index
    log/index
    modules/index
+   concordance
+   bibliography/index

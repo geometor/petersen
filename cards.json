@@ -27,6 +27,380 @@
         "about-index"
       ]
     },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "The Thirteen Books of Euclid’s Elements",
+      "url": "https://geometor.github.io/petersen/bibliography/euclid-elements.html",
+      "kicker": "GEOMETOR • petersen",
+      "description": "Euclid (trans. Sir Thomas L. Heath) — The Thirteen Books of Euclid’s Elements Cambridge University Press, c. 300 BCE / 1908. Canonical axiomatic foundation of compass-and-straightedge geometry (GEOMETOR euclid &…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "The Thirteen Books of Euclid’s Elements",
+      "facets": {
+        "author": "Euclid (trans. Sir Thomas L. Heath)",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1908"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/hilbert-1899": {
+      "id": "bibliography/hilbert-1899",
+      "docname": "bibliography/hilbert-1899",
+      "type": "reference",
+      "title": "Grundlagen der Geometrie",
+      "url": "https://geometor.github.io/petersen/bibliography/hilbert-1899.html",
+      "kicker": "GEOMETOR • petersen",
+      "description": "David Hilbert — Grundlagen der Geometrie B. G. Teubner, Leipzig, 1899. Axiomatic foundation of geometry and Chapter VII gauge-and-straightedge constructibility criteria (GEOMETOR hilbert).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Grundlagen der Geometrie",
+      "facets": {
+        "author": "David Hilbert",
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899"
+      },
+      "bib": {
+        "citation_key": "hilbert_1899"
+      },
+      "labels": [
+        "cite-hilbert-1899"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/petersen/bibliography/",
+      "kicker": "GEOMETOR • petersen",
+      "description": "Works cited and referenced inside the original treatises (through 1910).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography"
+      ]
+    },
+    "bibliography/klein-1895": {
+      "id": "bibliography/klein-1895",
+      "docname": "bibliography/klein-1895",
+      "type": "reference",
+      "title": "Vorträge über ausgewählte Fragen der Elementargeometrie",
+      "url": "https://geometor.github.io/petersen/bibliography/klein-1895.html",
+      "kicker": "GEOMETOR • petersen",
+      "description": "Felix Klein — Vorträge über ausgewählte Fragen der Elementargeometrie B. G. Teubner, Leipzig (English trans. Famous Problems of Elementary Geometry, 1897), 1895. Classic synthesis of straightedge-and-compass…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Vorträge über ausgewählte Fragen der Elementargeometrie",
+      "facets": {
+        "author": "Felix Klein",
+        "year": "1895",
+        "year_sort": 1895,
+        "year_display": "1895",
+        "edition_year": "1897"
+      },
+      "bib": {
+        "citation_key": "klein_1895"
+      },
+      "labels": [
+        "cite-klein-1895"
+      ]
+    },
+    "bibliography/lemoine-1902": {
+      "id": "bibliography/lemoine-1902",
+      "docname": "bibliography/lemoine-1902",
+      "type": "reference",
+      "title": "Géométrographie, ou Art des constructions géométriques",
+      "url": "https://geometor.github.io/petersen/bibliography/lemoine-1902.html",
+      "kicker": "GEOMETOR • petersen",
+      "description": "Émile Lemoine — Géométrographie, ou Art des constructions géométriques C. Naud, Paris (Scientia, no. 18), 1902. Operational complexity calculus for Euclidean constructions (GEOMETOR lemoine).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Géométrographie, ou Art des constructions géométriques",
+      "facets": {
+        "author": "Émile Lemoine",
+        "year": "1902",
+        "year_sort": 1902,
+        "year_display": "1902"
+      },
+      "bib": {
+        "citation_key": "lemoine_1902"
+      },
+      "labels": [
+        "cite-lemoine-1902"
+      ]
+    },
+    "bibliography/lindemann-1882": {
+      "id": "bibliography/lindemann-1882",
+      "docname": "bibliography/lindemann-1882",
+      "type": "reference",
+      "title": "Über die Zahl pi",
+      "url": "https://geometor.github.io/petersen/bibliography/lindemann-1882.html",
+      "kicker": "GEOMETOR • petersen",
+      "description": "Ferdinand von Lindemann — Über die Zahl pi Mathematische Annalen 20, 213–225, 1882. Proved the transcendence of pi three years after Petersen’s remark on p. 101 of the 1879 English edition.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Über die Zahl pi",
+      "facets": {
+        "author": "Ferdinand von Lindemann",
+        "year": "1879",
+        "year_sort": 1879,
+        "year_display": "1879",
+        "edition_year": "1882"
+      },
+      "bib": {
+        "citation_key": "lindemann_1882"
+      },
+      "labels": [
+        "cite-lindemann-1882"
+      ]
+    },
+    "bibliography/pappus-synagoge": {
+      "id": "bibliography/pappus-synagoge",
+      "docname": "bibliography/pappus-synagoge",
+      "type": "reference",
+      "title": "Synagoge (Mathematical Collection), Book VII — Domain of Analysis",
+      "url": "https://geometor.github.io/petersen/bibliography/pappus-synagoge.html",
+      "kicker": "GEOMETOR • petersen",
+      "description": "Pappus of Alexandria — Synagoge (Mathematical Collection), Book VII — Domain of Analysis ed. F. Hultsch (1877) / A. Jones (1986), c. 340 CE. Classical formulation of geometric analysis and synthesis, harmonic…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Synagoge (Mathematical Collection), Book VII — Domain of Analysis",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1986"
+      },
+      "bib": {
+        "citation_key": "pappus_synagoge"
+      },
+      "labels": [
+        "cite-pappus-synagoge"
+      ]
+    },
+    "bibliography/petersen-1866": {
+      "id": "bibliography/petersen-1866",
+      "docname": "bibliography/petersen-1866",
+      "type": "reference",
+      "title": "Methoder og Theorier til Løsning af geometriske Konstruktionsopgaver, anvendte paa ca. 400 Opgaver",
+      "url": "https://geometor.github.io/petersen/bibliography/petersen-1866.html",
+      "kicker": "GEOMETOR • petersen",
+      "description": "Julius Petersen — Methoder og Theorier til Løsning af geometriske Konstruktionsopgaver, anvendte paa ca. 400 Opgaver Karl Schønbergs Forlag, Kjøbenhavn, 1866. First Danish edition of Petersen’s treatise on…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Methoder og Theorier til Løsning af geometriske Konstruktionsopgaver, anvendte paa ca. 400 Opgaver",
+      "facets": {
+        "author": "Julius Petersen",
+        "year": "1866",
+        "year_sort": 1866,
+        "year_display": "1866"
+      },
+      "bib": {
+        "citation_key": "petersen_1866"
+      },
+      "labels": [
+        "cite-petersen-1866"
+      ]
+    },
+    "bibliography/petersen-1871": {
+      "id": "bibliography/petersen-1871",
+      "docname": "bibliography/petersen-1871",
+      "type": "reference",
+      "title": "Om Ligninger, der løses ved Kvadratrod",
+      "url": "https://geometor.github.io/petersen/bibliography/petersen-1871.html",
+      "kicker": "GEOMETOR • petersen",
+      "description": "Julius Petersen — Om Ligninger, der løses ved Kvadratrod Kjøbenhavn (Doctoral Dissertation, University of Copenhagen), 1871. Petersen’s doctoral thesis on algebraic equations solvable by square roots, cited in…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Om Ligninger, der løses ved Kvadratrod",
+      "facets": {
+        "author": "Julius Petersen",
+        "year": "1871",
+        "year_sort": 1871,
+        "year_display": "1871"
+      },
+      "bib": {
+        "citation_key": "petersen_1871"
+      },
+      "labels": [
+        "cite-petersen-1871"
+      ]
+    },
+    "bibliography/petersen-1878": {
+      "id": "bibliography/petersen-1878",
+      "docname": "bibliography/petersen-1878",
+      "type": "reference",
+      "title": "Theorie der algebraischen Gleichungen",
+      "url": "https://geometor.github.io/petersen/bibliography/petersen-1878.html",
+      "kicker": "GEOMETOR • petersen",
+      "description": "Julius Petersen — Theorie der algebraischen Gleichungen Andr. Fred. Høst & Sohn, Kopenhagen, 1878. German edition of Petersen’s treatise on Galois theory and quadratic constructibility, cited on p. 98.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Theorie der algebraischen Gleichungen",
+      "facets": {
+        "author": "Julius Petersen",
+        "year": "1878",
+        "year_sort": 1878,
+        "year_display": "1878"
+      },
+      "bib": {
+        "citation_key": "petersen_1878"
+      },
+      "labels": [
+        "cite-petersen-1878"
+      ]
+    },
+    "bibliography/petersen-1879": {
+      "id": "bibliography/petersen-1879",
+      "docname": "bibliography/petersen-1879",
+      "type": "reference",
+      "title": "Methods and Theories for the Solution of Problems of Geometrical Constructions, Applied to 410 Problems",
+      "url": "https://geometor.github.io/petersen/bibliography/petersen-1879.html",
+      "kicker": "GEOMETOR • petersen",
+      "description": "Julius Petersen (trans. Sophus Haagensen) — Methods and Theories for the Solution of Problems of Geometrical Constructions, Applied to 410 Problems Andr. Fred. Høst & Son, Copenhagen / Sampson Low, Marston…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Methods and Theories for the Solution of Problems of Geometrical Constructions, Applied to 410 Problems",
+      "facets": {
+        "author": "Julius Petersen (trans. Sophus Haagensen)",
+        "year": "1879",
+        "year_sort": 1879,
+        "year_display": "1879"
+      },
+      "bib": {
+        "citation_key": "petersen_1879"
+      },
+      "labels": [
+        "cite-petersen-1879"
+      ]
+    },
+    "bibliography/petersen-1891": {
+      "id": "bibliography/petersen-1891",
+      "docname": "bibliography/petersen-1891",
+      "type": "reference",
+      "title": "Die Theorie der regulären graphs",
+      "url": "https://geometor.github.io/petersen/bibliography/petersen-1891.html",
+      "kicker": "GEOMETOR • petersen",
+      "description": "Julius Petersen — Die Theorie der regulären graphs Acta Mathematica 15, 193–220, 1891. Foundational paper of modern graph theory.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Die Theorie der regulären graphs",
+      "facets": {
+        "author": "Julius Petersen",
+        "year": "1891",
+        "year_sort": 1891,
+        "year_display": "1891"
+      },
+      "bib": {
+        "citation_key": "petersen_1891"
+      },
+      "labels": [
+        "cite-petersen-1891"
+      ]
+    },
+    "bibliography/schroeter-1874": {
+      "id": "bibliography/schroeter-1874",
+      "docname": "bibliography/schroeter-1874",
+      "type": "reference",
+      "title": "Die Steinersche Auflösung der Malfattischen Aufgabe",
+      "url": "https://geometor.github.io/petersen/bibliography/schroeter-1874.html",
+      "kicker": "GEOMETOR • petersen",
+      "description": "Heinrich Schröter — Die Steinersche Auflösung der Malfattischen Aufgabe Journal für die reine und angewandte Mathematik (Crelle) 77, 230–244, 1874. First proof of Steiner’s Malfatti construction via circle…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Die Steinersche Auflösung der Malfattischen Aufgabe",
+      "facets": {
+        "author": "Heinrich Schröter",
+        "year": "1874",
+        "year_sort": 1874,
+        "year_display": "1874",
+        "edition_year": "1879"
+      },
+      "bib": {
+        "citation_key": "schroeter_1874"
+      },
+      "labels": [
+        "cite-schroeter-1874"
+      ]
+    },
+    "bibliography/steiner-1826": {
+      "id": "bibliography/steiner-1826",
+      "docname": "bibliography/steiner-1826",
+      "type": "reference",
+      "title": "Einige geometrische Betrachtungen",
+      "url": "https://geometor.github.io/petersen/bibliography/steiner-1826.html",
+      "kicker": "GEOMETOR • petersen",
+      "description": "Jakob Steiner — Einige geometrische Betrachtungen Journal für die reine und angewandte Mathematik (Crelle) 1, 161–184, 1826. Introduces power of a point, radical axes, centres of similitude, and Steiner’s…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Einige geometrische Betrachtungen",
+      "facets": {
+        "author": "Jakob Steiner",
+        "year": "1826",
+        "year_sort": 1826,
+        "year_display": "1826"
+      },
+      "bib": {
+        "citation_key": "steiner_1826"
+      },
+      "labels": [
+        "cite-steiner-1826"
+      ]
+    },
+    "bibliography/wantzel-1837": {
+      "id": "bibliography/wantzel-1837",
+      "docname": "bibliography/wantzel-1837",
+      "type": "reference",
+      "title": "Recherches sur les moyens de reconnaître si un problème de Géométrie peut se résoudre avec la règle et le compas",
+      "url": "https://geometor.github.io/petersen/bibliography/wantzel-1837.html",
+      "kicker": "GEOMETOR • petersen",
+      "description": "Pierre Laurent Wantzel — Recherches sur les moyens de reconnaître si un problème de Géométrie peut se résoudre avec la règle et le compas Journal de Mathématiques Pures et Appliquées 2, 366–372, 1837. First…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Recherches sur les moyens de reconnaître si un problème de Géométrie peut se résoudre avec la règle et le compas",
+      "facets": {
+        "author": "Pierre Laurent Wantzel",
+        "year": "1837",
+        "year_sort": 1837,
+        "year_display": "1837"
+      },
+      "bib": {
+        "citation_key": "wantzel_1837"
+      },
+      "labels": [
+        "cite-wantzel-1837"
+      ]
+    },
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/petersen/concordance.html",
+      "kicker": "GEOMETOR • petersen",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following petersen.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "petersen-concordance",
+        "cite-altshiller-court-1952"
+      ]
+    },
     "demos/index": {
       "id": "demos/index",
       "docname": "demos/index",
@@ -427,37 +801,6 @@
       "image_alt": "Summary — Appendix: Additions (pp. 95–108)",
       "labels": [
         "petersen-appendix-summary"
-      ]
-    },
-    "methods_and_theories/bibliography": {
-      "id": "methods_and_theories/bibliography",
-      "docname": "methods_and_theories/bibliography",
-      "type": "article",
-      "title": "Bibliography",
-      "url": "https://geometor.github.io/petersen/methods_and_theories/bibliography.html",
-      "kicker": "GEOMETOR • petersen",
-      "description": "Teubner, Leipzig, 1899.",
-      "description_source": "fallback",
-      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image_alt": "Bibliography",
-      "labels": [
-        "bibliography",
-        "cite-hilbert-1899",
-        "cite-euclid-elements",
-        "cite-klein-1895",
-        "cite-lindemann-1882",
-        "cite-polya-1962",
-        "cite-schroeter-1874",
-        "cite-steiner-1826",
-        "cite-petersen-1866",
-        "cite-petersen-1871",
-        "cite-petersen-1878",
-        "cite-petersen-1891",
-        "cite-petersen-1879",
-        "cite-altshiller-court-1952",
-        "cite-pappus-synagoge",
-        "cite-wantzel-1837",
-        "cite-lemoine-1902"
       ]
     },
     "methods_and_theories/ch_01_loci/index": {
@@ -2252,6 +2595,30 @@
         "source-petersen-1879-bsb"
       ]
     },
+    "sources/polya-1962": {
+      "id": "sources/polya-1962",
+      "docname": "sources/polya-1962",
+      "type": "source_record",
+      "title": "Mathematical Discovery: On Understanding, Learning, and Teaching Problem Solving (Vol. I)",
+      "url": "https://geometor.github.io/petersen/sources/polya-1962.html",
+      "kicker": "GEOMETOR • petersen",
+      "description": "George Pólya — Mathematical Discovery: On Understanding, Learning, and Teaching Problem Solving (Vol. I) John Wiley & Sons, New York, 1962. Chapters 1 and 2 build heuristic pedagogy directly around Petersen’s…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Mathematical Discovery: On Understanding, Learning, and Teaching Problem Solving (Vol. I)",
+      "facets": {
+        "author": "George Pólya",
+        "year": "1962",
+        "year_sort": 1962,
+        "year_display": "1962"
+      },
+      "bib": {
+        "citation_key": "polya_1962"
+      },
+      "labels": [
+        "cite-polya-1962"
+      ]
+    },
     "usage/index": {
       "id": "usage/index",
       "docname": "usage/index",
@@ -2271,6 +2638,23 @@
   "labels": {
     "about": "about/index",
     "about-index": "about/index",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "cite-hilbert-1899": "bibliography/hilbert-1899",
+    "bibliography": "bibliography/index",
+    "cite-klein-1895": "bibliography/klein-1895",
+    "cite-lemoine-1902": "bibliography/lemoine-1902",
+    "cite-lindemann-1882": "bibliography/lindemann-1882",
+    "cite-pappus-synagoge": "bibliography/pappus-synagoge",
+    "cite-petersen-1866": "bibliography/petersen-1866",
+    "cite-petersen-1871": "bibliography/petersen-1871",
+    "cite-petersen-1878": "bibliography/petersen-1878",
+    "cite-petersen-1879": "bibliography/petersen-1879",
+    "cite-petersen-1891": "bibliography/petersen-1891",
+    "cite-schroeter-1874": "bibliography/schroeter-1874",
+    "cite-steiner-1826": "bibliography/steiner-1826",
+    "cite-wantzel-1837": "bibliography/wantzel-1837",
+    "petersen-concordance": "concordance",
+    "cite-altshiller-court-1952": "concordance",
     "demos-index": "demos/index",
     "petersen-appendix": "methods_and_theories/appendix/index",
     "petersen-appendix-en": "methods_and_theories/appendix/index",
@@ -2294,23 +2678,6 @@
     "petersen-appendix-sec_03_constructibility-summary": "methods_and_theories/appendix/sec_03_constructibility/summary",
     "petersen-unit-07-inversion-and-constructibility-summary": "methods_and_theories/appendix/sec_03_constructibility/summary",
     "petersen-appendix-summary": "methods_and_theories/appendix/summary",
-    "bibliography": "methods_and_theories/bibliography",
-    "cite-hilbert-1899": "methods_and_theories/bibliography",
-    "cite-euclid-elements": "methods_and_theories/bibliography",
-    "cite-klein-1895": "methods_and_theories/bibliography",
-    "cite-lindemann-1882": "methods_and_theories/bibliography",
-    "cite-polya-1962": "methods_and_theories/bibliography",
-    "cite-schroeter-1874": "methods_and_theories/bibliography",
-    "cite-steiner-1826": "methods_and_theories/bibliography",
-    "cite-petersen-1866": "methods_and_theories/bibliography",
-    "cite-petersen-1871": "methods_and_theories/bibliography",
-    "cite-petersen-1878": "methods_and_theories/bibliography",
-    "cite-petersen-1891": "methods_and_theories/bibliography",
-    "cite-petersen-1879": "methods_and_theories/bibliography",
-    "cite-altshiller-court-1952": "methods_and_theories/bibliography",
-    "cite-pappus-synagoge": "methods_and_theories/bibliography",
-    "cite-wantzel-1837": "methods_and_theories/bibliography",
-    "cite-lemoine-1902": "methods_and_theories/bibliography",
     "petersen-ch_01_loci": "methods_and_theories/ch_01_loci/index",
     "petersen-ch_01_loci-en": "methods_and_theories/ch_01_loci/index",
     "petersen-ch_01_loci-sec_01_loci_of_points-de": "methods_and_theories/ch_01_loci/sec_01_loci_of_points/de",
@@ -2460,6 +2827,7 @@
     "methods-and-theories-title-de": "methods_and_theories/title-de",
     "sources": "sources/index",
     "source-petersen-1879-bsb": "sources/petersen-1879-bsb",
+    "cite-polya-1962": "sources/polya-1962",
     "usage": "usage/index"
   }
 }
