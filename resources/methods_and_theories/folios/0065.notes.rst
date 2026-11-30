@@ -1,0 +1,8 @@
+Folio 0065 (p. 49) — Philological & Scan Notes
+================================================
+
+- **Printed page**: Unnumbered chapter-opening page (``49`` inferred from sequence; signature ``4`` at bottom right under ``der``; omitted from body transcription).
+- **Headings**: Opens ``Zweites Kapitel.`` / ``Umformung der Figur.`` and section ``A. Parallelverschiebung.``.
+- **Layout**: Three transformation methods displayed as an indented list (``A. Parallelverschiebung,`` / ``B. Umlegung und`` / ``C. Drehung.``; ``und`` in roman type).
+- **Orthography**: 1879 spellings preserved verbatim (*einigermassen*, *Theil*, *reducirt*, *Oerter*, *Princip*, *Construction*, *zusammen zu rücken*, missing comma after *Methode*).
+- **Continuity**: Opens Chapter II; breaks mid-sentence at the bottom (``... einige Linien der Figur``) onto fol. ``0066`` (p. 50).

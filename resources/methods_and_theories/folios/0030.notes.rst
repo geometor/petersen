@@ -1,0 +1,8 @@
+Folio 0030 (p. 14) — Philological & Scan Notes
+===============================================
+
+- **Printed page**: ``14`` (centered header; omitted from body transcription).
+- **Typography & structure**: Preserves shared lead-in ``Ein Dreieck zu construiren aus`` before **37.**–**38.**, bold problem numbers ``**34.**``–``**46.**``, bold locus hints vs. roman problem reference ``(1).`` in **34.**, and separate hint paragraphs under **40.** and **44.**.
+- **Scan condition**: Slight ink smudges in the left margin beside **40.**–**41.** and over ``zwei`` in **39.**; faint print on ``38.``; all fully legible.
+- **Orthography**: Historical 1879 spelling preserved verbatim (*construiren*, *umschliessend*, *Verhältniss*, *Construction*, *rechtwinkeligen*, *theilen*).
+- **Continuity**: Opens mid-sentence completing **33.** from fol. ``0029`` (p. 13); breaks mid-sentence in **46.** (``... von dem aus``) onto fol. ``0031`` (p. 15).

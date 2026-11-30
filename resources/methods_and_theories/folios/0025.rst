@@ -1,0 +1,37 @@
+:folio: 0025
+:page: 9
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_01_loci_of_points
+:title: Seite 9 (Fol. 0025)
+:language: de
+:kind: body
+:status: ok
+
+.. picture:: 0025.g1.png
+   :alt: Archivalischer Holzschnitt (1879, Folio 0025, S. 9)
+   :caption: Archivalischer Holzschnitt (1879, Folio 0025, S. 9)
+
+.. picture:: 0025.g1.svg
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0025, 0025.g1)
+   :class: euclid-picture
+
+**h.** *Der geometrische Ort aller Punkte, für welche die Quadrate der Entfernungen von zwei gegebenen Punkten eine constante Differenz* :math:`a^2` *haben, ist eine senkrechte Gerade auf der Verbindungslinie der beiden Punkte.*
+
+:math:`A` und :math:`B` seien die gegebenen Punkte, :math:`P` einer der gesuchten, :math:`PD` sei senkrecht auf :math:`AB`. Jeder Punkt der :math:`PD` muss dann die verlangte Eigenschaft haben, denn betrachtet man z. B. :math:`P_1`, so hat man
+
+.. math::
+
+   \overline{AP_1}^2 = \overline{AD}^2 + \overline{P_1D}^2; \quad \overline{BP_1}^2 = \overline{BD}^2 + \overline{P_1D}^2,
+
+   \text{woraus } \overline{P_1B}^2 - \overline{P_1A}^2 = \overline{BD}^2 - \overline{AD}^2
+
+und auf dieselbe Weise
+
+.. math::
+
+   \overline{PB}^2 - \overline{PA}^2 = \overline{BD}^2 - \overline{AD}^2.
+
+Zeichnet man ein beliebiges rechtwinkeliges Dreieck, dessen eine Kathete :math:`a` ist, und beschreibt man um :math:`A` und :math:`B` als Mittelpunkte Kreise, deren Radien beziehungsweise gleich der Hypotenuse und der anderen Kathete sind, so geht die gesuchte Linie durch die Schnittpunkte dieser beiden Kreise. Die andere Kathete des rechtwinkeligen Dreiecks muss so gross genommen werden, dass die Kreise sich schneiden. Hier wurde vorausgesetzt, dass :math:`P` von :math:`B` die grössere Entfernung haben solle.
+
+*Zusatz 1.* Der geometrische Ort aller Punkte, von denen aus man gleich grosse Tangenten an zwei Kreise ziehen kann (welche dieselbe Potenz haben mit Beziehung auf die beiden Kreise), ist eine Gerade, senkrecht auf der Centrale (Radicalaxe, Potenzlinie der Kreise); man sieht nämlich leicht, dass die Punkte solche Entfernungen von den Kreismittelpunkten haben müssen, dass die Differenz der Quadrate derselben gleich der Differenz der Quadrate der Radien ist. Wenn die Kreise sich schneiden, geht die Potenzlinie durch die Durchschnittspunkte derselben. Die drei Potenzlinien für drei Kreise gehen durch denselben Punkt, das Potenzcentrum (Radicalcentrum). Dadurch bestimmt man leicht einen Punkt der Potenzlinie für 2 Kreise, welche sich nicht schneiden; man hat nur nöthig einen beliebigen Kreis zu zeichnen, der beide schneidet.

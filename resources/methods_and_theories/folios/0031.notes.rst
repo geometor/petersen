@@ -1,0 +1,7 @@
+Folio 0031 (p. 15) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``15`` (centered header; omitted from body transcription).
+- **Locus references**: Boldface locus letters ``e``, ``f``, ``b``, ``k``, ``h`` preserved in problem hints (e.g., ``**(e).**``, ``(**b** und **f**)``, ``(**h** Zus. 3)``).
+- **Orthography**: Historical 1879 spelling preserved verbatim (*rechtwinkeliges*, *Verhältniss*, *Oerter*, *stossen*, *Billard*, *construiren*).
+- **Continuity**: Opens mid-sentence from fol. ``0030`` (p. 14) completing Problem 46; breaks mid-sentence at the end of the italicized first rule (``... sondern man muss die gegebene Summe``) onto fol. ``0032`` (p. 16).

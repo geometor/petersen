@@ -1,0 +1,6 @@
+Folio 0084 (p. 68) — Philological & Scan Notes
+================================================
+
+- **Printed page & signature**: ``68`` (centered header); no gathering signature; omitted from body transcription.
+- **Orthography & compositor anomalies**: Preserved verbatim from the 1879 print: ``ausgedrückt werde:`` (missing ``-n`` in the *Anmerkung* to Problem 345), ``Halbirungslinien`` / ``Halbirungslinie``, ``halbirt``, ``reducirt``, ``folgendermassen``, ``Hauptaxe``, and elliptical ``die AD`` / ``der AB`` (Problem 346).
+- **Continuity**: Opens cleanly with Problem 342; breaks mid-sentence in Problem 347 (``... auf ihrer``) onto fol. ``0085`` (p. 69).

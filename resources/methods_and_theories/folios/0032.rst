@@ -1,0 +1,29 @@
+:folio: 0032
+:page: 16
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_01_loci_of_points
+:title: Seite 16 (Fol. 0032)
+:language: de
+:kind: body
+:status: ok
+
+*selber einführen; in der Regel macht man dies so, dass der eine Endpunkt auf einen gegebenen Punkt fällt.*
+
+*Man unterwerfe die Figur einer sorgfältigen Untersuchung um die Linien und Winkel zu finden, welche sich, ohne gegeben zu sein, leicht mit Hülfe der gegebenen Stücke bestimmen lassen.*
+
+*Darauf suche man einen solchen Theil der Figur ausfindig zu machen, welcher für sich durch die gegebenen Stücke bestimmt ist, und welcher also, wenn man ihn gleich zeichnet, als Ausgangspunkt für die Bestimmung des übrigen Theils der Figur dienen kann.* Hier kann man die Wahl zwischen mehreren Theilen haben und muss dann in der Regel den wählen, wodurch man gleich den grössten Theil der gesuchten Figur gezeichnet erhält. Besonders wird oft das Princip angewandt, nach **Dreiecken** mit drei bekannten Stücken zu suchen.
+
+Zur Einführung der Seiten eines Dreiecks oder von Summen und Differenzen aus diesen bedient man sich oft der vier Berührungskreise des Dreiecks. Auf jeder Seite liegen zwei Eckpunkte und vier Berührungspunkte, und der Abstand zwischen zwei beliebigen von diesen lässt sich einfach durch die Seiten des Dreiecks ausdrücken. Insbesondere beachte man, wenn :math:`s` den halben Dreiecksumfang bedeutet:
+
+a) Der einbeschriebene Kreis theilt die Seiten in die Stücke :math:`s - a`, :math:`s - b` und :math:`s - c`.
+
+b) Der Abstand von :math:`A` bis zu den Punkten, wo der Kreis mit dem Radius :math:`\rho_a` die Seiten :math:`b` und :math:`c` berührt, ist :math:`s`. Der Abstand dieser Berührungspunkte von dem Berührungspunkte des einbeschriebenen Kreises ist :math:`a`.
+
+c) Der innere und der eine äussere Berührungskreis berühren :math:`a` in Punkten, welche gleichweit von :math:`B` und :math:`C` entfernt sind, und deren Abstand von einander :math:`b - c` oder :math:`c - b` beträgt.
+
+**Beispiele.**
+
+**56.** Ein Viereck :math:`ABCD` zu construiren aus :math:`AB`, :math:`BC`, :math:`AC`, :math:`BD` und :math:`\angle D`.
+
+:math:`\triangle ABC` kann sofort gezeichnet werden; darauf bestimme man :math:`D`. (**a** und **e**).

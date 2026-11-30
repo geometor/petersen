@@ -1,0 +1,8 @@
+Folio 0029 (p. 13) — Philological & Scan Notes
+===============================================
+
+- **Printed page**: ``13`` (centered header; omitted from body transcription).
+- **Typography & math**: Bold problem labels ``**22.**``–``**33.**``; bold locus references (``**f**``, ``**e**``, ``**b**``, ``**a**``, ``**c**``, ``**k**``, ``**d**``, ``**h**``, ``**i**``) distinguished from roman problem cross-references (``16``, ``3 und 1``). In **28.**, ``A`` is set upright in the print, normalized to ``:math:`A```. Triangle symbols in **32.** rendered via ``\triangle``.
+- **Scan condition**: Minor ink smudges in the right margin beside **23.** and **28.**; do not affect legibility.
+- **Orthography**: Historical 1879 spelling preserved verbatim (*gleichschenkeliges*, *construiren*, *Theile*, *halbirt*, *Mediane selber*).
+- **Continuity**: Opens cleanly at **22.** after fol. ``0028`` (p. 12); breaks mid-sentence in **33.** (``... mit zwei gegebenen``) onto fol. ``0030`` (p. 14).

@@ -1,0 +1,41 @@
+:folio: 0073
+:page: 57
+:book: Methoden und Theorien (1879)
+:section: ch_02_transformation
+:unit: ch_02_transformation/sec_01_parallel_translation
+:title: Seite 57 (Fol. 0073)
+:language: de
+:kind: body
+:status: ok
+
+**281.** Ein Trapez zu construiren aus den Diagonalen, dem Winkel derselben, und der Summe oder Differenz zweier aneinanderstossender Seiten.
+
+**282.** Ein Dreieck zu construiren aus :math:`m_a`, :math:`\angle (m_b, m_c)` und dem Flächeninhalt.
+
+**283.** In einem Dreieck :math:`ABC`, in dem :math:`\angle B = R`, soll man eine Transversale :math:`XY` von gegebener Länge so ziehen, dass :math:`\overline{AX}^2 + \overline{XY}^2 + \overline{YC}^2` gleich einem gegebenen Quadrate ist.
+
+Der Punkt :math:`Y` (s. 264) wird durch **a** bestimmt.
+
+**284.** Ein Sehnenviereck zu construiren aus den Diagonalen, dem Winkel derselben und dem Winkel zwischen der einen Diagonale und einer Seite.
+
+**285.** Ein Viereck zu construiren aus den Diagonalen, dem Winkel derselben, dem Verhältniss zweier aneinanderstossender Seiten und dem Winkel zwischen den beiden anderen Seiten.
+
+**286.** Um ein gegebenes Dreieck das grösstmögliche gleichseitige Dreieck zu beschreiben.
+
+**287.** Ein Viereck zu construiren aus zwei gegenüberliegenden Winkeln, dem Flächeninhalte und den beiden Linien, welche die Mitten von zwei gegenüberliegenden Seiten verbinden.
+
+Der Winkel zwischen den beiden gegebenen Linien wird durch diese und den Flächeninhalt bestimmt. Nun lässt sich die allgemeine Verschiebung für das Viereck anwenden.
+
+**288.** Ein Viereck :math:`ABCD` zu construiren aus :math:`AB`, :math:`CD`, :math:`\angle BAC`, :math:`\angle ACD` und :math:`\angle BDA`.
+
+**289.** Ein Viereck zu construiren aus zwei gegenüberliegenden Seiten und allen Winkeln.
+
+**290.** Ein Trapez zu construiren aus den Diagonalen, dem Winkel derselben und einer Seite.
+
+**291.** Ein Viereck zu construiren aus drei Seiten und den Winkeln an der vierten.
+
+**292.** Ein Viereck :math:`ABCD` zu construiren aus :math:`AB`, :math:`CD`, :math:`AC`, :math:`\angle ABD` und :math:`\angle BDC`.
+
+**293.** Ein Viereck zu construiren aus :math:`\angle BCA`, :math:`\angle CAD`, den Diagonalen und dem Winkel zwischen diesen.
+
+**294.** Gegeben sind zwei Parallelen :math:`L` und :math:`M`, eine dritte Gerade

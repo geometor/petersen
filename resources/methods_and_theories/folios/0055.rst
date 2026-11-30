@@ -1,0 +1,24 @@
+:folio: 0055
+:page: 39
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_04_inversion
+:title: Seite 39 (Fol. 0055)
+:language: de
+:kind: body
+:status: ok
+
+**201.** In einen Kreis ein Dreieck :math:`ABC` zu beschreiben, so dass jede Seite durch einen gegebenen Punkt (:math:`a`, :math:`b` und :math:`c`) geht.
+
+Man verfährt wie in der vorigen Aufgabe, wobei man nur drei Inversionen anstatt vier erhält. Die Folge hiervon ist indessen, dass :math:`PA` und :math:`P_1A` keine gerade Linie bilden, da die Winkel mit dem Kreise entgegengesetzte Vorzeichen bekommen. Man invertire deshalb einen der Punkte, in welchen :math:`Pa` den Kreis schneidet, um :math:`a`, :math:`b` und :math:`c`; der dadurch gefundene Punkt sei :math:`Q`. Die Linien :math:`aP` und :math:`PA` sind dann nach der Inversion übergegangen in :math:`QP_1` und :math:`P_1A`, welche deshalb denselben Winkel mit einander bilden wie die beiden ersten Linien. Diese Winkel haben dasselbe Vorzeichen (den Grund hierfür begreift man leicht, wenn man den Inversionen folgt; die geraden Linien entsprechen sich paarweise, aber ihre Durchschnittspunkte entsprechen sich nicht), und die vier Linien begrenzen deshalb ein Sehnenviereck, so dass :math:`A` durch einen Kreis durch :math:`P`, :math:`P_1` und den Durchschnittspunkt von :math:`aP` und :math:`P_1Q` bestimmt wird.
+
+Die Lösung lässt sich leicht auf jedes Polygon von ungerader Seitenzahl ausdehnen.
+
+.. unit-break:: ch_01_loci/sec_05_loci_in_general
+
+Geometrische Oerter im Allgemeinen.
+-----------------------------------
+
+Ausser den geometrischen Oertern, welche im Vorhergehenden Erwähnung fanden, giebt es viele, welche häufig angewandt werden, deren einzelne Aufführung aber zu weitläufig werden würde. Man muss deshalb bei jeder Aufgabe, bei welcher die früher erwähnten Oerter sich nicht anwenden lassen, selbst suchen gerade Linien oder Kreise zu finden, welche geometrische Oerter für die Punkte der Figur sind. Eine genau ausgeführte Zeichnung kann hier ein, allerdings wenig wissenschaftliches, aber sehr practisches Hülfsmittel abgeben.
+
+Häufig kommt es vor, dass man, wenn man eine Figur in einer gewissen bestimmten Lage zeichnen soll, dieselbe nach Fortnahme einer der gestellten Bedingungen in einer zum Theil willkührlichen Lage zeichnen, und darauf durch paralleles Verschieben

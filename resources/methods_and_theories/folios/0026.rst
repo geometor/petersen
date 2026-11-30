@@ -1,0 +1,43 @@
+:folio: 0026
+:page: 10
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_01_loci_of_points
+:title: Seite 10 (Fol. 0026)
+:language: de
+:kind: body
+:status: ok
+
+*Zusatz 3.* Der geometrische Ort für die Mittelpunkte der Kreise, welche zwei gegebene Kreise unter einem Durchmesser schneiden, ist eine Gerade, senkrecht auf der Centrale in demselben Abstand von dem einen Kreismittelpunkt wie die Potenzlinie von dem anderen.
+
+*Zusatz 2.* Der geometrische Ort für die Mittelpunkte aller Kreise, welche zwei gegebene Kreise rechtwinkelig schneiden (so dass die im Durchschnittspunkt an beide gelegten Tangenten rechte Winkel bilden), ist die Potenzlinie der Kreise.
+
+**i.** *Der geometrische Ort aller Punkte, für welche die Quadrate der Entfernungen von zwei gegebenen Punkten eine constante Summe* :math:`a^2` *haben, ist ein Kreis, dessen Mittelpunkt auf der Mitte der Verbindungslinie der beiden Punkte liegt.*
+
+.. picture:: 0026.g1.png
+   :alt: Archivalischer Holzschnitt (1879, Folio 0026, S. 10)
+   :caption: Archivalischer Holzschnitt (1879, Folio 0026, S. 10)
+
+.. picture:: 0026.g1.svg
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0026, 0026.g1)
+   :class: euclid-picture
+
+:math:`A` und :math:`B` seien die gegebenen Punkte, :math:`P` einer der gesuchten. Zieht man die Mediane :math:`PC`, hat man wie bekannt
+
+.. math::
+
+   \overline{AP}^2 + \overline{BP}^2 = 2\overline{PC}^2 + \frac{1}{2}\overline{AB}^2
+
+   \text{oder } \overline{PC}^2 = \frac{1}{2}a^2 - \frac{1}{4}\overline{AB}^2.
+
+Die gesuchten Punkte haben also constanten Abstand von :math:`C`. Um auf :math:`AB` die Punkte zu bestimmen, durch welche der Kreis geht, trage man :math:`\angle BAD = 45^\circ` in :math:`A` an. Von :math:`B` beschreibe man mit dem Radius :math:`a` einen Bogen, welcher :math:`AD` in den Punkten :math:`D` und :math:`D_1` schneidet. Fällt man nun von :math:`D` und :math:`D_1` Senkrechte auf :math:`AB`, so sind ihre Fusspunkte :math:`E` und :math:`E_1` die gesuchten Punkte, denn
+
+.. math::
+
+   a^2 = \overline{DE}^2 + \overline{EB}^2 \text{ und } a^2 = \overline{D_1E_1}^2 + \overline{E_1B}^2,
+
+   \text{aber } DE = AE \text{ und } D_1E_1 = AE_1.
+
+**k.** *Der geometrische Ort für alle Punkte, deren Abstände von zwei gegebenen Geraden eine gegebene Summe oder Differenz haben, ist ein System von vier geraden Linien.*
+
+Die gegebenen Geraden seien :math:`AB` und :math:`AC`, :math:`P` einer der gesuchten Punkte, also :math:`PC + PE = a`. Macht man :math:`PD = PE`, muss der geometrische Ort für :math:`D` aus zwei Geraden bestehen, die der :math:`AC` im Abstande :math:`a` parallel sind. Diese seien :math:`BD` und :math:`D_1B_1`.

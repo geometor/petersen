@@ -1,0 +1,7 @@
+Folio 0074 (p. 58) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``58`` (centered header; omitted from body transcription).
+- **Typography**: Bold problem labels ``**295.**``–``**304.**``.
+- **Orthography**: 1879 spellings preserved verbatim (*Verhältniss*, *Verhältnisse*, *construiren*, *theilt*); printer's typo *gegenüberliegen* (for *gegenüberliegenden*) in **304.** preserved verbatim.
+- **Continuity**: Completes Problem **294.** from fol. ``0073`` (p. 57) and ends cleanly with Problem **304.** before fol. ``0075`` (p. 59).

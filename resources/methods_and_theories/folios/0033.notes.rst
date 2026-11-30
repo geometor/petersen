@@ -1,0 +1,10 @@
+Folio 0033 (p. 17) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``17`` (centered header; omitted from body transcription).
+- **Printer signature**: ``2`` at bottom right beneath the last line of Problem 73 (omitted from body transcription).
+- **Emended printer errors**:
+  - Problem 67, line 4: printed ``Kreisperipherle`` (wrong-fount ``l`` for ``i``), transcribed as ``Kreisperipherie``.
+  - Problem 73, line 3: printed ``und`` shows a smudged/battered ``d``; ``um`` (line 3) is printed as ``um`` with a slightly damaged ``m`` or ``und``-like ink blot (``um ein Stück``).
+- **Editorial note**: In Problems 59–61, the translator writes ``dessen Seiten h_a und w_a sind`` (etc.), referring to the auxiliary right triangle formed by those segments; preserved verbatim.
+- **Continuity**: Opens cleanly at Problem 57 and breaks mid-sentence in Problem 73 (``... und verbinde dann``) onto fol. ``0034`` (p. 18).

@@ -1,0 +1,45 @@
+:folio: 0051
+:page: 35
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_04_inversion
+:title: Seite 35 (Fol. 0051)
+:language: de
+:kind: body
+:status: ok
+
+Geraden einer gegebenen Curve :math:`K` folgt. Auf der Geraden bestimme man einen Punkt :math:`A_1` derartig, dass :math:`PA \cdot PA_1 = I`, wo :math:`I` (die Inversionspotenz) constant ist (positiv oder negativ). Der Punkt :math:`A_1` wird dann eine Curve :math:`K_1` beschreiben. Von den Curven :math:`K` und :math:`K_1` heisst die eine die *inverse* Curve der anderen (die transformirte durch reciproke Radien). :math:`A` und :math:`A_1` heissen *correspondirende* Punkte.
+
+.. picture:: 0051.g1.png
+   :alt: Archivalischer Holzschnitt (1879, Folio 0051, S. 35)
+   :caption: Archivalischer Holzschnitt (1879, Folio 0051, S. 35)
+
+.. picture:: 0051.g1.svg
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0051, 0051.g1)
+   :class: euclid-picture
+
+*Die inverse Curve einer geraden Linie ist ein Kreis durch das Inversionscentrum.*
+
+:math:`PB` sei senkrecht auf der gegebenen Geraden und :math:`B_1` sei der :math:`B` correspondirende Punkt, während :math:`A` und :math:`A_1` zwei andere correspondirende Punkte seien. Aus
+
+.. math::
+
+   PA \cdot PA_1 = PB \cdot PB_1.
+
+folgt dann, dass die Dreiecke :math:`BPA` und :math:`A_1PB_1` ähnlich sind, so dass :math:`\angle PA_1B_1 = R`. Der geometrische Ort für :math:`A_1` ist deshalb ein Kreis mit dem Durchmesser :math:`PB_1`.
+
+Geht die gegebene Gerade durch das Inversionscentrum, so ist sie ihre eigene inverse Curve.
+
+Durchläuft :math:`A_1` die Kreislinie, so wird :math:`A` die Gerade durchlaufen; *die inverse Curve eines durch das Inversionscentrum gehenden Kreises ist deshalb eine Gerade.*
+
+*Die inverse Curve eines Kreises, welcher nicht durch das Inversionscentrum geht, ist ein Kreis, und das Inversionscentrum ist ein Aehnlichkeitspunkt für diesen und den gegebenen.*
+
+.. picture:: 0051.g2.png
+   :alt: Archivalischer Holzschnitt (1879, Folio 0051, S. 35)
+   :caption: Archivalischer Holzschnitt (1879, Folio 0051, S. 35)
+
+.. picture:: 0051.g2.svg
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0051, 0051.g2)
+   :class: euclid-picture
+
+:math:`B` und :math:`B_1` seien zwei correspondirende Punkte, während :math:`PB` den Kreis zum zweiten Male in :math:`D` schneidet. Beide Producte :math:`PB \cdot PB_1` und :math:`PB \cdot PD` sind dann constant, und deshalb ist auch

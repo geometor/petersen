@@ -1,0 +1,6 @@
+Folio 0117 — S. 101 (1879)
+==========================
+
+- **Seitenzahl**: ``101`` (ohne Bogensignatur).
+- **Anschluss**: Beginnt mit der Auflösung von **402.**; bricht am Seitenende mitten im Wort ab (``Berührungs-`` → ``0118`` ``punkte zwischen A...``).
+- **Typographie & Textkritik**: Z. 17 enthält den Druckfehler ``betrachtede`` statt *betrachtete* (diplomatisch bewahrt); Seiten- und Aufgabenverweise ``(S. 56)``, ``401``, ``201`` recte; historische Orthographie (*specieller*, *grossem*, *reduciren*, *construirende*, *Inversionscentra*).

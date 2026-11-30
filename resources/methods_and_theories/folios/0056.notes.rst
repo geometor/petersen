@@ -1,0 +1,10 @@
+Folio 0056 (p. 40) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``40`` (centered header; omitted from body transcription).
+- **Typography & scan observations**:
+  - Line 2: dropped/missing period after ``bringen kann`` before ``Die geometrischen Oerter`` (preserved verbatim as ``bringen kann Die``).
+  - Problem 202: colon after ``abschneidet:`` preserved.
+  - Problem 203, line 3: tiny print speck above/after ``von`` (not punctuation).
+  - Orthography: 1879 spellings preserved (*beziehungsweise*, *congruent*, *concentrische*, *concentrischen*, *Gerade*).
+- **Continuity**: Completes the sentence from fol. ``0055`` (``oder durch Drehen...``) and breaks mid-word at the bottom of Problem 209 (``... concentrischen Kreisen ab-``) onto fol. ``0057`` (p. 41).

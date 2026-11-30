@@ -1,0 +1,54 @@
+:folio: 0116
+:page: 100
+:book: Methoden und Theorien (1879)
+:section: appendix/sec_02_circle_systems
+:unit: appendix/sec_02_circle_systems
+:title: S. 100 (fol. 0116) — Beispiele: Aufgaben 398–402
+:language: de
+:kind: body
+:status: ok
+
+**398.** Einen Kreis zu zeichnen, welcher zwei gegebene Kreise gleich-
+artig berührt und eine durch den äusseren Aehnlichkeitspunkt
+der Kreise gehende gegebene Gerade unter einer gegebenen
+Sehne schneidet.
+
+**399.** Gegeben sind zwei Kreise :math:`A` und :math:`B`, sowie die Punkte :math:`D`,
+:math:`E` und :math:`F`; man soll durch :math:`D` einen Kreis :math:`C` so ziehen, dass
+die Potenzlinie für :math:`A` und :math:`C` durch :math:`E`, und die Potenzlinie
+für :math:`B` und :math:`C` durch :math:`F` geht.
+
+**400.** In einem Viereck :math:`ABCD` liegt die Seite :math:`AB` fest, und die
+Verhältnisse zwischen den Abschnitten der Diagonalen sind
+constant; man bestimme den geometrischen Ort für :math:`CD`.
+
+Die Diagonalen mögen sich in :math:`O` schneiden, und es sei
+
+.. math::
+
+   AO : OC = m : n; \qquad BO : OD = p : q;
+
+man nehme an, dass der Punkt :math:`O`, welcher beliebig ist, eine
+gewisse Curve :math:`K` durchlaufe. Multiplicirt man diese mit Be-
+ziehung auf :math:`A` mit :math:`\frac{m + n}{m}` und mit Beziehung auf :math:`B` mit
+:math:`\frac{p + q}{p}`, so erhält man die Curven, welche gleichzeitig von :math:`C`
+und :math:`D` durchlaufen werden; dieselben sind ähnlich nach dem
+Verhältniss :math:`\frac{p(m + n)}{m(p + q)}` und ihr Aehnlichkeitspunkt ist ein
+auf der Linie :math:`AB` belegener Punkt :math:`M`. (**11.** Zusatz 2). Da
+nun :math:`C` und :math:`D` homologe Punkte sind, geht die Linie :math:`CD`
+durch :math:`M`, da das Verhältniss :math:`MC : MD` gleich dem angege-
+benen ist. Auf dieselbe Weise ist ersichtlich, dass das Ver-
+hältniss :math:`MB : MA` constant ist, so dass :math:`M` ein fester Punkt
+und also der geometrische Ort für :math:`CD` wird.
+
+**401.** Einen Kreis zu zeichnen, welcher zwei gegebene Kreise be-
+rührt und durch einen gegebenen Punkt geht.
+
+Man kennt die Potenz des Aehnlichkeitspunktes der gege-
+benen Kreise mit Beziehung auf den gesuchten Kreis. Da-
+durch lässt sich noch ein Punkt von diesem bestimmen, und
+die Aufgabe ist nun auf 238 reducirt.
+
+**402.** Einen Kreis zu zeichnen, welcher durch einen gegebenen
+Punkt geht und eine gegebene Gerade sowie einen gegebenen
+Kreis berührt.

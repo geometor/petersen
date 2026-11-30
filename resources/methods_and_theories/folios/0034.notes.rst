@@ -1,0 +1,7 @@
+Folio 0034 (p. 18) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``18`` (centered header; omitted from body transcription).
+- **Typography**: Problem 80 prints *n* in italics followed directly by roman ``eck`` (``*n*\ eck``). Problem 73's bold locus reference ``**c**`` preserved.
+- **Orthography**: 1879 spellings preserved verbatim (*mittelst*, *Fusspunkt*, *regelmässiges*, *ergiebt*).
+- **Continuity**: Completes Problem 73 from fol. ``0033`` (p. 17) and breaks mid-sentence at the end of Problem 87 (``... Das``) onto fol. ``0035`` (p. 19).

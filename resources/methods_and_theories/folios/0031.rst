@@ -1,0 +1,35 @@
+:folio: 0031
+:page: 15
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_01_loci_of_points
+:title: Seite 15 (Fol. 0031)
+:language: de
+:kind: body
+:status: ok
+
+die drei Seiten gleich gross erscheinen (unter gleichen Winkeln gesehen werden). **(e).**
+
+**47.** Einen Punkt zu bestimmen, von dem aus drei gegebene Kreise gleich gross erscheinen.
+
+Die Abstände des Punktes von den Kreismittelpunkten müssen sich wie die Radien verhalten; man findet deshalb den Punkt durch **f**.
+
+**48.** Ein Dreieck zu construiren aus :math:`a`, :math:`h_a` und :math:`b : c`. (**b** und **f**).
+
+**49.** In einem gegebenen Viereck einen Punkt zu bestimmen, dessen Abstände von den zwei gegenüberliegenden Seiten eine gegebene Summe und von den beiden anderen ein gegebenes Verhältniss haben.
+
+**50.** Auf einer gegebenen Kreisperipherie einen Punkt so zu bestimmen, dass die Summe seiner Abstände von zwei gegebenen Geraden ein Minimum werde. **(k).**
+
+**51.** Einen Kreis zu construiren, der drei gegebene Kreise rechtwinkelig schneidet. (**h** Zus. 3).
+
+**52.** Einen Kreis zu construiren, der drei gegebene Kreise unter Durchmessern schneidet. (**h** Zus. 2).
+
+**53.** In einen gegebenen Kreis soll ein rechtwinkeliges Dreieck so beschrieben werden, dass die Katheten jede durch einen gegebenen Punkt gehen. **(e).**
+
+**54.** In einen gegebenen Kreis soll ein rechtwinkeliges Dreieck beschrieben werden; man kennt den einen spitzen Winkel und einen Punkt der einen Kathete. **(e).**
+
+**55.** Auf einem kreisförmigen Billard liegen zwei Bälle auf demselben Durchmesser; wie muss man den einen stossen, damit er nach dem Zurückprallen den anderen trifft? **(f).**
+
+Bei den vorhergehenden Aufgaben konnte man ohne weiteres geometrische Oerter anwenden, da entweder unmittelbar ein Punkt bestimmt werden sollte, oder es sich gleich herausstellte, dass die Aufgabe durch Bestimmung eines solchen gelöst sei. Ist das nicht der Fall, so wende man folgende Regeln an:
+
+*Man führe die gegebenen Stücke in die Figur ein; ist z. B. die Summe zweier Linien gegeben, so genügt es nicht, dass diese Linien einzeln vorkommen, sondern man muss die gegebene Summe*

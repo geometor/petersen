@@ -1,7 +1,7 @@
 :layout: book
 :order: 5
 :folio: 0055
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_05_loci_in_general:
 .. _petersen-ch_01_loci-sec_05_loci_in_general-en:
@@ -26,8 +26,18 @@ Geometrical Loci in General (pp. 39–41, Problems 202–219)
 
 By treating a sought configuration as a rigid body with one degree of freedom, unknown vertices describe standard linear or circular tracks whose intersections with the remaining constraints determine the complete solution.
 
+.. folio:: 0056
+   :page: 40
+
+.. folio:: 0057
+   :page: 41
+
+.. folio:: 0058
+   :page: 42
+
 .. toctree::
    :hidden:
 
+   de
    summary
    notes

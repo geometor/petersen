@@ -1,0 +1,57 @@
+:folio: 0037
+:page: 21
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_01_loci_of_points
+:title: Seite 21 (Fol. 0037)
+:language: de
+:kind: body
+:status: ok
+
+von einem gegebenen Winkel ein Dreieck von gegebenem Umfang abschneidet.
+
+Einer der äusseren Berührungskreise des Dreiecks lässt sich construiren.
+
+**105.** Ein Dreieck zu construiren aus :math:`A`, :math:`w_a` und :math:`a + b + c`.
+
+**106.** Ein Dreieck zu construiren aus :math:`A`, :math:`\rho` und :math:`a + b + c`.
+
+**107.** Ein Dreieck zu construiren aus :math:`A`, :math:`r` und :math:`a + b + c`.
+
+Da :math:`a` bekannt ist, reducirt sich die Aufgabe auf 73 oder 137.
+
+**108.** Ein Dreieck zu construiren aus :math:`\rho`, :math:`\rho_a` und :math:`w_a`.
+
+Durch :math:`\rho` und :math:`\rho_a` ist :math:`h_a` bestimmt.
+
+**109.** Ein Dreieck zu construiren aus :math:`\rho`, :math:`\rho_a` und :math:`b - c`.
+
+:math:`b - c` ist der Abstand zwischen zwei Berührungspunkten.
+
+**110.** Ein Dreieck zu construiren aus :math:`a`, :math:`\rho` und :math:`b + c`.
+
+:math:`s` und :math:`a` sind bekannt und bestimmen zwei Berührungspunkte so wie den einen Eckpunkt.
+
+**111.** Ein Dreieck zu construiren aus :math:`a`, :math:`\rho` und :math:`b - c`.
+
+**112.** Ein Dreieck zu construiren aus :math:`h_a`, :math:`\rho` und :math:`a + b + c`.
+
+Man kennt :math:`a`.
+
+**113.** Ein Dreieck zu construiren aus :math:`a`, :math:`\rho_b` und :math:`\rho_c`.
+
+Das Stück zwischen den Berührungspunkten der beiden Kreise ist bekannt.
+
+**114.** Ein Dreieck zu construiren aus :math:`\rho_a`, :math:`\rho_b` und :math:`a + b`.
+
+Das Stück zwischen den Berührungspunkten der beiden Kreise ist bekannt.
+
+**115.** Ein Dreieck zu construiren aus :math:`\rho_b`, :math:`\rho_c` und :math:`B - C`.
+
+Der Winkel zwischen :math:`BC` und der Centrale der beiden Kreise ist bekannt.
+
+**116.** Ein Dreieck zu construiren aus :math:`a`, :math:`b + c` und :math:`w_a`.
+
+Da die Mittelpunkte des inneren und äusseren Berührungskreises und die Durchschnittspunkte ihrer gemeinschaftlichen Tangenten harmonische Punkte sind, so müssen die Projectionen derselben auf :math:`AB` auch harmonische Punkte sein. Von diesen vier Punkten kennt man drei und bestimmt also leicht den vierten.
+
+Leichter lässt sich die Aufgabe lösen, wenn man :math:`w_a` hinlegt und :math:`B` und :math:`C` dadurch bestimmt, dass ihre Abstände von den

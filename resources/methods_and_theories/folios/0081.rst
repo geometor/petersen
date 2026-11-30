@@ -1,0 +1,38 @@
+:folio: 0081
+:page: 65
+:book: Methoden und Theorien (1879)
+:section: ch_02_transformation
+:unit: ch_02_transformation/sec_02_replacing
+:title: Seite 65 (Fol. 0081)
+:language: de
+:kind: body
+:status: ok
+
+Man bringe das Dreieck :math:`ABY` in die Lage :math:`BAY_1`, so dass :math:`\angle XAY_1` der gegebene Winkel ist.
+
+**334.** Ein Dreieck zu construiren aus :math:`A`, :math:`\rho` und :math:`c - b`.
+
+Nennt man den Mittelpunkt des einbeschriebenen Kreises :math:`O`, so kennt man von dem Dreieck :math:`BOC` drei Stücke, nämlich :math:`\angle O`, die Höhe :math:`OF` und den Abstand des Punktes :math:`F` von der Mitte von :math:`BC`.
+
+**335.** Ein Dreieck zu construiren aus :math:`\rho`, :math:`c - b` und :math:`C - B`.
+
+Man zeichne dasselbe Dreieck wie bei der vorhergehenden Aufgabe.
+
+.. unit-break:: ch_02_transformation/sec_03_axial_reflection
+
+Drehung um eine Axe
+--------------------
+
+ist nur ein besonderer Fall der Umlegung, aber sie wird so oft angewandt, dass sie verdient besonders hervorgehoben zu werden. Man sucht durch diese dieselben Vortheile zu erreichen, indem man einen Theil der Figur sich um eine gerade Linie drehen lässt, so dass die beiden Lagen mit Beziehung auf diese symmetrisch werden. Hierdurch löst man zum Beispiel leicht die allgemeine Aufgabe:
+
+**336.** *Eine gerade Linie, senkrecht auf einer gegebenen, so zu legen, dass zwei gegebene Curven von ihr gleiche Stücke abschneiden.*
+
+Dreht man nämlich die eine Curve um die gegebene Linie als Axe, so wird sie die andere in den gesuchten Punkten schneiden.
+
+**337.** Ein Quadrat so zu legen, dass zwei gegenüberliegende Eckpunkte auf eine gegebene Gerade und die beiden anderen auf zwei gegebene Kreisperipherien fallen (336).
+
+**338.** Auf einer gegebenen Geraden einen Punkt :math:`X` zu bestimmen, dessen Verbindungslinien mit zwei gegebenen Punkten :math:`A` und :math:`B` auf derselben Seite der Linie gleiche Winkel mit der gegebenen Linie bilden.
+
+Dreht man den einen der gegebenen Punkte :math:`A` um die gegebene Gerade bis in die Lage :math:`A_1` so ist :math:`BXA_1` eine gerade Linie.
+
+*Anmerkung.* Diese Aufgabe kommt oft in der Natur vor, da ein elastischer Körper, welcher gegen eine Ebene gestossen

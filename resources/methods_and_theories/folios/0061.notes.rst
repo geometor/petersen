@@ -1,0 +1,9 @@
+Folio 0061 (p. 45) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``45`` (centered header; omitted from body transcription).
+- **Typography & orthography**:
+  - Bold locus reference ``(**o**)`` in Problem 231.
+  - 1879 spellings preserved (*Halbirungslinie*, *theilen*, *Verhältniss*, *umbeschriebenen*, *rechtwinkeligen*).
+  - Tiny speck in the upper-left margin; negligible print flecks near Problem 228.
+- **Continuity**: Opens cleanly at Problem 226 and breaks mid-sentence in the solution of Problem 232 (``... Diese erhält man, wenn``) onto fol. ``0062`` (p. 46).

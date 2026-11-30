@@ -1,0 +1,41 @@
+:folio: 0035
+:page: 19
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_01_loci_of_points
+:title: Seite 19 (Fol. 0035)
+:language: de
+:kind: body
+:status: ok
+
+:math:`\triangle BDC` lässt sich also ohne weiteres construiren, und man bestimmt dann :math:`A` mit Hülfe von **c**.
+
+**88.** Ein Dreieck zu construiren aus :math:`c`, :math:`w_a` und :math:`B - C`.
+
+Das Dreieck, in dem :math:`c` und :math:`w_a` Seiten sind, lässt sich sofort construiren, da :math:`\angle (w_a, a) = 90^\circ - \frac{1}{2} (B - C)`.
+
+**89.** Ein Trapez aus den Diagonalen, einer der parallelen Seiten und einem Winkel zu construiren.
+
+**90.** Gegeben ist eine Gerade, auf derselben der Punkt :math:`A` und ausserhalb derselben der Punkt :math:`P`. Man soll auf der gegebenen Geraden einen solchen Punkt :math:`X` bestimmen, dass :math:`AX + XP = m`, wo :math:`m` gegeben ist. (:math:`AX` ist mit Vorzeichen zu nehmen).
+
+Man trage :math:`m` auf der gegebenen Geraden von :math:`A` aus ab; :math:`X` lässt sich dann durch **c** bestimmen.
+
+**91.** Gegeben sind zwei Punkte :math:`A` und :math:`B`, und eine durch :math:`B` gehende Gerade; auf dieser Geraden sollen zwei Punkte :math:`X` und :math:`Y` in gleicher Entfernung von :math:`B` so bestimmt werden, dass :math:`XY` von :math:`A` aus unter einen gegebenen Winkel gesehen werde.
+
+Man verlängere :math:`AB` bis :math:`C`, so dass :math:`BC = AB`.
+
+**92.** Gegeben sind zwei Parallelen, auf der einen ein Punkt :math:`A`, auf der anderen ein Punkt :math:`B`, und zwischen den Parallelen ein Punkt :math:`O`. Man soll durch :math:`O` eine Gerade ziehen, welche die Parallelen in :math:`X` und :math:`Y` so schneidet, dass :math:`AX` und :math:`BY` (mit Vorzeichen genommen) eine gegebene Summe haben.
+
+Die Gerade geht durch die Mitte von :math:`AC`, wenn :math:`YC = AX`.
+
+**93.** Ein Dreieck zu construiren aus :math:`a`, :math:`A` und :math:`CD \cdot b`, worin :math:`D` den Fusspunkt von :math:`h_b` bedeutet.
+
+Der Fusspunkt von :math:`h_b` lässt sich leicht bestimmen.
+
+**94.** Ein Dreieck zu construiren aus :math:`B`, :math:`c - a` und der Differenz der beiden Abschnitte, in welche :math:`b` durch :math:`h_b` getheilt wird.
+
+Trägt man die gegebenen Differenzen als :math:`AD` und :math:`AE` auf :math:`AB` und :math:`AC` ab, so ist :math:`\angle AED` bekannt. (:math:`BE = BD = BC`).
+
+**95.** Gegeben sind drei Punkte :math:`A`, :math:`B`, :math:`C` und eine durch :math:`A` gehende Gerade. Man soll einen Kreis beschreiben, der durch :math:`A` und :math:`B` geht und die gegebene Gerade in einem solchen Punkte :math:`D` schneidet, dass :math:`DC` eine Tangente des Kreises ist.
+
+:math:`\angle BDC = \angle BAD`, wonach sich :math:`D` leicht auffinden lässt.

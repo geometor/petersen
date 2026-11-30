@@ -1,0 +1,7 @@
+Folio 0077 (p. 61) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``61`` (centered header; omitted from body transcription; no gathering signature).
+- **Typography**: Italicized method subheadings ``2) *Die gegebenen Stücke in die Figur einzuführen.*`` and ``3) *Gleichgrosse Linien oder Winkel zur Deckung zu bringen*;``; bold problem labels ``**313.**``–``**317.**``; Greek letters ``\gamma`` and ``\beta`` in **317.**.
+- **Orthography & printer anomalies**: 1879 spellings preserved verbatim (*construiren*, *gleichschenkeligen*, *thut*, *eliminiren*, *Verhältniss*, *Theil*, *multiplicire*, missing comma after *bringen* in *um dieselben zur Deckung zu bringen lässt man*). Two compositor typos preserved verbatim: (1) *geichgrossen* (for *gleichgrossen*, missing ``l`` with a small handwritten cursive ``l`` inserted above the gap in the BSB copy) in item ``3)``; (2) *nnd* (turned ``u`` in *und*) in **316.**. Minor ink speck after ``Kreis`` on line 1 is not punctuation.
+- **Continuity**: Completes Problem **312.** from fol. ``0076`` (p. 60); breaks mid-sentence at the end of Problem **317.** (``... \beta von``) onto fol. ``0078`` (p. 62, continuing ``AC und \alpha von BC.``).

@@ -1,7 +1,7 @@
 :layout: book
 :order: 1
 :folio: 0065
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_02_transformation-sec_01_parallel_translation:
 .. _petersen-ch_02_transformation-sec_01_parallel_translation-en:
@@ -62,11 +62,6 @@ Parallel Translation (pp. 49–59, Problems 246–308)
       :alt: Calibrated interactive SVG diagram of Petersen Chapter II.A parallel translation of a quadrilateral
       :class: euclid-picture
 
-.. picture:: /_static/figures/unit04-trapezoid-translation.svg
-   :class: euclid-picture
-
-**Figure 4.1 — Petersen's Problem 259 (p. 49): Trapezoid from its Four Sides via Parallel Translation.** Translating leg :g:`/ B C /` (:math:`c = 13`) parallel to upper base :g:`/ C D /` (:math:`b = 5`) into :g:`/ E D /` gathers all four given lengths into the Euclidean three-side auxiliary triangle :g:`< A E D >` with base :math:`AE = a - b = 14`, :math:`AD = d = 15`, and :math:`ED = c = 13`. Reversing the translation along parallelogram :math:`EBCD` yields :g:`< A B C D >` on the exact integer lattice.
-
 Canonical Parallel-Translation Paradigms (Problems 259–308)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -76,6 +71,12 @@ Canonical Parallel-Translation Paradigms (Problems 259–308)
 * **Placing a Segment Equal & Parallel to a Given Line Between Two Curves** (*pp. 51–52, Problems 271–274*):
   *To place a line with its extremities in two given curves* :math:`K_1, K_2`\ *, the line being equal and parallel to a given vector* :math:`\vec{m}`. Translate curve :math:`K_1` parallel to :math:`\vec{m}` through distance :math:`|\vec{m}|`; its intersections with :math:`K_2` are the exact endpoints! Applied in **Problem 274** (*p. 52*) to marine navigation between two subtended-angle arcs.
 
+.. folio:: 0068
+   :page: 52
+
+.. folio:: 0069
+   :page: 53
+
 .. folio:: 0070
    :page: 54
 
@@ -83,13 +84,29 @@ Canonical Parallel-Translation Paradigms (Problems 259–308)
   *[p. 52]* A potent variant of parallel translation applies when a circle must touch given straight lines or circles: *diminish the radius of the smallest given circle to zero* so it shrinks to its centre point, while translating tangent lines parallel to themselves by that radius and expanding/contracting the other circles concentrically by :math:`\pm r`!
   - **Problem 275** (*p. 52*): *To draw the common tangents to two circles* :math:`(O_1, R_1)` and :math:`(O_2, R_2)` — reduced to drawing tangents from point :math:`O_2` to concentric circles :math:`(O_1, R_1 \mp R_2)`.
 
+.. folio:: 0071
+   :page: 55
+
+.. folio:: 0072
+   :page: 56
+
 .. folio:: 0073
    :page: 57
 
 * **Problems 276–308** (*pp. 54–59*): Circle touching two lines and a circle, or touching a circle and a line at a given point.
 
+.. folio:: 0074
+   :page: 58
+
+.. folio:: 0075
+   :page: 59
+
+.. folio:: 0076
+   :page: 60
+
 .. toctree::
    :hidden:
 
+   de
    summary
    notes

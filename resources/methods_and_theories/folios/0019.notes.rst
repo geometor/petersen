@@ -1,0 +1,7 @@
+Folio 0019 (p. 3) — Philological & Scan Notes
+===============================================
+
+- **Printed page**: ``3`` (centered header; omitted from body transcription).
+- **Typography & italics**: Preserves italicized phrase ``*eine Figur zu zeichnen*`` and full italicized rule paragraph ``*Man betrachte die beiden Bedingungen ... wo sie sich schneiden.*``.
+- **Orthography**: Historical 1879 spelling preserved verbatim (*Uebergang*, *statt finden*, *Hülfe*, *ergiebt*, *Oerter*, *ausserhalb einander*, *Curven*, *direct*, *Construction*, *von einander*).
+- **Continuity**: Opens mid-sentence from fol. ``0018`` (p. 2); breaks mid-word with hyphen at bottom (``ange-``) onto fol. ``0020`` (p. 4: ``wandt``).

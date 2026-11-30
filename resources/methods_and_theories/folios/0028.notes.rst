@@ -1,0 +1,8 @@
+Folio 0028 (p. 12) — Philological & Scan Notes
+===============================================
+
+- **Printed page**: ``12`` (centered header; omitted from body transcription).
+- **Typography & structure**: Preserves the two indented shared lead-in clauses (``Einen Kreis mit gegebenem Radius zu zeichnen, welcher`` before **4.**–**9.**, and ``Ein Dreieck zu construiren aus`` before **17.**–**18.**), bold problem numbers ``**3.**``–``**21.**``, and bold locus hints (note ``**12.**`` lacks a period before ``**(c).**``, and ``**18.**`` omits the angle sign before ``A``).
+- **Scan condition**: Slight ink smudge in the left margin beside **12.** and faint mark near ``11.``; do not affect legibility.
+- **Orthography**: Historical 1879 spelling preserved verbatim (*construiren*, *zwei gegebene Gerade*, *Pothenot'sche*, *Verhältnissen*).
+- **Continuity**: Opens cleanly at **3.** after fol. ``0027`` (p. 11); ends cleanly at **21.** before fol. ``0029`` (p. 13).

@@ -1,0 +1,6 @@
+Folio 0122 — S. 106 (1879)
+==========================
+
+- **Seitenzahl**: ``106`` (ohne Bogensignatur).
+- **Anschluss**: Schließt den Absatz aus ``0121`` ab und endet vollständig mit Aufgabe **405.** (Einschubaufgabe des Neusis-Typs).
+- **Typographie**: Kursivierung von *Ort* in Z. 6; zentrierte Überschrift ``Anwendungen.``; historische Orthographie (*Entwickelung*, *construirt*, *Oerter*, *speciell*, *Conchoide*, *mittelst*, *Halbirungslinie*, *Verhältniss*).

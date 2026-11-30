@@ -1,0 +1,6 @@
+Folio 0104 — S. 88 (1879)
+=========================
+
+- **Seitenzahl**: ``88`` (ohne Bogensignatur).
+- **Anschluss**: Führt das in ``0103`` abgebrochene kursivierte Wort ``*eine ge-*`` → ``*rade Linie beschreiben.*`` fort; endet mitten im Wort am Schluss von Aufgabe **378** (``Con-`` → ``0105`` ``struction anwendet...``).
+- **Typographie**: Im kursiven Lehrsatz zu :math:`\angle ABC` steht ``(bestimmt durch den Winkel BAD)`` recte; zentrierte Überschrift ``Anwendungen.``; fette Verweise **9** und **11**; Aufgabennummern **377.** und **378.** (im Druck recte, hier gemäß Editionskonvention fett); historische Orthographie (*congruent*, *multiplicirt*, *Grösse*, *lässt*).

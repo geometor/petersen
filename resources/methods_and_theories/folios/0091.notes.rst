@@ -1,0 +1,6 @@
+Folio 0091 — S. 75 (1879)
+=========================
+
+- **Seitenzahl**: ``75`` (ohne Bogensignatur).
+- **Anschluss**: Setzt ``0090`` (S. 74) mitten im Satz fort (``und BC ist.``); bricht am Seitenende in Aufgabe **363.** mitten im Satz ab (``...welche die gegebenen Linien in``).
+- **Typographie & Textkritik**: Fette Satznummer **7.** und Aufgabennummer **363.**; kursivierte Lehrsätze und Rubrik *Zusatz.*; zentrierte Überschrift ``Anwendungen.``; in Z. 6 steht im Druck ``Drehunspunkt`` [sic: Drehungspunkt], diplomatisch beibehalten; historische Orthographie (*Verhältniss*, *Curve*, *constant*, *Theilungspunkte*).

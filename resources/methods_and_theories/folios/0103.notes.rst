@@ -1,0 +1,6 @@
+Folio 0103 — S. 87 (1879)
+=========================
+
+- **Seitenzahl**: ``87`` (ohne Bogensignatur).
+- **Anschluss**: Setzt Abschnitt **18** von ``0102`` fort; endet mitten im kursivierten Wort am Schluss der Seite (``*eine ge-*`` → ``0104`` ``*rade Linie beschreiben.*``).
+- **Typographie**: Fetter Verweis **11** im Text von **19.**; historische Orthographie (*Punktenpaare*, *nöthigenfalls*, *Axe*, *transformirt*, *theilt*, *projectivische*); Ähnlichkeitszeichen ``\sim`` in :math:`a_1 b_1 c_1 \sim abc`; im Schlusssatz steht ``(bestimmt durch Doppelverhältnisse)`` recte inmitten der Kursive.

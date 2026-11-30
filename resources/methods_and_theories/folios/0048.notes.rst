@@ -1,0 +1,6 @@
+Folio 0048 (p. 32) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``32`` (centered header; omitted from body transcription).
+- **Editorial note**: In Problem 177, the hint refers to ``P`` (the given point) and ``AX`` (the first arm of the angle) though the enunciation did not explicitly name them; preserved verbatim.
+- **Continuity**: Completes Problem 171 from fol. ``0047`` (p. 31) and breaks cleanly after the enunciation of Problem 178 before its construction hint on fol. ``0049`` (p. 33).

@@ -1,0 +1,11 @@
+:folio: 0005
+:page: half-title
+:book: Methoden und Theorien (1879)
+:section: 00_frontmatter
+:unit: title-de
+:title: Half-Title — Methoden und Theorien
+:language: de
+:kind: frontmatter
+:status: ok
+
+Methoden und Theorien.

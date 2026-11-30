@@ -1,0 +1,7 @@
+Folio 0069 (p. 53) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``53`` (centered header; omitted from body transcription).
+- **Typography**: Bold locus reference ``**e**`` in the solution to **260.**; bold problem labels ``**261.**``–``**264.**``; congruence ``\triangle C_1CF \cong D_1DF`` in **261.**.
+- **Orthography**: 1879 spellings preserved verbatim (*Hülfe*, *construiren*, *Construction*, *andern*, *Projection*, *Centrale*, *rechtwinkeliges*, *multiplicirt*).
+- **Continuity**: Opens with the solution to **260.** from fol. ``0068`` (p. 52) and breaks mid-sentence in Problem **264.** (``... auf BC zu``) onto fol. ``0070`` (p. 54).

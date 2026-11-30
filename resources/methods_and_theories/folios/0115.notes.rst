@@ -1,0 +1,6 @@
+Folio 0115 — S. 99 (1879)
+=========================
+
+- **Seitenzahl & Signatur**: ``99``; Bogensignatur ``7*`` unten rechts (nicht in die Transkription übernommen).
+- **Tafel**: ``0115.g1`` (Holzschnitt zu Satz **11**, im Druck nach der ersten Zeile des Beweises links neben den Zeilen 2–10 des Beweisabsatzes angeordnet); gepaarte Einbindung von ``0115.g1.png`` und ``0115.g1.svg`` zwischen Lehrsatz **11** und dem Beweisabsatz, um den Satz nicht zu zerschneiden.
+- **Typographie**: Im Druck ``OA.OB`` mit Grundlinien-Punkt (hier ``\cdot``); kursive Rubriken *Zusatz 1.* und *Zusatz 2.*; zentrierte Überschrift ``Beispiele.``; Aufgabe **397.** endet vollständig am Seitenfuß.

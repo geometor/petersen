@@ -1,0 +1,58 @@
+:folio: 0107
+:page: 91
+:book: Methoden und Theorien (1879)
+:section: ch_03_rotation
+:unit: ch_03_rotation
+:title: S. 91 (fol. 0107) — Aufgaben 386–387
+:language: de
+:kind: body
+:status: ok
+
+**386.** Die Mittelpunkte dreier Kreise liegen auf den drei Eckpunkten
+:math:`B`, :math:`C` und :math:`D` eines Parallelogramms. Ein Parallelogramm
+mit gegebenen Winkeln soll mit seinem einen Eckpunkt auf
+den vierten Eckpunkt :math:`A` des Parallelogramms gelegt werden,
+und mit seinen anderen Eckpunkten auf die drei Kreisperi-
+pherien.
+
+Multiplicirt man den Kreis :math:`C` mit :math:`\frac{1}{2}` mit Beziehung auf :math:`A`, so
+erhält man einen neuen Kreis. Dieser und die Kreise :math:`B` und
+:math:`D` haben eine gerade Linie, deren beide Abschnitte gleich
+gross sind, zum Grunddreieck. Die Diagonale :math:`B_1 D_1` des ge-
+suchten Parallelogramms muss deshalb diese drei Kreise in
+homologen Punkten schneiden und wird von :math:`A` aus unter
+einem gegebenen Winkel gesehen. Dreht man :math:`BB_1` hinüber
+auf :math:`DD_1`, so fällt :math:`A` auf einen bekannten Punkt :math:`A_1`, und
+:math:`\angle AD_1 A_1` ist bekannt.
+
+**387.** Man bestimme den geometrischen Ort für die Punkte, von
+welchen Tangenten an zwei gegebene Kreise in einem gege-
+benen Verhältniss stehen.
+
+.. picture:: 0107.g1.png
+   :alt: Archivalischer Holzschnitt (1879, Folio 0107, S. 91)
+   :caption: Archivalischer Holzschnitt (1879, Folio 0107, S. 91)
+
+.. picture:: 0107.g1.svg
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0107, 0107.g1)
+   :class: euclid-picture
+
+Die Kreise mögen sich in :math:`A` und :math:`B`
+schneiden und :math:`M` sei einer der ge-
+suchten Punkte; die Linie :math:`MB` schnei-
+det die beiden Kreise in :math:`D` und :math:`E`,
+und zufolge der gestellten Bedingung
+ist dann das Verhältniss zwischen
+:math:`MD \cdot MB` und :math:`ME \cdot MB`, also auch
+zwischen :math:`MD` und :math:`ME` constant; da
+zugleich die Winkel im Dreieck :math:`ADE`
+constant sind, wird die ganze Figur :math:`ADEM` von constanter
+Form, und wenn sie sich um :math:`A` so dreht, dass :math:`D` und :math:`E`
+Kreise beschreiben, muss :math:`M` auch einen Kreis beschreiben.
+Da :math:`A` gemeinschaftlicher Drehungspunkt für diesen und die
+gegebenen Kreise ist, so muss er ebenso wie diese durch :math:`A`
+gehen. :math:`DEM` stellt dass Grunddreieck dar, und da das
+Dreieck, welches man durch Verbindung der drei Kreismittel-
+punkte erhält, diesem ähnlich ist, so sieht man, dass diese
+auf einer geraden Linie liegen müssen; die Abstände des ge-
+suchten Mittelpunktes von den gegebenen verhalten sich wie

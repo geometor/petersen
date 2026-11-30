@@ -1,0 +1,36 @@
+:folio: 0044
+:page: 28
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_02_multiplication
+:title: Seite 28 (Fol. 0044)
+:language: de
+:kind: body
+:status: ok
+
+eine Gerade, welche sich um einen anderen festen Punkt :math:`B` dreht.
+
+.. unit-break:: ch_01_loci/sec_03_similitude
+
+Die Aehnlichkeitsmethode.
+-------------------------
+
+Die Methode, welche bei der Multiplication der Curven angewandt wurde, ist mit einbegriffen in eine allgemeinere, die sogenannte Aehnlichkeitsmethode. *Man wendet dieselbe an, sobald man, nach Fortnahme einer der gestellten Bedingungen, ein System von ähnlichen (und ähnlich liegenden) Figuren erhält.* Während bis hieher nach Theilen der Figur gesucht wurde, welche für sich vollständig bestimmt waren, *so hat man nun solche Theile der Figur zu suchen, deren Form bekannt ist.*
+
+Die wichtigsten Fälle sind folgende:
+
+a) *Eine Länge ist gegeben, im Uebrigen aber nur Winkel und Verhältnisse.* Man sieht dann von der gegebenen Länge ab und sucht eine Figur zu construiren, welche die gegebenen Winkel und Verhältnisse hat, indem man die Länge einer von den Linien der Figur willkürlich wählt. Die construirte Figur ist dann der gesuchten ähnlich, und man findet diese selber durch Einführung der gegebenen Linie.
+
+**146.** Ein Dreieck zu construiren aus zwei Winkeln und einer Linie (Mediane, Höhe, Umfang u. s. w.).
+
+Man construire ein beliebiges Dreieck, welches die gegebenen Winkel enthält, und zeichne darauf ein anderes diesem ähnliches Dreieck, welches die gegebene Linie enthält.
+
+**147.** Ein Dreieck zu construiren aus :math:`A`, :math:`a` und :math:`b : c`.
+
+Ein beliebiges Dreieck mit dem Winkel :math:`A`, in welchem die diesen Winkel einschliessenden Seiten in dem gegebenen Verhältniss stehen, muss dem gesuchten ähnlich sein.
+
+**148.** Ein Quadrat aus dem Unterschiede zwischen Diagonale und Seite zu construiren.
+
+**149.** Ein Dreieck zu construiren aus :math:`A`, :math:`b` und :math:`a : c`.
+
+**150.** Gegeben ist ein Centriwinkel :math:`ACB`; man ziehe eine Tangente welche durch den Berührungspunkt und die Schenkel des Centriwinkels nach einem gegebenen Verhältniss getheilt werde.

@@ -1,0 +1,34 @@
+:folio: 0079
+:page: 63
+:book: Methoden und Theorien (1879)
+:section: ch_02_transformation
+:unit: ch_02_transformation/sec_02_replacing
+:title: Seite 63 (Fol. 0079)
+:language: de
+:kind: body
+:status: ok
+
+Winkel schneidet, so muss die Symmetrieaxe der beiden Kreise durch den Mittelpunkt des gesuchten Kreises gehen.
+
+5) *Einen Theil der Figur in eine solche Lage zu bringen, dass zwei unbekannte Punkte in einen zusammen fallen, während zwei hierdurch gehende gerade Linien einen bekannten Winkel mit einander bilden und jede einen bekannten Punkt enthalten.* Man kann dann einen Kreis zeichnen, welcher durch den Durchschnittspunkt der beiden Linien geht.
+
+**322.** Gegeben sind zwei Kreise, und auf der Peripherie des einen die Punkte :math:`A` und :math:`B`; man soll auf dieser Peripherie einen solchen Punkt :math:`X` bestimmen, dass, wenn :math:`AX` und :math:`BX` den anderen Kreis beziehungsweise in den Punkten :math:`M` und :math:`N` schneiden, die Sehne :math:`MN` eine gegebene Länge habe.
+
+Ist :math:`O` der Mittelpunkt des zweiten Kreises, so ist :math:`\angle MON` bekannt. Dreht man :math:`MA` um diesen Winkel um :math:`O`, so fällt :math:`M` auf :math:`N` und :math:`A` auf einen bekannten Punkt :math:`A_1`. Da :math:`MA` und :math:`NB` einen bekannten Winkel mit einander bilden, ist der Winkel :math:`BNA_1` bekannt und dadurch ist :math:`N` bestimmt.
+
+Vermischte Beispiele für Umlegung.
+----------------------------------
+
+**323.** In einen gegebenen Kreis ein Viereck zu beschreiben, wenn man zwei gegenüberliegende Seiten und die Summe der beiden anderen Seiten kennt.
+
+**324.** Ein Dreieck zu construiren aus :math:`A`, :math:`h_a` und :math:`m_a`.
+
+Man lege das Dreieck so um, das :math:`B` auf :math:`C` und :math:`C` auf :math:`B` fällt, während :math:`A` nach der entgegengesetzten Seite auf :math:`A_1` fällt. Nun kann man :math:`AA_1` abtragen und darauf :math:`B` bestimmen.
+
+**325.** Um einen Kreis ein Dreieck zu beschreiben, so dass die drei Eckpunkte auf drei gegebene vom Kreismittelpunkt ausgehende gerade Linien fallen.
+
+Die Aufgabe ist 317 analog.
+
+**326.** Einen Rhombus zu construiren, so dass zwei Seiten auf gegebenen Parallelen liegen und die beiden anderen bezüglich durch die Punkte :math:`A` und :math:`B` gehen.
+
+Legt man den Rhombus mit den beiden anderen Seiten auf

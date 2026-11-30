@@ -1,0 +1,27 @@
+:folio: 0062
+:page: 46
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_06_loci_of_lines
+:title: Seite 46 (Fol. 0062)
+:language: de
+:kind: body
+:status: ok
+
+man den umbeschriebenen Kreis des Dreiecks construirt. Verlängert man nämlich :math:`w_a`, und errichtet eine Senkrechte auf der Mitte von :math:`a`, so müssen diese Linien sich auf der Mitte des zu :math:`a` gehörigen Bogens schneiden; hat man diesen Punkt gefunden, so ist der Kreis leicht gezeichnet.
+
+**233.** An einen Kreis eine Tangente zu ziehen, deren Abstände von zwei gegebenen Punkten eine gegebene Summe haben.
+
+**234.** Gegeben ist ein Viereck :math:`ABCD`; man soll durch dasselbe eine Gerade ziehen, welche gleichen Abstand von :math:`A` und :math:`C`, sowie gleichen Abstand von :math:`B` und :math:`D` hat. (Die gleich grossen Abstände mit entgegengesetzten Vorzeichen).
+
+**235.** In einen gegebenen Kreis ein Viereck :math:`ABCD` zu beschreiben, wenn die Diagonale :math:`AC` gegeben ist, ferner der Winkel zwischen den Diagonalen, und wenn sich zugleich in das gesuchte Viereck ein Kreis beschreiben lassen soll.
+
+Man trage die Diagonale :math:`AC` als Sehne in den Kreis ein; dann kennt man die Richtung von :math:`BD` und folglich auch die Mitten der zu :math:`BD` gehörigen Bogen. Die Linien, welche die Winkel :math:`A` und :math:`C` halbiren, lassen sich dann ziehen und müssen sich in dem Mittelpunkte des in das Viereck beschriebenen Kreises schneiden. Die Linien, welche die Winkel :math:`B` und :math:`D` halbiren, müssen durch diesen und durch die Mitten der zu :math:`AC` gehörigen Bogen gehen; sie lassen sich also jetzt ziehen, und dadurch sind :math:`B` und :math:`D` bestimmt.
+
+**236.** Ein Quadrat zu zeichnen, dessen Seiten einzeln durch einen der vier Punkte :math:`A`, :math:`B`, :math:`C` und :math:`D` gehen.
+
+Ueber :math:`AB` und :math:`CD` als Durchmesser beschreibe man Kreise, welche also geometrische Oerter für zwei Eckpunkte des Quadrats sind; da die Diagonale des Quadrats die Winkel halbirt, muss dieselbe durch die Mitten von den beiden Halbkreisbogen gehen und lässt sich also sofort ziehen. Durch diese werden zwei Eckpunkte des Quadrats bestimmt und dadurch leicht die beiden anderen.
+
+**237.** Ein Viereck zu zeichnen, welches einem gegebenen ähnlich ist, und dessen Seiten einzeln durch vier gegebene Punkte gehen.
+
+Diese Aufgabe ist eine leichte Erweiterung der vorhergehenden

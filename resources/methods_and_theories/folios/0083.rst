@@ -1,0 +1,21 @@
+:folio: 0083
+:page: 67
+:book: Methoden und Theorien (1879)
+:section: ch_02_transformation
+:unit: ch_02_transformation/sec_03_axial_reflection
+:title: Seite 67 (Fol. 0083)
+:language: de
+:kind: body
+:status: ok
+
+Aufgabe ist also verwandt mit der vorhergehenden und lässt sich auf analoge Weise lösen.
+
+Man kann mit dem gesuchten Punkt auf einer der Seiten beginnen, aber da man nicht weiss, wo er liegt, muss man die ganze Seite nach und nach um alle übrigen Seiten des Polygons drehen. Auf diese Weise setzt man sämmtliche Seiten der gesuchte Figur nach und nach zu einer geraden Linie an einander, und die äussersten Stücke dieser werden die beiden Seiten, welche auf der Linie, die man zuerst gedreht hat, zusammenstossen. Da die eine von diesen während der Drehungen beständig die gedrehte Seite begleitet hat, so bleibt ihr Winkel mit dieser unverändert, und die Aufgabe ist jetzt auf folgende reducirt:
+
+Zwischen zwei gleich langen geraden Linien eine dritte zu ziehen, welche mit diesen gleiche Winkel bildet und von denselben, von einem bestimmte Endpunkt aus gerechnet, gleiche Stücke abschneidet.
+
+Falls die gleichen Winkel Wechselwinkel werden, wird die Aufgabe offenbar unbestimmt, wenn die Linien parallel sind, und unmöglich, wenn dies nicht der Fall ist. Dieser Fall tritt ein, wenn die Seitenzahl des gegebenen Polygons gerade ist; ist dieselbe dagegen ungerade, wird die Aufgabe immer möglich sein, sobald man auch solche Polygone als einbeschrieben betrachtet, deren Eckpunkte auf die Verlängerung der Seiten des gegebenen Polygons fallen.
+
+**341.** Ein Polygon zu construiren, wenn man die Senkrechten auf den Mitten der Seiten der Lage nach kennt.
+
+:math:`A` sei einer der gesuchten Eckpunkte, :math:`B` ein beliebiger Punkt; dreht man die Linie :math:`AB` nach und nach um alle Senkrechten, so muss :math:`A` zuletzt wieder auf :math:`A` fallen, während :math:`B` in eine andere Lage :math:`B_1` kommt; da die Linie indessen beständig ihre Länge behält, so mus :math:`BA = B_1A` sein. Dadurch lässt sich die Aufgabe leicht lösen; man beginnt nämlich mit dem beliebigen Punkt :math:`B` und bestimmt :math:`B_1`. :math:`A` muss dann auf der Mittelsenkrechten auf :math:`BB_1` liegen. Benutzt man einen anderen beliebigen Punkt auf dieselbe Weise, so construirt man :math:`A` vollständig. Die Discussion ist ähnlich wie bei 340.

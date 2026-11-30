@@ -1,0 +1,8 @@
+Folio 0027 (p. 11) — Philological & Scan Notes
+===============================================
+
+- **Printed page**: ``11`` (centered header; omitted from body transcription).
+- **Figure note**: An unextracted archival woodcut diagram for locus **k** (with points :math:`F_1`, :math:`B_1`, :math:`D_1`, :math:`A`, :math:`E`, :math:`C`, :math:`B`, :math:`P`, :math:`F`, :math:`D`) appears at top left beside the opening lines; no ``0027.g1`` plate asset is present in the folio directory, so no ``.. picture::`` directive is emitted here.
+- **Typography & math**: Centered short horizontal rule separates *Anmerkung.* (with four signed-distance equations in ``.. math::``) from the transition paragraph to ``**Beispiele.**``. Bold problem labels ``**1.**``, ``**2.**`` and locus hints ``**(c).**``, ``**(d).**``.
+- **Orthography**: Historical 1879 spelling preserved verbatim (*halbiren*, *Hülfe*, *Oerter*).
+- **Continuity**: Opens cleanly completing **k.** from fol. ``0026`` (p. 10); ends after Problem **2.** before fol. ``0028`` (p. 12).

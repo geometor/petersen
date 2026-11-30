@@ -1,0 +1,43 @@
+:folio: 0024
+:page: 8
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_01_loci_of_points
+:title: Seite 8 (Fol. 0024)
+:language: de
+:kind: body
+:status: ok
+
+.. picture:: 0024.g1.png
+   :alt: Archivalischer Holzschnitt (1879, Folio 0024, S. 8)
+   :caption: Archivalischer Holzschnitt (1879, Folio 0024, S. 8)
+
+.. picture:: 0024.g1.svg
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0024, 0024.g1)
+   :class: euclid-picture
+
+Diese Construction ist in nebenstehender Figur ausgeführt. :math:`AD` und :math:`BE` stehen in dem gegebenen Verhältniss und sind parallel gezogen, :math:`BF` ist gleich :math:`BE`. :math:`DF` und :math:`DE` schneiden dann die :math:`AB` in den gesuchten Punkten.
+
+**c** ist ein besonderer Fall von **f**, wenn nämlich :math:`m = n`.
+
+**g.** *Der geometrische Ort für alle Punkte, deren Entfernungen von zwei gegebenen Geraden in einem gegebenen Verhältniss* :math:`m : n` *stehen, wird von zwei geraden Linien gebildet, die durch den Schnittpunkt der gegebenen Geraden gehen.*
+
+.. picture:: 0024.g2.png
+   :alt: Archivalischer Holzschnitt (1879, Folio 0024, S. 8)
+   :caption: Archivalischer Holzschnitt (1879, Folio 0024, S. 8)
+
+.. picture:: 0024.g2.svg
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0024, 0024.g2)
+   :class: euclid-picture
+
+Die gegebenen Geraden seien :math:`OA` und :math:`OB`. Falls ein Punkt :math:`P` die verlangte Eigenschaft hat, müssen alle Punkte der :math:`OP` sie auch haben; nimmt man z. B. :math:`P_1`, so hat man
+
+.. math::
+
+   \frac{OP_1}{OP} = \frac{A_1P_1}{AP} = \frac{B_1P_1}{BP} \text{ oder } \frac{A_1P_1}{B_1P_1} = \frac{AP}{BP}.
+
+Die Linie lässt sich also ziehen, sobald man einen Punkt derselben kennt; dieser kann leicht mit Hülfe von **b** gefunden werden, wenn man die beiden Entfernungen beliebig in dem gegebenen Verhältniss wählt. Die andere Linie wird auf ähnliche Weise gezeichnet; sie fällt in den Nebenwinkel von :math:`AOB`. Diese vier durch :math:`O` gehenden Geraden bilden einen harmonischen Strahlenbüschel. Eine beliebige gerade Linie wird nämlich von ihnen in vier harmonischen Punkten geschnitten.
+
+**d** ist ein specieller Fall von **g**, nämlich für :math:`m = n`.
+
+*Zusatz.* Sind zwei gerade Linien :math:`AB` und :math:`CD` gegeben, und wird ein solcher Punkt :math:`P` gesucht, dass :math:`\triangle PAB` und :math:`\triangle PCD` in einem gegebenen Verhältniss stehen, so muss der geometrische Ort für :math:`P` der hiergenannte sein, denn das Verhältniss der Höhen ist constant.

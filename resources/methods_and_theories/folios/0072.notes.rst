@@ -1,0 +1,7 @@
+Folio 0072 (p. 56) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``56`` (centered header; omitted from body transcription).
+- **Typography**: Centered spaced-type section heading ``Vermischte Beispiele für Parallelverschiebung.``; bold problem labels ``**275.**``–``**280.**``.
+- **Orthography**: 1879 spellings preserved verbatim (*eigenthümliche*, *thun*, *reducirt*, *reduciren*, *Uebrigen*, *construiren*); missing commas in **275.** (*abnehmen während die Tangenten*, *der andere Kreis welcher fortfahren soll*) preserved verbatim.
+- **Continuity**: Opens the radius-reduction technique paragraph cleanly after **274.** on fol. ``0071`` (p. 55) and ends cleanly with Problem **280.** before fol. ``0073`` (p. 57).

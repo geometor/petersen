@@ -1,0 +1,7 @@
+Folio 0118 — S. 102 (1879)
+==========================
+
+- **Seitenzahl**: ``102`` (ohne Bogensignatur).
+- **Anschluss**: Führt das abgebrochene Wort von ``0117`` fort (``Berührungs-`` → ``punkte zwischen A...``) und schließt Aufgabe **403** ab; bricht am Seitenende mitten im Satz der Aufgabe **404** ab (``in einem`` → ``0119`` ``Punkte D...``).
+- **Marginalien**: Bleistiftanstreichungen eines Lesers im Scan: doppelter senkrechter Anstrich am linken Rand neben **404.** sowie Unterstreichung unter ``berühmte Aufgabe``, ``Mathematiker Malfatti`` und ``berechnete``.
+- **Typographie**: Historische Orthographie (*Potenzcentrum*, *sämmtlich*, *specielle*, *Werthe*, *Halbirungslinien*, *getheilt*, *giebt*, *Hülfe*, *Steinersche*).

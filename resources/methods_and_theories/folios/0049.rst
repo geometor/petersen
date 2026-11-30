@@ -1,0 +1,29 @@
+:folio: 0049
+:page: 33
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_03_similitude
+:title: Seite 33 (Fol. 0049)
+:language: de
+:kind: body
+:status: ok
+
+Die Form von :math:`AXYC` ist bekannt; man nehme :math:`A` als Aehnlichkeitspunkt und wähle :math:`B` statt :math:`X`.
+
+**179.** In dem Dreieck :math:`ABC` soll eine Transversale :math:`XY` so gezogen werden, dass :math:`BX = XY = YC`.
+
+Die Form von :math:`BXYC` ist bekannt.
+
+Auf diese Aufgabe lässt sich folgende zurückführen: Ein Dreieck zu construiren aus :math:`A`, :math:`a + b` und :math:`a + c`.
+
+**180.** In einem Dreieck :math:`ABC` soll eine Transversale :math:`XY` parallel der :math:`BC` gezogen werden, so dass eine gegebene homogene Relation zwischen :math:`XY`, :math:`XB` und :math:`YC` statt findet (z. B. :math:`\overline{XY}^2 = \overline{XB} \cdot \overline{YC}`; :math:`\overline{XY}^2 = \overline{XB}^2 + \overline{YC}^2` u. s. w.).
+
+**181.** Einen Kreis zu zeichnen, der durch einen gegebenen Punkt :math:`A` geht und zwei gegebene Gerade, die sich in :math:`O` schneiden, berührt.
+
+Ein beliebiger Kreis, welcher die beiden Geraden berührt, muss gegen den gesuchten ähnlich liegen, wenn :math:`O` der Aehnlichkeitspunkt ist. Die Linie :math:`OA` muss den gezeichneten Kreis in einem Punkte schneiden, welcher dem Punkte :math:`A` in dem gesuchten Kreise homolog ist. Die zwei Durchschnittspunkte entsprechen deshalb zwei Lösungen. Zieht man in dem gezeichneten Kreise Radien nach den Durchschnittspunkten, so erhält man die Mittelpunkte der gesuchten Kreise, wenn man durch :math:`A` Parallelen zu diesen Radien zieht.
+
+**182.** Man soll auf einer gegebenen Geraden einen Punkt bestimmen, der gleiche Abstände von einem gegebenen Punkt und einer gegebenen Geraden hat. (Durchschnitt zwischen einer Geraden und einer Parabel).
+
+Man nehme den gegebenen Punkt fort und wähle den Durchschnittspunkt der gegebenen Geraden zum Aehnlichkeitspunkt. In Wirklichkeit ist die Aufgabe dieselbe, wie die vorhergehende.
+
+**183.** Auf einer gegebenen Geraden soll man einen Punkt bestimmen, dessen Abstände von einem gegebenen Punkt und einer gegebenen Geraden in einem gegebenen Verhältnisse stehen. (Durchschnitt zwischen einer Geraden und einem Kegelschnitt, der durch Brennpunkt, Leitlinie und Excentricität bestimmt ist). An Stelle der Senkrechten von dem gesuchten Punkte

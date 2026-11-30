@@ -1,0 +1,7 @@
+Folio 0005 — Notes
+===================
+
+* **Printed page**: Unnumbered half-title recto (``half-title``).
+* **Layout**: Centered single line ``Methoden und Theorien.`` in upright roman serif type with terminal period.
+* **Marginalia & marks**: Handwritten pencil letter ``B`` centered near the bottom margin (archival/binding mark).
+* **Scan condition**: Clean black-and-white scan with minor foxing/paper specks and faint shadow along the outer margin.

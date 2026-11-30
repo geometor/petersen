@@ -1,0 +1,42 @@
+:folio: 0050
+:page: 34
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_03_similitude
+:title: Seite 34 (Fol. 0050)
+:language: de
+:kind: body
+:status: ok
+
+auf die gegebene Gerade kann man eine Gerade nehmen, welche mit der gegebenen Geraden einen gegebenen Winkel bildet, ohne dass die Lösung wesentlich verändert wird.
+
+**184.** Einen Kreis zu zeichnen, der seinen Mittelpunkt auf einer gegebenen Geraden hat, durch einen gegebenen Punkt geht, und von dem eine gegebene Gerade einen Bogen mit gegebenem Centriwinkel abschneidet.
+
+**185.** Einen Kreis zu zeichnen, der durch zwei gegebene Punkte geht und eine gegebene Gerade berührt.
+
+**186.** In einem Dreieck :math:`ABC` eine Linie mit gegebener Richtung zu ziehen, welche :math:`AB` in :math:`X`, :math:`BC` in :math:`Y` so schneidet, dass :math:`XY` und :math:`YA` eine gegebene Summe haben.
+
+**187.** Ein Dreieck zu construiren aus :math:`a`, :math:`B` und :math:`b - h_a`.
+
+Man verlängere :math:`h_a` um das gegebene Stück :math:`b - h_a` über :math:`a` hinaus. (182).
+
+**188.** Ein Dreieck zu construiren aus :math:`A`, :math:`a - c` und :math:`h_b + CD`, wo :math:`D` den Fusspunkt von :math:`h_b` bedeutet.
+
+Man verlängere :math:`CD` bis :math:`E`, so dass :math:`DE = h_b`, und :math:`BA` bis :math:`F`, so dass :math:`AF = a - c`. Wie leicht ersichtlich kann man :math:`CE` hinlegen, ebenso :math:`\angle CEB = 45^\circ` und eine Gerade durch :math:`F`, parallel der :math:`CE`. Darauf bestimme man :math:`B` (183).
+
+**189.** Ein Dreieck zu construiren aus :math:`a`, :math:`A` und :math:`b + nc`, wo :math:`n` eine gegebene Zahl ist.
+
+**190.** Ein Dreieck zu construiren aus :math:`A`, :math:`b + c` und :math:`a + c`.
+
+Man verlängere :math:`b` um :math:`c` über :math:`A` hinaus bis :math:`D`, und :math:`c` um :math:`a` über :math:`B` hinaus; dann trage man :math:`CD` ab, ziehe :math:`DB` und bestimme :math:`B`.
+
+**191.** In ein gegebenes Dreieck :math:`ABC` einen Halbkreis zu beschreiben, welcher :math:`BC` in einem gegebenen Punkt :math:`P` berührt und dessen beide Endpunkte auf den beiden anderen Seiten liegen.
+
+Multiplicirt man :math:`AB` oder :math:`AC` mit :math:`-1` mit Beziehung auf :math:`P`, so wird die Aufgabe auf 173 reducirt.
+
+.. unit-break:: ch_01_loci/sec_04_inversion
+
+Inverse Figuren.
+----------------
+
+Eine Gerade drehe sich um einen festen Punkt :math:`P` (das Inversionscentrum), während zugleich ein beweglicher Punkt :math:`A` der

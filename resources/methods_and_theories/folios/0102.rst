@@ -1,0 +1,50 @@
+:folio: 0102
+:page: 86
+:book: Methoden und Theorien (1879)
+:section: ch_03_rotation
+:unit: ch_03_rotation
+:title: S. 86 (fol. 0102) — Drehungstheorie (16–18)
+:language: de
+:kind: body
+:status: ok
+
+Sind die beiden Drehungspunkte :math:`A` und :math:`B`, und betrachtet man
+den Punkt :math:`A`, so wird dieser bei der Drehung um :math:`A` liegen bleiben,
+und bei der Drehung um :math:`B` auf einen Punkt :math:`C` fallen. Dreht man
+dagegen zuerst um :math:`B`, so fällt :math:`A` auf :math:`C` und darauf durch Drehung
+um :math:`A` auf einen Punkt :math:`D`. :math:`CD` oder :math:`DC` ist also die Grösse der
+Parallelverschiebung, welche hinzugefügt werden muss, wenn die
+Reihenfolge der beiden Drehungen verändert wird.
+
+**17.** *Zwei Drehungen lassen sich zu einer zusammensetzen.*
+
+Die Drehungen mögen um die Punkte :math:`A` und :math:`B` vor sich gehen.
+Von der Drehung, welche diese beiden ersetzen soll, ist nur der Dre-
+hungspunkt :math:`C` unbekannt. Der Punkt :math:`A` bleibt bei der Drehung um
+:math:`A` liegen, und fällt bei der Drehung um :math:`B` auf einen Punkt :math:`A_1`.
+:math:`C` muss nun so bestimmt werden, dass :math:`\angle ACA_1` gleich der Summe
+der gegebenen Drehungswinkel ist, während das Verhältniss :math:`CA_1 : CA`
+gleich dem Producte der gegebenen Drehungsverhältnisse ist. Die
+gegebenen Drehungswinkel und Drehungsverhältnisse bestimmen also
+die Winkel und die Verhältnisse der Seiten in dem Dreieck, dessen
+Eckpunkte auf die drei Drehungspunkte fallen. Im Besonderen be-
+achte man, dass, wenn zwei von diesen Punkten zusammenfallen,
+alle drei zusammenfallen, wie oben gezeigt wurde, und dass, wenn
+die gegebenen Drehungswinkel Null sind, die drei Drehungspunkte
+auf einer Geraden liegen. Die Drehungspunkte sind in diesem
+Falle die Aehnlichkeitspunkte der Figuren, welche paarweise ähn-
+lich liegen. Dieser Satz wird später auf eine andere Art be-
+wiesen werden.
+
+**18.** Es wurde gezeigt, wie man durch Drehung und Inversion
+dazu gelangt solche Punktsysteme zu betrachten, wo jedem Punkte
+des einen Systems ein Punkt des anderen Systems, und jedem
+Kreise des einen Systems ein Kreis des anderen Systems entspricht
+(unter den Begriff Kreis die gerade Linie mit einbegriffen), und
+ferner wurde gezeigt, wie eben dieser Zusammenhang die Bedeutung
+der erwähnten Transformationen für die elementare Geometrie be-
+dingt. Es liegen deshalb Gründe vor zu untersuchen, ob es nicht
+auch noch andere Transformationen giebt, bei denen Punkt und
+Punkt sowie Kreis und Kreis sich gegenseitig entsprechen, wenn
+alle Punkte der Ebene mit in beide Systeme aufgenommen
+werden.

@@ -1,0 +1,8 @@
+Folio 0043 (p. 27) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``27`` (centered header; omitted from body transcription).
+- **Emended printer error**: Problem 145, line 1 prints ``geometrischeu`` (turned ``n``), emended to ``geometrischen``.
+- **Mathematical display**: Problem 142 centers ``AD : BC = (AD) : (BC).`` as a display equation (`.. math::`). Problem 143 uses Greek list markers ``\alpha)``, ``\beta)``, ``\gamma)``.
+- **Reference**: Problem 141 cites *Mathematisk Tidsskrift for 1862 pag. 159*.
+- **Continuity**: Completes Problem 141 from fol. ``0042`` (p. 26) and breaks mid-sentence in Problem 145 (``... mit Beziehung auf``) onto fol. ``0044`` (p. 28).

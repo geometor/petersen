@@ -1,0 +1,49 @@
+:folio: 0099
+:page: 83
+:book: Methoden und Theorien (1879)
+:section: ch_03_rotation
+:unit: ch_03_rotation
+:title: S. 83 (fol. 0099) — Drehungstheorie (12–13)
+:language: de
+:kind: body
+:status: ok
+
+man kann ihn also sofort zeichnen, da er durch die festen Punkte
+:math:`M` und :math:`N` geht und den bekannten Winkel :math:`B` fasst. Der Dre-
+hungspunkt :math:`O` ist also fest, da er ausser auf diesem auch noch
+auf einem anderen Kreise liegen muss, welcher auf ähnliche Weise
+durch :math:`N` und :math:`P` construirt ist. Ein Kreis, welcher durch :math:`O`, :math:`P` und
+:math:`D` gezogen ist, muss nun auch durch :math:`D_1` gehen, sowie durch den
+Durchschnittspunkt der homologen Linien :math:`AD` und :math:`A_1 D_1` für eine
+beliebige Lage dieser letzten Linie, und folglich ist dieser Durch-
+schnittspunkt fest. Auch dieser Satz lässt naturgemäss eine Er-
+weiterung zu, welche indessen um die Sache von verschiedenen
+Seiten zu betrachten, auf eine andere Weise bewiesen werden soll.
+
+**13.** Lässt man ein Polygon, welches einem gegebenen ähnlich
+ist, sich um einen festen Drehungspunkt drehen, so wurde bis hier-
+her die Bewegung dadurch bestimmt gedacht, dass ein Punkt des
+Polygons eine gegebene Curve durchlief; die Bestimmung kann in-
+dessen auch dadurch geschehen, dass eine Seite des Polygons während
+der Bewegung beständig eine gegebene Curve berühren (einhüllen,
+generiren) soll. In diesem Falle muss auch jede andere Linie des
+Polygons eine Curve einhüllen, welche der gegebenen ähnlich ist.
+Denkt man sich nämlich, dass :math:`AB` bei steter Berührung der gege-
+benen Curve nach und nach die Lagen :math:`AB`, :math:`A_1 B_1`, :math:`A_2 B_2`
+u. s. w. einnimmt, und eine andere Linie :math:`BC` des Polygons die ent-
+sprechenden Lagen :math:`BC`, :math:`B_1 C_1`, :math:`B_2 C_2` u. s. w., dann müssen sich
+diese beiden Systeme von Linien durch eine Drehung um den festen
+Punkt zur Deckung bringen lassen, wenn man den constanten
+Winkel zwischen zwei sich entsprechenden Linien zum Drehungs-
+winkel, und das constante Verhältniss der Abstände zweier solcher
+Linien vom Drehungspunkte zum Drehungsverhältniss nimmt. Die
+Figuren, welche von den beiden Systemen von Linien gebildet
+werden, sind folglich ähnlich, und da dieses unabhängig von der
+Anzahl der Lagen gilt, muss es auch gelten, wenn diese unendlich
+wird, und also die gebildeten Figuren eben die generirten Curven
+sind.
+
+Man sieht leicht, das der gegebene Punkt auch der gemein-
+schaftliche Drehungspunkt für die erzeugten Curven wird, indem der
+Drehungswinkel gleich dem Winkel zwischen den generirenden Linien
+ist, und das Drehungsverhältniss gleich dem Verhältniss zwischen den

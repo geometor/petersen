@@ -1,0 +1,7 @@
+Folio 0050 (p. 34) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``34`` (centered header; omitted from body transcription).
+- **Unit break**: Closes ``ch_01_loci/sec_03_similitude`` after Problem 191 and opens ``ch_01_loci/sec_04_inversion`` via ``.. unit-break::`` immediately before ``Inverse Figuren.``.
+- **Scan observations**: Problem 191, line 3 shows a minor pen/ink stroke on the ``n`` of ``beiden``.
+- **Continuity**: Completes Problem 183 from fol. ``0049`` (p. 33) and breaks mid-sentence in the opening paragraph of *Inverse Figuren* (``... ein beweglicher Punkt A der``) onto fol. ``0051`` (p. 35).

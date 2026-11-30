@@ -1,0 +1,32 @@
+:folio: 0076
+:page: 60
+:book: Methoden und Theorien (1879)
+:section: ch_02_transformation
+:unit: ch_02_transformation/sec_01_parallel_translation
+:title: Seite 60 (Fol. 0076)
+:language: de
+:kind: body
+:status: ok
+
+so erhällt man eine Gerade und einen Kreis als geometrische Oerter für :math:`Y`.
+
+**310.** Von einem gegebenen Punkte :math:`P` ist eine Linie :math:`PA` nach einem Punkte :math:`A` auf einer gegebenen Curve gezogen, und von einem anderen gegebenen Punkte :math:`L` die Linie :math:`LB` parallel der :math:`PA`, so dass :math:`LB : PA = m : n`; was wird der geometrische Ort für :math:`B`?
+
+.. unit-break:: ch_02_transformation/sec_02_replacing
+
+B. Umlegung.
+------------
+
+Man bedient sich dieser Methode wie der vorhergehenden um eine für die Ausführung der Construction bequemere Lage der gegebenen Stücke zu erhalten. Sie besteht darin, dass ein Theil der Figur in eine neue Lage gebracht wird, indem man dadurch sucht:
+
+1) *Die gegebenen Stücke zusammen zu bringen.*
+
+**311.** In einen gegebenen Kreis ein Viereck :math:`ABCD` zu beschreiben, von dem man die Grösse der beiden gegenüberliegenden Seiten :math:`AB` und :math:`CD` und das Verhältniss der beiden anderen Seiten kennt.
+
+Legt man das Dreieck :math:`ABC` so um, dass :math:`A` auf :math:`C` und :math:`C` auf :math:`A` fällt, so muss :math:`B` ebenso wie vorher auf der Kreisperipherie liegen. Hierdurch hat man es erreicht, dass die gegebenen Stücke auf eine bequeme Weise liegen, da man jetzt zwei aneinanderstossende Seiten und das Verhältniss der beiden anderen kennt; man kann also die beiden gegebenen Seiten gleich abtragen und darauf den vierten Eckpunkt bestimmen. (229).
+
+Jetzt ist es nur nöthig, das Dreieck :math:`ABC` in seine ursprüngliche Lage zurück zu bringen.
+
+**312.** Ein Viereck :math:`ABCD`, in welches sich ein Kreis beschreiben lässt, zu construiren aus :math:`AD`, :math:`AB`, :math:`\angle D` und :math:`\angle B`.
+
+Dreht man :math:`ADC` um die Linie, welehe :math:`\angle A` halbirt, so werden :math:`D` und :math:`C` auf :math:`D_1` und :math:`C_1` fallen, und :math:`D_1C_1` wird fortfahren Tangente zu sein. Man kann jetzt das Dreieck construiren, dessen eine Seite :math:`BD_1` ist, da man diese Seite und

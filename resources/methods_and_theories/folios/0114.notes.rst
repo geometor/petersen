@@ -1,0 +1,7 @@
+Folio 0114 — S. 98 (1879)
+=========================
+
+- **Seitenzahl**: ``98`` (ohne Bogensignatur).
+- **Einheitsgrenze**: Die oberen 11 Zeilen schließen Satz **9.** aus ``appendix/sec_01_circle_arcs`` ab; vor der zentrierten Überschrift *Systeme von Kreisen.* steht ``.. unit-break:: appendix/sec_02_circle_systems``.
+- **Anschluss**: Bricht am Seitenende mitten im Satz ab (``berührt dagegen`` → ``0115`` ``der Kreis die beiden Kreise...``).
+- **Typographie & Textkritik**: In Z. 27 steht ``dass heisst`` (Druckeigentümlichkeit bzw. Schreibvariante für *das heisst*, diplomatisch bewahrt); historische Orthographie (*halbirt*, *vorhergehenden*, *Aehnlichkeitspunkt*, *ähnlichliegenden*, *ausschliessend*, *einschliessend*, *äusseren*).

@@ -50,13 +50,6 @@ The complete solution of a :term:`determinate problem <determinate-problem>` con
 3. **The Proof of its Correctness** (*Synthesis*): Deductive demonstration that the figure constructed by the stated proceeding satisfies every condition of the problem.
 4. **The Discussion** (:term:`*Diorismos* <discussion>`): Investigation of the conditions and limits imposed upon the given magnitudes in order that the problem may admit ``0``, ``1``, ``2``, or more real solutions, together with any degenerate or indeterminate cases.
 
-.. _figure-petersen-unit1:
-
-.. picture:: /_static/figures/unit01-discussion-schema.svg
-   :class: euclid-picture
-
-**Figure 1.1 — The Four-Part Schema & Discussion of Solutions (Problem 42, p. 15).** Dividing hypotenuse :g:`[ B C ]` (:math:`a = 10`) so that altitude :g:`/ A1 D1 /` (:math:`h = 4`) is mean proportional between :g:`B`–:g:`D1` and :g:`D1`–:g:`C`. Intersecting the Thales semicircle :g:`( M B )` (Locus ``e``) with parallel line :g:`[ H Lh ]` (Locus ``b``) yields **two symmetric solutions** :g:`A1` and :g:`A2` when :math:`h < \tfrac{1}{2}a`, **one tangent solution** :g:`K` when :math:`h = \tfrac{1}{2}a`, and **none** when :math:`h > \tfrac{1}{2}a`.
-
 *[p. 5]* Two cardinal heuristic principles govern nearly all elementary constructions:
 
 * **First Fundamental Rule — The Method of Two Loci**: When a problem is reduced to the determination of a *single unknown point* (the rest of the figure being already drawn or immediately constructible from that point), that point is generally subject to two independent conditions. *Leave out one of the conditions!* The problem then becomes indeterminate, and the sought point will trace a curve called its **geometrical locus**. Restoring the first condition and leaving out the second yields a second geometrical locus. The sought point must lie on both curves simultaneously, and is therefore determined as **their point (or points) of intersection** (:term:`Method of Two Loci <method-of-two-loci>`). If both loci consist solely of straight lines and circles, the problem is solved by straight edge and compasses.
@@ -126,11 +119,6 @@ Locus ``f`` — The Circle of Apollonius (pp. 11–12)
 .. picture:: 0023.g1.svg
    :alt: Calibrated interactive SVG diagram of Petersen Locus f, Circle of Apollonius on harmonic range A, C, B, C1
    :class: euclid-picture
-
-.. picture:: /_static/figures/unit02-apollonius-two-loci.svg
-   :class: euclid-picture
-
-**Figure 2.1 — Petersen's Locus** ``f`` **(Circle of Apollonius) & the Method of Two Loci.** Points :g:`C` and :g:`C1` divide :g:`[ A B ]` internally and externally in ratio :math:`m : n = 2 : 1` so :math:`(A, B; C, C_1) = -1`. The Apollonius circle :g:`( M C )` centered at midpoint :g:`M` meets parallel locus :g:`[ H0 LocusB ]` (:math:`h = 8`) in exact integer solutions :g:`P1` and :g:`P2` with :math:`P_1 A : P_1 B = 2 : 1`, while bisectors :g:`[ P1 C ]` and :g:`[ P1 C1 ]` meet orthogonally.
 
 Let :math:`A` and :math:`B` be the given points, and :math:`P` any point such that :math:`PA : PB = m : n` (:math:`m \neq n`). Draw the internal and external bisectors :math:`PC` and :math:`PC_1` of :math:`\angle APB` meeting the straight line :math:`AB` in :math:`C` and :math:`C_1`. By :cite:`Euclid VI.3 <euclid:elements>` and its external counterpart,
 
@@ -252,11 +240,6 @@ The Method of Similitude (pp. 28–33, Problems 150–191)
 * **Case b — Positional Similitude by Omitting One Boundary Condition (pp. 28–33, Problems 154–191)**:
   *[pp. 28–29]* Even when the sought figure must be inscribed in or placed upon a given figure, *if omitting one condition leaves a system of figures that remain similar and similarly situated with respect to a fixed* :term:`centre of similitude <centre-of-similitude>`, then **every point of the variable figure describes a straight line (or scaled curve) through that centre of similitude**! Drawing *any one* convenient prototype figure fixes that straight-line locus, whose intersection with the omitted boundary immediately gives the true figure!
 
-.. picture:: /_static/figures/unit06-homothety-inscribed-square.svg
-   :class: euclid-picture
-
-**Figure 6.1 — Petersen's Problem 155 (p. 29): Inscribing a Square in a Given Triangle by Homothety.** Suppressing the condition that the upper-right vertex lie on :g:`[ B C ]`, we erect prototype square :g:`< D0 E0 F0 C >` of side :math:`h_c = 12` resting on base :g:`[ A B ]` with upper-left vertex at :g:`C` on :g:`[ A C ]`. Taking :g:`A` as **centre of similitude**, the locus of the free vertex is ray :g:`[ A F0 ]`, which intersects :g:`[ B C ]` at :g:`F` :math:`= (119/13, 84/13)`, yielding exact inscribed square :g:`< D E F G >` of side :math:`84/13`.
-
 .. folio:: 0047
    :page: 31
 
@@ -310,11 +293,6 @@ then as :math:`A` traces a curve :math:`k`, :math:`A_1` traces its :term:`invers
 .. folio:: 0052
    :page: 36
 
-.. picture:: /_static/figures/unit07-inversion-tangent-circle.svg
-   :class: euclid-picture
-
-**Figure 7.1 — Petersen's Problem 199 (p. 36): Circle Touching Three Concurrent Circles via Circle Inversion.** Given three circles :g:`( M1 O )`, :g:`( M2 O )`, :g:`( M3 O )` concurrent at :g:`O`, inversion in :g:`( O R0 )` (:math:`\Omega`) transforms all three circles into straight lines bounding :math:`\triangle V_1 V_2 V_3`. Constructing its incircle :g:`( Jp T1p )` (:math:`\omega'`) and inverting contact points :g:`T1p`, :g:`T2p`, :g:`T3p` back to :g:`T1`, :g:`T2`, :g:`T3` determines exact tangent circle :g:`( J T1 )` (:math:`\omega`, radius ``27``).
-
 * **Problem 197** (*p. 36*): *Construct a circle passing through a given point* :math:`P` *and touching two given circles.* Inverting from :math:`P` reduces the sought circle to a **common tangent** of the two inverted circles (and :math:`I` may be chosen equal to the power of :math:`P` with respect to one given circle so that circle remains unaltered!).
 * **Problem 199** (*p. 36*): *Construct a circle touching three given circles, which all pass through the same point* :math:`O`. Inverting from :math:`O` transforms the three given circles into three straight lines; the inscribed and escribed circles of that triangle invert into the **four tangent solution circles**!
 * **Problems 200–201 — Castillon's Problem** (*pp. 36–37*): *In a given circle to inscribe a quadrilateral (or triangle), each side of which passes through a given point* — solved by composing successive inversions in the given points using their powers with respect to the given circle!
@@ -338,11 +316,6 @@ When a straight line is subject to **two** independent conditions, and each cond
 1. To draw a straight line through two given points (*Postulate 1*);
 2. Through a given point to draw a straight line touching a given circle (*Problem 16*, :cite:`Euclid III.17 <euclid:elements>`);
 3. To draw the common internal and external tangents to two given circles (*Problem 137 / Problem 275*).
-
-.. picture:: /_static/figures/unit03-equal-chords-envelope.svg
-   :class: euclid-picture
-
-**Figure 3.1 — Petersen's Locus** ``l`` **& Problem 220 (pp. 40, 42).** Every line intercepting a chord of given length :math:`L = 16` from outer circle :g:`( O A )` (:math:`R = 17`) lies at constant distance :math:`r = \sqrt{17^2 - 8^2} = 15` from :g:`O` and therefore touches the concentric envelope circle :g:`( O E0 )`. Drawing tangents :g:`[ P T1 ]` and :g:`[ P T2 ]` from :g:`P` (:math:`(25, 0)`) solves the secant problem directly, intercepting exact chord :g:`/ X1 Y1 /`.
 
 Fundamental Line Loci ``l`` – ``p`` (pp. 40–41)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -414,11 +387,6 @@ Parallel Translation (pp. 49–59, Problems 246–308)
       :alt: Calibrated interactive SVG diagram of Petersen Chapter II.A parallel translation of a quadrilateral
       :class: euclid-picture
 
-.. picture:: /_static/figures/unit04-trapezoid-translation.svg
-   :class: euclid-picture
-
-**Figure 4.1 — Petersen's Problem 259 (p. 49): Trapezoid from its Four Sides via Parallel Translation.** Translating leg :g:`/ B C /` (:math:`c = 13`) parallel to upper base :g:`/ C D /` (:math:`b = 5`) into :g:`/ E D /` gathers all four given lengths into the Euclidean three-side auxiliary triangle :g:`< A E D >` with base :math:`AE = a - b = 14`, :math:`AD = d = 15`, and :math:`ED = c = 13`. Reversing the translation along parallelogram :math:`EBCD` yields :g:`< A B C D >` on the exact integer lattice.
-
 Canonical Parallel-Translation Paradigms (Problems 259–308)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -462,11 +430,6 @@ Canonical Parallel-Translation Paradigms (Problems 259–308)
 * **Problem 338 — Hero's Reflection Problem** (*p. 61*, :person:`Hero of Alexandria <hero>`): *In a given line to find a point X, from which lines drawn to two given points A and B (situated on the same side of the line) shall form equal angles with the given line.*
   - **Construction & Remark**: *Revolve A around the given line to* :math:`A_1`\ *; the straight line* :math:`B X A_1` *determines* :math:`X`. As Petersen notes (*p. 61*), an elastic body or a ray of light striking a plane mirror reflects at an angle equal to the angle of incidence; since :math:`AX + XB = A_1 X + XB = A_1 B` while any other point :math:`X'` yields a broken path :math:`A_1 X' + X' B > A_1 B`, *the distance travelled by light is a minimum*.
 
-.. picture:: /_static/figures/unit05b-hero-reflection.svg
-   :class: euclid-picture
-
-**Figure 5.1a — Petersen's Problem 338 (p. 61): Axial Reflection & Hero's Shortest Optical Path.** Revolving :g:`A` across mirror axis :g:`[ M1 M2 ]` into :g:`A1` straightens the broken path into line :g:`[ A1 B ]`, determining :g:`X` :math:`= (13/2, 0)` where segments :g:`/ A X /` and :g:`/ X B /` make equal angles with the mirror and achieve minimum path length :math:`20`.
-
 * **Problem 339 — Polygonal Billiards** (*pp. 61–62*): *Two balls M and N lie on an n-sided polygonal billiard table; roll M against side AB so that after striking all n sides successively it hits N.* Unfold :math:`M \mapsto M_1 \mapsto M_2 \mapsto \dots \mapsto M_n` by reflecting successively across each side in order, reducing the :math:`n`-cushion path to a single straight line!
 
 * **Problem 340 — Minimum-Perimeter Inscribed Polygon** (*p. 62*): *In a given n-gon to inscribe another n-gon of minimum perimeter.* Consecutive sides must form equal angles with each host side; unfolding the entire polygon through :math:`n` axial reflections straightens the perimeter into one segment, proving why **odd-**\ :math:`n` **polygons** admit a unique determinate solution (for an acute triangle, its orthic triangle) whereas **even-**\ :math:`n` **polygons** are either impossible or indeterminate (porismatic)!
@@ -507,11 +470,6 @@ For every pair of similarly situated points :math:`a \in k` and :math:`A \in K`,
    *To place a triangle, similar to a given triangle, with one vertex at a given point O and the two other vertices lying on two given curves* :math:`k_1` *and* :math:`k_2`.
 
 Make :math:`O` the pivot point, take the angle of the triangle at :math:`O` for :math:`v`, and take the ratio of the two sides enclosing angle :math:`O` for :math:`f`. Revolve :math:`k_1` by :math:`(O, v, f)` into :math:`K_1`; **each intersection of** :math:`K_1` **with** :math:`k_2` **furnishes the second vertex**, and revolving back gives the vertex on :math:`k_1`!
-
-.. picture:: /_static/figures/unit05-rotation-three-parallels.svg
-   :class: euclid-picture
-
-**Figure 5.1 — Petersen's Problem 349 (p. 67): Equilateral Triangle Across Three Parallel Lines.** Choosing :g:`P` on :g:`[ P A1 ]` (:math:`L_1: y = 0`) as **pivot point** with :math:`v = 60^\circ, f = 1`, revolving middle parallel :g:`[ B1 B2 ]` (:math:`L_2: y = 1`) by :math:`+60^\circ` yields locus line :g:`[ B1p B2p ]`, which meets upper parallel :g:`[ C1 C2 ]` (:math:`L_3: y = 3`) at :g:`R` :math:`= (\sqrt{3}/3, 3)`. Revolving back via equilateral arcs :g:`( P R )` and :g:`( R P )` places :g:`Q` :math:`= (5\sqrt{3}/3, 1)` on :g:`L_2`, forming equilateral :g:`< P Q R >` of exact quadrance :math:`28/3`.
 
 .. folio:: 0095
    :page: 79
@@ -607,8 +565,8 @@ Impossibility Proofs & the 1879 Pre-Lindemann Remark (Problems 405–410, pp. 10
 * **Problem 407** (*p. 100*): *Place a given triangle with its vertices on three arbitrary given circles.* Removing one circle gives a non-circular locus (an ellipse when two circles degenerate into lines and the triangle degenerates into a segment); hence **unsolvable in general** (*contrast Problems 349–350!*).
 * **Problem 408** (*pp. 100–101*): *Construct a triangle from* :math:`a, c`\ *, and* :math:`B - C`. Reduces to drawing a tangent to an astroid/hypocycloid (special case of Problem 405); **unsolvable**.
 
-.. folio:: 0125
-   :page: 109
+.. folio:: 0124
+   :page: 108
 
 * **Problem 409 — Trisection of the General Angle** (*p. 101*): Reduced by Archimedes's neusis to drawing through a point :math:`A` on a circle a secant :math:`AX` meeting a given diameter in :math:`Y` with :math:`XY = R`. Removing the diameter gives a **limaçon curve of the fourth order** passing *simply* through the pencil vertex (the circle's centre :math:`O`), so each diameter meets it in :math:`4 - 1 = 3` remaining variable points—violating Theorem 3 (:math:`3` is not a power of :math:`2`)! **Therefore a general angle cannot be trisected by straight edge and compasses.**
 

@@ -1,0 +1,11 @@
+Folio 0035 (p. 19) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``19`` (centered header; omitted from body transcription).
+- **Printer signature**: ``2*`` at bottom right beneath Problem 95 (omitted from body transcription).
+- **Marginalia**: Faint pencil ticks/slashes in left margin beside Problems 91, 93, and 95 (and small ``2`` or mark beside Problem 94 right margin).
+- **Textual notes**:
+  - Problem 91: ``unter einen gegebenen Winkel`` (accusative as printed; preserved verbatim).
+  - Problem 92: ``durch die Mitte von AC`` as printed in the 1879 edition (preserved verbatim).
+  - Problem 93: ``CD . b`` transcribed with centered dot ``CD \cdot b``.
+- **Continuity**: Completes Problem 87 from fol. ``0034`` (p. 18) and closes cleanly at the end of Problem 95 before Problem 96 on fol. ``0036`` (p. 20).

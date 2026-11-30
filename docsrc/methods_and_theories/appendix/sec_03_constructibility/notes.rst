@@ -1,7 +1,7 @@
 :layout: book
 :order: 3
 :folio: 0120
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-appendix-sec_03_constructibility-notes:
 .. _petersen-unit-07-inversion-and-constructibility-notes:
@@ -47,3 +47,45 @@ Cross-Repository Concordance Links
 * **Appendix — Possibility of Solving a Given Problem by Straight Edge and Pair of Compasses (pp. 97–102)** (*Problems 405, 407, 408, 409, 410*) (:ref:`concordance-straightedge-compass-constructibility`): Proves that straightedge-and-compass constructibility requires coordinates expressible solely by rational operations and iterated square roots (curve degree 2^k), refutes Pappus's conchoid problem (405), triangle-on-three-circles (407), (a, c, B-C) (408), and angle trisection (409), and records in 1879—three years before Lindemann (1882)—that the non-constructibility of pi had not yet been proved (p. 101).
   - ``geometor/hilbert`` — **Grundlagen der Geometrie, Chapter VII (§§ 36–39, Geometric Constructions Based Upon Axioms I–V)**: Refines Petersen's quadratic radical-tower criterion into Hilbert's characterization of straightedge-and-gauge (Eichmass) constructions over totally real Pythagorean fields.
   - :external+elements:doc:`geometor/elements — Postulates 1–3 & Exact Quadratic Field Extensions <elements2/G.1/index>`: Every constructible step in geometor.model realizes Petersen's iterated quadratic extension tower over Q.
+
+----
+
+.. BEGIN_FOLIO_PROVENANCE
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0120``
+     - 104
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0120.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0120.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0120.notes.rst>`_
+   * - ``0121``
+     - 105
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0121.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0121.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0121.notes.rst>`_
+   * - ``0122``
+     - 106
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0122.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0122.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0122.notes.rst>`_
+   * - ``0123``
+     - 107
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0123.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0123.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0123.notes.rst>`_
+   * - ``0124``
+     - 108
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0124.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0124.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0124.notes.rst>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `methods_and_theories/appendix/sec_03_constructibility <https://github.com/geometor/petersen/blob/main/docsrc/methods_and_theories/appendix/sec_03_constructibility>`_.
+
+.. END_FOLIO_PROVENANCE

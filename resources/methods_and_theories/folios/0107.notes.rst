@@ -1,0 +1,7 @@
+Folio 0107 — S. 91 (1879)
+=========================
+
+- **Seitenzahl**: ``91`` (ohne Bogensignatur).
+- **Tafel**: ``0107.g1`` (Holzschnitt zu Aufgabe **387**, links neben den ersten neun Zeilen des Lösungsabsatzes); gepaarte Einbindung von ``0107.g1.png`` und ``0107.g1.svg`` unmittelbar vor dem Lösungsabsatz.
+- **Typographie & Textkritik**: Im Druck stehen in **387** ``MD.MB`` und ``ME.MB`` mit Grundlinien-Punkt (hier als ``\cdot`` wiedergegeben); Z. 27 hat den Druckfehler ``dass`` statt *das* (``DEM stellt dass Grunddreieck dar`` — diplomatisch bewahrt); Bruch ``1/2`` in **386** als :math:`\frac{1}{2}`.
+- **Anschluss**: Beginnt neu mit **386.**; endet mitten im Satz am Schluss von **387.** (``verhalten sich wie`` → ``0108`` ``MD zu ME...``).

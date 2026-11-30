@@ -1,0 +1,8 @@
+Folio 0076 (p. 60) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``60`` (centered header; omitted from body transcription; no gathering signature).
+- **Unit break**: Closes ``ch_02_transformation/sec_01_parallel_translation`` after Problem **310.** and opens ``ch_02_transformation/sec_02_replacing`` via ``.. unit-break:: ch_02_transformation/sec_02_replacing`` immediately before ``B. Umlegung.``.
+- **Typography**: Bold section heading ``B. Umlegung.``, italicized method subheading ``1) *Die gegebenen Stücke zusammen zu bringen.*``, and bold problem labels ``**310.**``–``**312.**``.
+- **Orthography & printer anomalies**: 1879 spellings preserved verbatim (*Oerter*, *Construction*, *Theil*, *Verhältniss*, *aneinanderstossende*, *nöthig*, *construiren*, *halbirt*, missing comma after *vorhergehenden* in *wie der vorhergehenden um eine*). Three witness peculiarities noted: (1) *erhällt* (double ``l`` for *erhält*) in the continuation of **309.** preserved verbatim; (2) in **311.** (``so muss B ebenso``), the 1879 type originally printed italic ``A``, which has been hand-corrected in dark ink directly on the BSB scan leaf to ``B`` (transcribed as ``:math:`B``` per the corrected witness and mathematical necessity); (3) *welehe* (wrong-sort ``e`` for ``c`` in *welche*) in **312.** preserved verbatim.
+- **Continuity**: Completes Problem **309.** from fol. ``0075`` (p. 59) and concludes ``sec_01_parallel_translation`` with **310.**; breaks mid-sentence at the end of Problem **312.** (``... da man diese Seite und``) onto fol. ``0077`` (p. 61).

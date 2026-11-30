@@ -1,0 +1,8 @@
+Folio 0021 (p. 5) — Philological & Scan Notes
+===============================================
+
+- **Printed page**: Unnumbered opening page of Chapter I (implied ``5``).
+- **Structure & headings**: Opens ``Erstes Kapitel.`` (separated from subtitle ``Geometrische Oerter.`` by a short centered rule) and subsection ``A. Geometrische Oerter für Punkte.``, introducing ``ch_01_loci/sec_01_loci_of_points``.
+- **Typography & italics**: Bold locus labels ``**a.**`` and ``**b.**`` with italicized locus statements; italicized corollary labels ``*Zusatz 1.*``, ``*Zusatz 2.*``, ``*Zusatz 3.*``, ``*Zusatz 1.*``.
+- **Orthography**: Historical 1879 spelling preserved verbatim (*Oerter*, *concentrischer*, *concentrischen*, *einschliessen*).
+- **Continuity**: Opens Chapter I; ends cleanly at the conclusion of **b** *Zusatz 1.* before fol. ``0022`` (p. 6).

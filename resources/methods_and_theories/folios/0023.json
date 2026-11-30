@@ -1,0 +1,17 @@
+{
+  "folio": "0023",
+  "page": "7",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0023.g1.png",
+      "svg_file": "0023.g1.svg",
+      "type": "diagram",
+      "size": [
+        1200,
+        609
+      ],
+      "unit": "ch_01_loci/sec_01_loci_of_points"
+    }
+  ]
+}

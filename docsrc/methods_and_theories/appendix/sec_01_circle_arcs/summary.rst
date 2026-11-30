@@ -1,7 +1,7 @@
 :layout: book
 :order: 1
 :folio: 0111
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-appendix-sec_01_circle_arcs-summary:
 

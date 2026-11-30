@@ -1,0 +1,8 @@
+Folio 0017 (p. 1) — Philological & Scan Notes
+===============================================
+
+- **Printed page**: ``1`` (bottom right, below last line; omitted from body transcription).
+- **Library stamp**: Octagonal stamp at top center (``BAYERISCHE STAATS-BIBLIOTHEK MUENCHEN``); omitted from body transcription.
+- **Typography**: Drop-cap ``D`` in ``Die`` opens ``Einleitung.``, separated from the heading by a short centered horizontal rule.
+- **Orthography**: Historical 1879 spelling preserved verbatim (*construirt*, *Constructionsaufgabe*, *Hülfe*, *mittelst*, *Dreitheilung*, *reduciren*, *nothwendig*, *u. s. w.*).
+- **Continuity**: Opens the body of the treatise (``Einleitung.``); ends with a complete sentence at the bottom of the page.

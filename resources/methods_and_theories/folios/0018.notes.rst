@@ -1,0 +1,7 @@
+Folio 0018 (p. 2) — Philological & Scan Notes
+===============================================
+
+- **Printed page**: ``2`` (centered header; omitted from body transcription).
+- **Typography & italics**: Preserves italicized headings/clauses (*Die Ausführung der Construction.*, *Der Beweis für die Richtigkeit derselben.*, *Eine Discussion*, *geometrische Ort*). Preserves original punctuation ``0, 1. 2 u. s. w.`` (period after ``1``).
+- **Orthography**: Historical 1879 spelling preserved verbatim (*Construction*, *gruppiren*, *Axen*, *thun*, *complicirt*, *practisch*, *directen*, *specieller*, *Coordinatensysteme*).
+- **Continuity**: Opens at a new paragraph after fol. ``0017``; breaks mid-sentence at the bottom (``... der einzelnen Aufgabe natürlicher``) onto fol. ``0019`` (p. 3).

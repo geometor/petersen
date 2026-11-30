@@ -1,0 +1,23 @@
+:folio: 0054
+:page: 38
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_04_inversion
+:title: Seite 38 (Fol. 0054)
+:language: de
+:kind: body
+:status: ok
+
+**198.** Man beweise, dass ein beliebiger Kreis durch die Durchschnittspunkte zweier Kreise ein System von Kreisen, welche die beiden gegebenen berühren (darunter eine gemeinschaftliche Tangente), unter gleichen Winkeln schneidet.
+
+Der Satz wird durch Inversion aus folgendem gebildet: Eine beliebige gerade Linie durch den Aehnlichkeitspunkt eines Systems ähnlich liegender Kreise schneidet alle Kreise unter gleichen Winkeln.
+
+**199.** Einen Kreis zu construiren, der drei gegebene Kreise berührt, welche alle durch denselben Punkt gehen.
+
+**200.** In einen gegebenen Kreis ein Viereck zu beschreiben, dessen Seiten jede durch einen gegebenen Punkt gehen.
+
+Die Seiten :math:`AB`, :math:`BC`, :math:`CD` und :math:`DA` mögen beziehungsweise durch die Punkte :math:`a`, :math:`b`, :math:`c` und :math:`d` gehen. Man benutze diese Punkte als Inversionscentra, indem man für jeden Punkt die Potenz desselben mit Beziehung auf den Kreis als Inversionspotenz nimmt. :math:`A` wird dann durch vier successive Inversionen um :math:`a`, :math:`b`, :math:`c` und :math:`d` wieder auf :math:`A` fallen. :math:`P` sei der Punkt, welcher durch drei Inversionen um :math:`a`, :math:`b` und :math:`c` auf :math:`d` fällt; man findet diesen Punkt, indem man nach und nach :math:`d` um :math:`c`, :math:`b` und :math:`a` invertirt. Jeder Kreis oder jede Gerade durch :math:`P` geht durch Inversion um :math:`a`, :math:`b` und :math:`c` über in einen Kreis durch :math:`d` und darauf, durch Inversion um :math:`d`, über in eine Gerade. Die Gerade :math:`PA` geht deshalb nach den vier Inversionen über in eine Gerade :math:`P_1A`, wo :math:`P_1` der Punkt ist, welchen man erhält, wenn man :math:`a` nach und nach um :math:`b`, :math:`c` und :math:`d` invertirt. Da nun der Winkel zwischen :math:`PA` und dem Kreise weder Grösse noch Vorzeichen bei den vier Inversionen verändert, und der Kreis liegen bleibt, müssen :math:`PA` und :math:`P_1A` eine gerade Linie bilden.
+
+Die Lösung wird hiernach folgende: Man bestimme :math:`P_1` durch Inversion von :math:`a` um :math:`b`, :math:`c` und :math:`d`; darauf :math:`P` durch Inversion von :math:`d` um :math:`c`, :math:`b` und :math:`a`. Die Linie :math:`PP_1` schneidet dann den Kreis in :math:`A`.
+
+Die Lösung lässt sich leicht auf jede Figur mit gerader Seitenzahl ausdehnen.

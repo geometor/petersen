@@ -1,0 +1,7 @@
+Folio 0068 (p. 52) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``52`` (centered header; omitted from body transcription).
+- **Typography**: Centered bold rubric ``**Beispiele.**``; bold problem labels ``**259.**`` and ``**260.**``.
+- **Orthography**: 1879 spellings preserved verbatim (*gross*, *ergiebt*, *Grössen*, *reducirt*, *giebt*, *Oerter*, *Verhältniss*, *u. s. w.*, *ohne weiteres*, *construiren*, missing comma before *wenn man das Parallelogramm*).
+- **Continuity**: Continues *Das Viereck.* from fol. ``0067`` (p. 51) and ends cleanly after the problem statement of **260.** before its solution on fol. ``0069`` (p. 53).

@@ -1,0 +1,53 @@
+:folio: 0113
+:page: 97
+:book: Methoden und Theorien (1879)
+:section: appendix/sec_01_circle_arcs
+:unit: appendix/sec_01_circle_arcs
+:title: S. 97 (fol. 0113) — Ueber den Durchschnitt von Kreisbogen (6–9)
+:language: de
+:kind: body
+:status: ok
+
+**6.** *In einem einbeschriebenen Viereck ist die Summe von zwei
+gegenüberliegenden Winkeln gleich der Summe der beiden an-
+deren. Gehen die vier Seiten durch denselben Punkt, so betragen
+die gleichgrossen Winkelsummen 2 R, und die Summe der Seiten
+ist Null.* (**4**).
+
+**7.** *Falls in einem Viereck die Summe zweier gegenüberliegender
+Winkel gleich der Summe der beiden anderen ist, ist das Viereck ein
+einbeschriebenes.*
+
+Aus **1** folgt nämlich, dass die Summe von zwei gegenüberlie-
+genden Winkeln vermindert um die halbe Summe der Seiten gleich
+2 R ist. Diese Summe indessen ist eben die Summe der gegen-
+überliegenden Winkel in dem geradlinigen Viereck, dessen Eck-
+punkte mit denen des gegebenen zusammenfallen.
+
+**8.** *Berühren zwei Kreise zwei andere Kreise gleichartig, so
+liegen die vier Berührungspunkte auf einer Kreisperipherie.* (**7**),
+
+**9.** *Jeder Kreis, welcher durch die Durchschnittspunkte von
+zwei festen Kreisen geht, schneidet ein System von Kreisen, welche
+die beiden festen (auf dieselbe Weise) berühren, unter gleichgrossen
+Winkeln.*
+
+Dieser Satz wurde früher (198) durch Inversion bewiesen, hier
+aber soll ein directer Beweis geführt werden, welcher auch gilt,
+wenn die beiden festen Kreise sich nicht schneiden; unter einem
+Kreise durch die Durchschnittspunkte dieser ist dann ein solcher
+Kreis zu verstehen, dass derselbe und die beiden festen Kreise eine
+gemeinschaftliche Potenzlinie haben.
+
+Als einen Kreis kann man die gemeinschaftliche Tangente
+nehmen; diese möge die festen Kreise :math:`S_1` und :math:`S_2` in :math:`A` und :math:`B`
+berühren, während ein anderer Kreis :math:`S` dieselben in :math:`C` und :math:`D` be-
+rührt. Der Kreis durch die Durchschnittspunkte der festen Kreise
+schneidet die gemeinschaftliche Tangente in :math:`E` und :math:`S` in :math:`F`. Die
+Linien :math:`AC` und :math:`BD` schneiden sich auf :math:`S` in dem Punkte :math:`O`, dessen
+Tangente der gemeinschaftlichen Tangente parallel ist. Da die
+Punkte :math:`A`, :math:`C`, :math:`D` und :math:`B` auf einer Kreisperipherie liegen, hat :math:`O`
+dieselbe Potenz mit Beziehung auf :math:`S_1` und :math:`S_2`. :math:`O` hat deshalb auch
+dieselbe Potenz mit Beziehung auf die Kreise :math:`ACF`, :math:`EF` und :math:`BDF`
+und muss deshalb auf der Potenzlinie von je zwei von diesen drei
+Kreisen liegen. Da die drei Kreise den Punkt :math:`F` gemeinsam haben,

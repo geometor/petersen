@@ -1,0 +1,35 @@
+:folio: 0043
+:page: 27
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_02_multiplication
+:title: Seite 27 (Fol. 0043)
+:language: de
+:kind: body
+:status: ok
+
+parallel :math:`DB` sein, so dass :math:`DD_2` mit :math:`AB` zusammenfällt. Um die Seite :math:`BC` zu erhalten, wiederholt man dieselben Operationen auf entgegengesetztem Wege, indem man von :math:`E` ausgeht.
+
+Dieselbe Construction lässt sich auf ein beliebiges Polygon anwenden. Im Besonderen beachte man den Fall, wo die Mitten aller Seiten gegeben sind und die Seitenzahl gerade ist; die Aufgabe ist dann unbestimmt oder unmöglich (Mathematisk Tidsskrift for 1862 pag. 159).
+
+**142.** Gegeben sind vier concentrische Kreise; man soll eine gerade Linie ziehen, welche dieselben beziehungsweise in :math:`A`, :math:`B`, :math:`C` und :math:`D` schneidet, so dass :math:`AB = CD`.
+
+Bedeutet :math:`(AB)` die Potenz eines Punktes des Kreises :math:`A` mit Beziehung auf den Kreis :math:`B`, und schneidet die Gerade die Kreise zum zweiten Mal beziehungsweise in den Punkten :math:`A_1`, :math:`B_1`, :math:`C_1` und :math:`D_1`, so ist :math:`(AD) = AD \cdot AD_1`; :math:`(BC) = BC \cdot BC_1`; :math:`AD_1 = BC_1`, also
+
+.. math::
+
+   AD : BC = (AD) : (BC).
+
+Dieses Verhältniss lässt sich leicht construiren, indem man zwei Linien so zieht, dass der Abschnitt zwischen den Kreisen :math:`A` und :math:`B` auf der einen gleich dem Abschnitt zwischen :math:`B` und :math:`C` auf der anderen ist. Man kennt nun auch das Verhältniss :math:`AB : AC` und kann die gesuchte Linie durch einen willkürlich gewählten Punkt :math:`A` ziehen.
+
+**143.** Von einem Viereck :math:`ABCD` sind :math:`AB`, :math:`BC`, :math:`CD` und :math:`AC` gegeben; wenn man :math:`AB` in eine bestimmte Lage bringt, was wird dann der geometrische Ort für
+
+:math:`\alpha`) den Eckpunkt :math:`D`,
+
+:math:`\beta`) für den Mittelpunkt der Diagonale :math:`BD`,
+
+:math:`\gamma`) für den Mittelpunkt der Linie, welche die Mitten der Diagonalen verbindet?
+
+**144.** In einem Kreise mit dem Mittelpunkt :math:`O` ist der feste Durchmesser :math:`AOB` gezogen und eine Sehne :math:`BC`, welche bis :math:`D` verlängert ist, so dass :math:`CD = BC`. Man suche den geometrischen Ort für den Durchschnittspunkt von :math:`OD` und :math:`AC`.
+
+**145.** Man bestimme den geometrischeu Ort für den zu einem festen Punkte :math:`A` symmetrischen Punkt mit Beziehung auf

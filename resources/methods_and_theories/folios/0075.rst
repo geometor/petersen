@@ -1,0 +1,27 @@
+:folio: 0075
+:page: 59
+:book: Methoden und Theorien (1879)
+:section: ch_02_transformation
+:unit: ch_02_transformation/sec_01_parallel_translation
+:title: Seite 59 (Fol. 0075)
+:language: de
+:kind: body
+:status: ok
+
+Analog 261.
+
+**305.** Ein Trapez zu construiren aus den Diagonalen, der Linie, welche die Mitten der Diagonalen verbindet, und der Linie, welche die Mitten von zwei gegenüberliegenden Seiten verbindet.
+
+**306.** In einen Kreis ein Trapez zu beschreiben, wenn man die Höhe und die Summe der parallelen Seiten kennt.
+
+Das Trapez lässt sich so hinlegen, dass es von einem beliegen Durchmesser symmetrisch getheilt wird. Die Mitte von einer der nicht parallelen Seiten muss auf einer bekannten Linie liegen, welche dem Durchmesser parallel ist. Der Fusspunkt der Höhe, welche von dem Endpunkt einer der nicht parallelen Seiten gefällt ist, lässt sich nun bestimmen. (271 und 336).
+
+**307.** Auf eine gegebene gerade Linie :math:`AB` eine andere :math:`CD` von gegebener Länge so zu legen, dass :math:`C` und :math:`D` die :math:`AB` harmonisch theilen.
+
+Ueber :math:`AB` als Sehne beschreibe man einen beliebigen Kreis, und ziehe, indem man die Aufgabe als gelöst ansieht, von :math:`C` und :math:`D` die Linien :math:`CE` und :math:`DF` an die Mitten der beiden Bogen :math:`AB`. Diese Linien stehen auf einander senkrecht, und schneiden sich auf der Peripherie des Kreises. Verschiebt man :math:`CD` parallel bis :math:`EG`, so wird :math:`FG` von :math:`D` aus unter einem rechten Winkel gesehen. — Ist :math:`M` die Mitte von :math:`AB`, so kennt man das Product und die Differenz von :math:`MC` und :math:`MD` auch hierdurch lässt sich die Aufgabe leicht lösen.
+
+**308.** Gegeben sind zwei Punkte :math:`A` und :math:`B` und zwischen ihnen zwei Parallelen; man soll zwischen diesen eine Linie :math:`MN` mit gegebener Richtung so ziehen, dass :math:`AM + MN + NB` ein Minimum werde.
+
+**309.** Durch einen gegebenen Punkt :math:`P` eine Gerade zu ziehen, deren Abstände :math:`AX` und :math:`BY` von zwei gegebenen Punkten :math:`A` und :math:`B` ein gegebenes Product haben.
+
+Verschiebt man :math:`BY` bis :math:`AY_1`, so wird der Ort für :math:`Y_1` eine Gerade, während der Ort für :math:`X` ein Kreis über :math:`AP` als Durchmesser ist; verschiebt man die Gerade um dass Stück :math:`AB`,

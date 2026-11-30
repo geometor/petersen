@@ -1,0 +1,31 @@
+:folio: 0040
+:page: 24
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_02_multiplication
+:title: Seite 24 (Fol. 0040)
+:language: de
+:kind: body
+:status: ok
+
+gegebene Gerade mit :math:`\pm \frac{m}{n}` und ziehe eine Linie durch :math:`O` und den gefundenen Durchschnittspunkt.
+
+**118.** Durch den Punkt :math:`O` innerhalb eines gegebenen Kreises eine Sehne zu ziehen, welche durch den Punkt in zwei Abschnitte getheilt wird, die sich wie :math:`m : n` verhalten.
+
+Man nehme :math:`O` als Aehnlichkeitspunkt und multiplicire den Kreis mit :math:`-\frac{m}{n}`; die gesuchten Linien gehen dann nach den Punkten, in denen der neue Kreis den gegebenen schneidet. Liegt der gegebene Punkt ausserhalb des Kreises, so multiplicire man mit :math:`\frac{m}{n}` oder :math:`\frac{n}{m}`.
+
+Soll der ausserhalb des Kreises liegende Abschnitt sich zu der abgeschnittenen Sehne wie :math:`m : n` verhalten, so multiplicire man mit :math:`\frac{m}{m + n}` oder :math:`\frac{m + n}{m}`.
+
+**119.** Durch den einen Durchschnittspunkt :math:`O` zweier Kreise eine Gerade zu ziehen, von welcher die Kreise gleich grosse Sehnen abschneiden.
+
+Man multiplicire den einen Kreis mit :math:`-1`, indem man :math:`O` als Aehnlichkeitspunkt nimmt.
+
+**120.** In ein gegebenes Viereck ein Parallelogramm zu beschreiben, dessen Mittelpunkt auf einen gegebenen Punkt fällt.
+
+**121.** Ein Dreieck zu construiren aus :math:`a`, :math:`b` und :math:`m_c`.
+
+Man lege :math:`m_c = CE` hin, und beschreibe um :math:`C` als Mittelpunkt mit den Radien :math:`a` und :math:`b` Bogen; einen von diesen multiplicire man mit :math:`-1`, indem man :math:`E` als Aehnlichkeitspunkt nimmt. Man könnte auch damit anfangen, eine der gegebenen Seiten hinzulegen; dann müsste man den einen Bogen mit :math:`\frac{1}{2}` oder den andern mit :math:`2` multipliciren; das letztere ist in der Ausführung leichter, erfordert aber mehr Raum.
+
+**122.** Ein Dreieck zu construiren aus :math:`a`, :math:`A` und :math:`m_b`.
+
+Ueber :math:`a` beschreibe man den Bogen, welcher :math:`\angle A` fasst. Von :math:`B` aus schlage man einen Bogen mit dem Radius :math:`m_b`; diesen multiplicire man mit :math:`2` oder den ersten Kreis mit :math:`\frac{1}{2}`, indem man :math:`C` als Aehnlichkeitspunkt nimmt.

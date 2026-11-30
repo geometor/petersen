@@ -1,0 +1,7 @@
+Folio 0070 (p. 54) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``54`` (centered header; omitted from body transcription).
+- **Typography**: Bold problem labels ``**265.**``–``**268.**``.
+- **Orthography**: 1879 spellings preserved verbatim (*grossen*, *Centrale*, *Verhältniss*, *multiplicirt*, *construiren*); missing punctuation after *bekannt wird* in **266.** (*... bekannt wird die von dem gegebenen Punkte ...*) preserved verbatim.
+- **Continuity**: Completes Problem **264.** from fol. ``0069`` (p. 53) and breaks mid-sentence in the solution to **268.** (``... bis ihr Endpunkt auf den``) onto fol. ``0071`` (p. 55).

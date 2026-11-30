@@ -1,0 +1,83 @@
+:folio: 0015
+:page: VII
+:book: Methoden und Theorien (1879)
+:section: 00_frontmatter
+:unit: title-de
+:title: Inhalt (p. VII)
+:language: de
+:kind: index
+:status: ok
+
+Inhalt.
+=======
+
+.. list-table::
+   :header-rows: 1
+   :widths: 85 15
+
+   * -
+     - Seite
+   * - Vorwort des Verfassers
+     - III\.
+   * - Vorbemerkung des Uebersetzers
+     - VI\.
+   * - Einleitung
+     - 1\.
+
+Erstes Kapitel.
+---------------
+
+.. list-table::
+   :widths: 85 15
+
+   * - **Geometrische Oerter.**
+     -
+   * - A\. Geometrische Oerter für Punkte
+     - 5\.
+   * - Multiplication von Curven
+     - 22\.
+   * - Die Aehnlichkeitsmethode
+     - 28\.
+   * - Inverse Figuren
+     - 34\.
+   * - Geometrische Oerter im Allgemeinen
+     - 39\.
+   * - B\. Geometrische Oerter für Linien
+     - 42\.
+
+Zweites Kapitel.
+----------------
+
+.. list-table::
+   :widths: 85 15
+
+   * - **Umformung der Figur**
+     - 49\.
+   * - A\. Parallelverschiebung
+     - 49\.
+   * - B\. Umlegung
+     - 60\.
+   * - Drehung um eine Axe
+     - 65\.
+
+Drittes Kapitel.
+----------------
+
+.. list-table::
+   :widths: 85 15
+
+   * - **Die Drehungstheorie**
+     - 70\.
+
+Zusätze.
+--------
+
+.. list-table::
+   :widths: 85 15
+
+   * - Ueber den Durchschnitt von Kreisbogen
+     - 95\.
+   * - Systeme von Kreisen
+     - 98\.
+   * - Ueber die Möglichkeit, eine gegebene Aufgabe mit Hülfe von Zirkel und Lineal zu lösen
+     - 104\.

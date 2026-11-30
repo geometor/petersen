@@ -1,7 +1,7 @@
 :layout: book
 :order: 2
 :folio: 0076
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_02_transformation-sec_02_replacing-summary:
 

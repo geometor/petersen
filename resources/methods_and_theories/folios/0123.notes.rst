@@ -1,0 +1,6 @@
+Folio 0123 — S. 107 (1879)
+==========================
+
+- **Seitenzahl**: ``107`` (ohne Bogensignatur).
+- **Anschluss**: Beginnt neu mit **406.**; bricht am Seitenende mitten im Satz der Dreiteilungsaufgabe **409.** ab (``Curve vierter Ordnung,`` → ``0124`` ``welche Doppelpunkte...``).
+- **Typographie**: Aufgabenverweise ``201`` (**406**) und ``405`` (**408**) recte; fehlendes Komma nach ``gleitet`` in **408** (Z. 27) diplomatisch bewahrt; historische Orthographie (*gross*, *reducirt*, *specieller*, *Hypocycloide*, *Theile*, *theilen*, *Curve*).

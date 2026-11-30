@@ -1,0 +1,8 @@
+Folio 0037 (p. 21) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``21`` (centered header; omitted from body transcription).
+- **Emended printer error**:
+  - Problem 105: printed ``zn`` (turned ``u``), emended to ``zu``.
+- **Marginalia**: Small reader's pencil triangle diagram (labeled ``B``, ``a``, ``C``, ``c``) sketched in the bottom margin below Problem 116 (not part of printed apparatus).
+- **Continuity**: Completes Problem 104 from fol. ``0036`` (p. 20) and breaks mid-sentence in Problem 116 (``... dass ihre Abstände von den``) onto fol. ``0038`` (p. 22).

@@ -1,0 +1,9 @@
+Folio 0013 (p. VI) — Notes
+==========================
+
+* **Printed page**: Unnumbered recto page containing *Vorbemerkung des Uebersetzers* (counted as ``VI``; followed by blank verso fol. ``0014``).
+* **Library stamp**: Faint octagonal ink stamp centered in the upper margin (``BAYER. STAATS- ... BIBLIOTHEK MÜNCHEN``; omitted from body transcription).
+* **Emended printer error**:
+  - Paragraph 1, line 6: printed ``uud`` (turned ``n``), emended to ``und``.
+* **Typography & orthography**: Letter-spaced emphasis (*Sperrdruck*) rendered as italics in ``*umbeschriebene*``, ``*einbeschriebene*``, and ``*beschreiben*``. ``Kiel, im Mai 1879.`` is set in italic; ``Der Uebersetzer.`` is set in bold italic (transcribed as ``*Der Uebersetzer.*``). Historical 1879 spelling preserved verbatim (*Uebersetzers*, *existirt*, *thun*, *Malfattisches*, *Consequenz*, ``genügen um`` without comma).
+* **Marginalia**: Faint small pencil tick above ``empfehlen;`` (line 11).

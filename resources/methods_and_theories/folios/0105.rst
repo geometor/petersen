@@ -1,0 +1,55 @@
+:folio: 0105
+:page: 89
+:book: Methoden und Theorien (1879)
+:section: ch_03_rotation
+:unit: ch_03_rotation
+:title: S. 89 (fol. 0105) — Aufgaben 379–382
+:language: de
+:kind: body
+:status: ok
+
+struction anwendet, ist es unnöthig den Drehungspunkt zu
+suchen.
+
+**379.** Auf vier gegebene gerade Linien eine fünfte so zu legen, dass
+die auf dieser gebildeten drei Abschnitte in einem gegebenen
+Verhältniss zu einander stehen.
+
+Die Aufgabe ist ein specieller Fall der vorhergehenden, da die
+gesuchte gerade Linie als ein Viereck von bekannter Form
+betrachtet werden kann.
+
+*Anmerkung.* Diese drei Aufgaben finden sich in dem ersten
+Buche von Newtons «principia mathematica philosophiae na-
+turalis».
+
+**380.** In ein gegebenes Dreieck ein anderes zu beschreiben, welches
+einem gegebenen ähnlich, und dessen Flächeninhalt ein Mi-
+nimum ist.
+
+**381.** Ein Parallelogramm mit gegebenen Winkeln und gegebenem
+Umfang zu construiren, so dass jede Seite durch einen gege-
+benen Punkt geht.
+
+Die Seiten :math:`AB`, :math:`BC`, :math:`CD` und :math:`DA` mögen beziehungsweise
+durch die gegebenen Punkte :math:`P`, :math:`Q`, :math:`R` und :math:`S` gehen. :math:`T` sei
+der Durchschnittspunkt der Kreise :math:`SAP` und :math:`PBQ`; dann ist
+:math:`T` der Drehungspunkt für :math:`AB` und eine beliebige zwischen
+den Kreisperipherien gezogene Linie :math:`A_1 P B_1`, und folglich ist
+:math:`AT : AB = A_1 T : A_1 B_1`.
+
+Ist :math:`V` der Durchschnittspunkt der Kreise :math:`PAS` und :math:`SDR`,
+so findet man auf ähnliche Weise das Verhältniss :math:`AV : AD`,
+und dann lässt sich :math:`A` bestimmen (189).
+
+**382.** Auf drei gegebene Kreisperipherien ein Dreieck zu legen,
+welches demjenigen congruent ist, dessen Eckpunkte die drei
+Kreismittelpunkte sind.
+
+Man suche den gemeinschaftlichen Drehungspunkt der drei
+Kreise; da ihre drei Mittelpunkte homologe Punkte sind, so
+ist das gegebene Dreieck das Grunddreieck, und der gefundene
+Drehungspunkt muss also der Drehungspunkt für dieses und
+das gesuchte sein; man erhält dasselbe also, wenn man das
+erste dreht, bis einer von seinen Eckpunkten auf die Peripherie
+fällt. Das gegebene Drehungsverhältniss ist hier 1, aber die

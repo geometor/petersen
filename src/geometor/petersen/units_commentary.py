@@ -425,6 +425,13 @@ Symbolic Schema Matrix (Problem 42, p. 15)
    * - **4. Discussion**
      - Discriminant :math:`\Delta = (a/2)^2 - h^2`: two solutions (:math:`h < a/2`), one at apex :math:`K = (5, 5)` (:math:`h = a/2`), zero (:math:`h > a/2`).
      - Exact discriminant ``25 - 16 = 9 > 0`` verified symbolically in :math:`\mathbb{Q}`.
+
+.. _figure-petersen-unit1:
+
+.. picture:: /_static/figures/unit01-discussion-schema.svg
+   :class: euclid-picture
+
+**Figure 1.1 — The Four-Part Schema & Discussion of Solutions (Problem 42, p. 15).** Dividing hypotenuse :g:`[ B C ]` (:math:`a = 10`) so that altitude :g:`/ A1 D1 /` (:math:`h = 4`) is mean proportional between :g:`B`–:g:`D1` and :g:`D1`–:g:`C`. Intersecting the Thales semicircle :g:`( M B )` (Locus ``e``) with parallel line :g:`[ H Lh ]` (Locus ``b``) yields **two symmetric solutions** :g:`A1` and :g:`A2` when :math:`h < \tfrac{1}{2}a`, **one tangent solution** :g:`K` when :math:`h = \tfrac{1}{2}a`, and **none** when :math:`h > \tfrac{1}{2}a`.
 """,
     "ch_01_loci/sec_01_loci_of_points": r"""Architectural Overview (pp. 5–21)
 ---------------------------------
@@ -471,6 +478,11 @@ Complete Dictionary of Point Loci (``a`` – ``k``)
    * - **k**
      - Constant sum or difference :math:`a` of distances from two intersecting lines
      - Four segments of a rectangle (sum) plus eight infinite prolongations (difference)
+
+.. picture:: /_static/figures/unit02-apollonius-two-loci.svg
+   :class: euclid-picture
+
+**Figure 2.1 — Petersen's Locus** ``f`` **(Circle of Apollonius) & the Method of Two Loci.** Points :g:`C` and :g:`C1` divide :g:`[ A B ]` internally and externally in ratio :math:`m : n = 2 : 1` so :math:`(A, B; C, C_1) = -1`. The Apollonius circle :g:`( M C )` centered at midpoint :g:`M` meets parallel locus :g:`[ H0 LocusB ]` (:math:`h = 8`) in exact integer solutions :g:`P1` and :g:`P2` with :math:`P_1 A : P_1 B = 2 : 1`, while bisectors :g:`[ P1 C ]` and :g:`[ P1 C1 ]` meet orthogonally.
 """,
     "ch_01_loci/sec_02_multiplication": r"""Architectural Overview (pp. 22–27)
 ----------------------------------
@@ -491,6 +503,11 @@ Section 3 develops the :term:`Method of Similitude <method-of-similitude>` (*pp.
   - When angles, ratios, and **only one linear magnitude** are given (e.g., *Problem 152*: triangle from three altitudes :math:`h_a, h_b, h_c`), construct any convenient similar prototype first (using :math:`a : b : c = \frac{1}{h_a} : \frac{1}{h_b} : \frac{1}{h_c}`) and rescale by fourth-proportional similarity.
 * **Method of Similitude — Case b: Positional Homothety** (``pp. 28–33, Problems 154–191``):
   - Suppress one boundary incidence (e.g., in *Problem 155*, omit :math:`F \in BC` when inscribing square :math:`DEFG` in :math:`\triangle ABC`). All prototype squares resting on :math:`AB` with upper-left vertex on :math:`AC` are homothetic from :math:`A`, so their free vertex traces a **straight ray** :math:`AF_0` whose single intersection :math:`F = AF_0 \cap BC` solves the problem over :math:`\mathbb{Q}` without solving any quadratic equation!
+
+.. picture:: /_static/figures/unit06-homothety-inscribed-square.svg
+   :class: euclid-picture
+
+**Figure 6.1 — Petersen's Problem 155 (p. 29): Inscribing a Square in a Given Triangle by Homothety.** Suppressing the condition that the upper-right vertex lie on :g:`[ B C ]`, we erect prototype square :g:`< D0 E0 F0 C >` of side :math:`h_c = 12` resting on base :g:`[ A B ]` with upper-left vertex at :g:`C` on :g:`[ A C ]`. Taking :g:`A` as **centre of similitude**, the locus of the free vertex is ray :g:`[ A F0 ]`, which intersects :g:`[ B C ]` at :g:`F` :math:`= (119/13, 84/13)`, yielding exact inscribed square :g:`< D E F G >` of side :math:`84/13`.
 """,
     "ch_01_loci/sec_04_inversion": r"""Architectural Overview (pp. 34–38)
 ----------------------------------
@@ -499,6 +516,11 @@ Section 4 presents **conformal circle inversion** (*pp. 34–38, Problems 192–
 
 * **Conformal Circle Inversion**: Maps :math:`A \mapsto A_1` along rays from :math:`P` via :math:`PA \cdot PA_1 = I`, preserving tangency and angles while linearizing circles through :math:`P` into straight lines.
 * Solves **Problem 197** (circle through :math:`P` tangent to two circles), **Problem 199** (circle tangent to three circles concurrent at :math:`O`, linearized to the incircle/excircles of an inverse triangle), and **Castillon's Problem 200–201**.
+
+.. picture:: /_static/figures/unit07-inversion-tangent-circle.svg
+   :class: euclid-picture
+
+**Figure 7.1 — Petersen's Problem 199 (p. 36): Circle Touching Three Concurrent Circles via Circle Inversion.** Given three circles :g:`( M1 O )`, :g:`( M2 O )`, :g:`( M3 O )` concurrent at :g:`O`, inversion in :g:`( O R0 )` (:math:`\Omega`) transforms all three circles into straight lines bounding :math:`\triangle V_1 V_2 V_3`. Constructing its incircle :g:`( Jp T1p )` (:math:`\omega'`) and inverting contact points :g:`T1p`, :g:`T2p`, :g:`T3p` back to :g:`T1`, :g:`T2`, :g:`T3` determines exact tangent circle :g:`( J T1 )` (:math:`\omega`, radius ``27``).
 """,
     "ch_01_loci/sec_05_loci_in_general": r"""Architectural Overview (pp. 39–41)
 ----------------------------------
@@ -541,6 +563,11 @@ Complete Dictionary of Line Loci (``l`` – ``p``)
    * - **p**
      - Common chords of all circles through :math:`A, B` meeting a fixed circle :math:`\Gamma`
      - Fixed radical-centre point :math:`O \in AB` (*Problem 238*, PPC Apollonius case)
+
+.. picture:: /_static/figures/unit03-equal-chords-envelope.svg
+   :class: euclid-picture
+
+**Figure 3.1 — Petersen's Locus** ``l`` **& Problem 220 (pp. 40, 42).** Every line intercepting a chord of given length :math:`L = 16` from outer circle :g:`( O A )` (:math:`R = 17`) lies at constant distance :math:`r = \sqrt{17^2 - 8^2} = 15` from :g:`O` and therefore touches the concentric envelope circle :g:`( O E0 )`. Drawing tangents :g:`[ P T1 ]` and :g:`[ P T2 ]` from :g:`P` (:math:`(25, 0)`) solves the secant problem directly, intercepting exact chord :g:`/ X1 Y1 /`.
 """,
     "ch_02_transformation/sec_01_parallel_translation": r"""Architectural Overview (pp. 49–59)
 ----------------------------------
@@ -554,6 +581,11 @@ Paradigms of Parallel Translation (pp. 49–59, Problems 246–308)
 2. *Quadrilateral & Trapezoid Gathering* (``pp. 48–49, Problem 259``): Translating two adjacent sides of :math:`ABCD` builds the diagonal parallelogram :math:`BD_1` (area :math:`2[ABCD]`); in a trapezoid (:math:`CD \parallel AB`), translating leg :math:`BC` parallel to :math:`CD` into :math:`ED` concentrates all four given sides :math:`(a, b, c, d)` into the SSS triangle :math:`\triangle AED` of sides :math:`(a - b, c, d)`.
 3. *Vector Bridge Between Two Curves* (``pp. 51–52, Problems 271–274``): Placing segment :math:`XY \parallel \vec{m}` of length :math:`|\vec{m}|` with :math:`X \in K_1, Y \in K_2` reduces to intersecting :math:`(K_1 + \vec{m}) \cap K_2`.
 4. *Shrinking a Circle to a Point* (``pp. 52–53, Problems 275–278``): Subtracting the smallest radius :math:`r` reduces circle-circle and line-circle tangency problems to tangents through a **point**!
+
+.. picture:: /_static/figures/unit04-trapezoid-translation.svg
+   :class: euclid-picture
+
+**Figure 4.1 — Petersen's Problem 259 (p. 49): Trapezoid from its Four Sides via Parallel Translation.** Translating leg :g:`/ B C /` (:math:`c = 13`) parallel to upper base :g:`/ C D /` (:math:`b = 5`) into :g:`/ E D /` gathers all four given lengths into the Euclidean three-side auxiliary triangle :g:`< A E D >` with base :math:`AE = a - b = 14`, :math:`AD = d = 15`, and :math:`ED = c = 13`. Reversing the translation along parallelogram :math:`EBCD` yields :g:`< A B C D >` on the exact integer lattice.
 """,
     "ch_02_transformation/sec_02_replacing": r"""Architectural Overview (pp. 60–64)
 ----------------------------------
@@ -570,6 +602,11 @@ Section 2 treats **Replacing** (*Umlegung / Omlægning*, *pp. 60–64, Problems 
 Section 3 develops **Revolution Around an Axis** (Axial Reflection, *pp. 65–69, Problems 336–348*):
 
 * Straightens broken equal-angle trajectories across mirror lines: **Hero's shortest path** (*Problem 338*), **n-cushion polygonal billiards** (*Problem 339*), and **minimum-perimeter inscribed polygons** (*Problem 340*, contrasting determinate odd-:math:`n` polygons such as the orthic triangle with porismatic/impossible even-:math:`n` polygons).
+
+.. picture:: /_static/figures/unit05b-hero-reflection.svg
+   :class: euclid-picture
+
+**Figure 5.1a — Petersen's Problem 338 (p. 61): Axial Reflection & Hero's Shortest Optical Path.** Revolving :g:`A` across mirror axis :g:`[ M1 M2 ]` into :g:`A1` straightens the broken path into line :g:`[ A1 B ]`, determining :g:`X` :math:`= (13/2, 0)` where segments :g:`/ A X /` and :g:`/ X B /` make equal angles with the mirror and achieve minimum path length :math:`20`.
 """,
     "ch_03_rotation": r"""Architectural Overview (pp. 70–94)
 ----------------------------------
@@ -581,6 +618,11 @@ Chapter III presents **The Theory of Revolution** (*Drejningstheorien*, *pp. 70�
   - **Fundamental Placement Principle (§ 4, p. 66)**: To place :math:`\triangle OQR` of given shape with :math:`O` fixed, :math:`Q \in k_1`, and :math:`R \in k_2`, revolve :math:`k_1` by :math:`(O, \angle QOR, OR/OQ)` into :math:`K_1` and intersect :math:`K_1 \cap k_2`!
   - **Equilateral Specializations** (``v = 60°, f = 1``): Solves placing an equilateral triangle on **three parallel lines** (*Problem 349*) and on **three concentric circles** (*Problem 350*) in two compass-and-straightedge steps.
   - **Miquel Pivot Theorem (§ 5, p. 68)**: Proves that any two directly similar non-translated figures possess a unique finite pivot point :math:`O`, constructed as the second intersection of circles :math:`(PAa)` and :math:`(PBb)` where :math:`P = AB \cap ab`.
+
+.. picture:: /_static/figures/unit05-rotation-three-parallels.svg
+   :class: euclid-picture
+
+**Figure 5.1 — Petersen's Problem 349 (p. 67): Equilateral Triangle Across Three Parallel Lines.** Choosing :g:`P` on :g:`[ P A1 ]` (:math:`L_1: y = 0`) as **pivot point** with :math:`v = 60^\circ, f = 1`, revolving middle parallel :g:`[ B1 B2 ]` (:math:`L_2: y = 1`) by :math:`+60^\circ` yields locus line :g:`[ B1p B2p ]`, which meets upper parallel :g:`[ C1 C2 ]` (:math:`L_3: y = 3`) at :g:`R` :math:`= (\sqrt{3}/3, 3)`. Revolving back via equilateral arcs :g:`( P R )` and :g:`( R P )` places :g:`Q` :math:`= (5\sqrt{3}/3, 1)` on :g:`L_2`, forming equilateral :g:`< P Q R >` of exact quadrance :math:`28/3`.
 """,
     "appendix/sec_01_circle_arcs": r"""Architectural Overview (pp. 95–97)
 ----------------------------------

@@ -1,0 +1,9 @@
+Folio 0059 (p. 43) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``43`` (centered header; omitted from body transcription).
+- **Typography & italics**:
+  - Item ``3.`` continues the numbered list from fol. ``0058`` (escaped as ``3\.`` to satisfy docutils ordinal list validation).
+  - Bold locus labels ``**l.**``, ``**m.**``, ``**n.**``, ``**o.**``, ``**p.**`` with italicized locus statements; italicized phrase ``*die Differenz der Abstände*`` and rubric ``*Anmerkung.*``.
+  - 1879 spellings preserved (*concentrischer*, *Verhältniss*, *theilt*, *Theilungslinien*, *Minuendus*).
+- **Continuity**: Continues item ``3.`` after item ``2.`` on fol. ``0058`` (p. 42) and ends cleanly at the statement of locus **p.** before the proof and diagram on fol. ``0060`` (p. 44).

@@ -1,0 +1,35 @@
+:folio: 0084
+:page: 68
+:book: Methoden und Theorien (1879)
+:section: ch_02_transformation
+:unit: ch_02_transformation/sec_03_axial_reflection
+:title: Seite 68 (Fol. 0084)
+:language: de
+:kind: body
+:status: ok
+
+**342.** Ein Polygon zu construiren, wenn man die Halbirungslinien der Winkel der Lage nach kennt.
+
+Die Auflösung ist der vorhergehenden analog.
+
+**343.** An zwei gegebene Kreise Tangenten zu ziehen, welche sich auf einer gegebenen Geraden schneiden und mit dieser gleiche Winkel bilden.
+
+Analog 338; die Aufgabe wird auf 137 reducirt.
+
+**344.** Auf einer gegebenen Geraden einen Punkt :math:`X` zu bestimmen, dessen Abstände von zwei gegebenen Punkten :math:`A` und :math:`B` eine gegebene Summe haben.
+
+Man führe die gegebene Summe in die Figur ein, indem man :math:`AX` bis :math:`B_1` verlängert, so dass :math:`XB_1 = XB`. :math:`X` wird nun der Mittelpunkt eines Kreises sein, welcher durch den bekannten Punkt :math:`B` geht und den bekannten Kreis berührt, dessen Mittelpunkt :math:`A` und dessen Radius :math:`AB_1` ist. Beachtet man, dass der gesuchte Kreis zugleich durch den Punkt gehen muss, welchen man durch Drehung von :math:`B` um die gegebene Linie erhält, so ist die Aufgabe zu 238 reducirt.
+
+**345.** Auf einer gegebenen Geraden einen Punkt zu bestimmen, dessen Abstände von zwei gegebenen Punkten eine gegebene Differenz haben.
+
+Die Auflösung ist der vorhergehenden analog.
+
+*Anmerkung.* Die beiden letzten Aufgaben können auch folgendermassen ausgedrückt werde:
+
+Man soll die Durchschnittspunkte zwischen einer gegebenen Geraden und einem Kegelschnitt finden, dessen Hauptaxe und Brennpunkte gegeben sind. Diese Aufgabe lässt sich also immer mit Zirkel und Lineal lösen. Nimmt man dagegen an Stelle der gegebenen Geraden einen beliebigen Kreis, so lässt sich die Aufgabe nicht mit Zirkel und Lineal lösen.
+
+**346.** In einem Dreieck :math:`ABC` halbirt die :math:`AD` den Winkel :math:`A`; man soll auf :math:`AD` einen solchen Punkt :math:`M` bestimmen, dass die Differenz der Winkel :math:`DMC` und :math:`DMB` ein Maximum werde.
+
+Wird durch Drehung der :math:`AB` um die Halbirungslinie des Winkels auf 185 reducirt.
+
+**347.** Zwei Kreise gehen beziehungsweise durch :math:`A` und :math:`B`; auf ihrer

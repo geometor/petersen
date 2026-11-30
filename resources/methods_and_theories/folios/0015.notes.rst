@@ -1,0 +1,7 @@
+Folio 0015 (p. VII) — Notes
+===========================
+
+* **Printed page**: Unnumbered recto page containing *Inhalt.* (counted as ``VII``; followed by blank verso fol. ``0016``).
+* **Typography & layout**: Centered letter-spaced title ``Inhalt.`` above a short horizontal rule; centered letter-spaced division headers (``Erstes Kapitel.``, ``Zweites Kapitel.``, ``Drittes Kapitel.``, ``Zusätze.``); condensed bold chapter titles (``Geometrische Oerter.``, ``Umformung der Figur``, ``Die Drehungstheorie``); dot leaders connecting entries to the ``Seite`` column; closing horizontal rule at bottom.
+* **Orthography**: Historical 1879 spelling preserved verbatim (*Uebersetzers*, *Oerter*, *Multiplication*, *Curven*, *Aehnlichkeitsmethode*, *Axe*, *Zusätze*, *Ueber*, *Kreisbogen*, *Hülfe*).
+* **Note on punctuation**: ``Geometrische Oerter.`` carries a trailing period, whereas ``Umformung der Figur`` and ``Die Drehungstheorie`` have no trailing period in the printed table of contents.

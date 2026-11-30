@@ -1,0 +1,41 @@
+:folio: 0036
+:page: 20
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_01_loci_of_points
+:title: Seite 20 (Fol. 0036)
+:language: de
+:kind: body
+:status: ok
+
+**96.** Ein Dreieck zu construiren aus :math:`r`, :math:`h_a` und :math:`B - C`.
+
+Der Winkel zwischen :math:`h_a` und dem nach :math:`A` gezogenen Radius ist bekannt.
+
+**97.** Im :math:`\triangle ABC` soll die :math:`XY` parallel zu :math:`BC` gezogen werden, so dass :math:`XY = XB + YC`.
+
+Die gesuchte Linie geht durch den Mittelpunkt des einbeschriebenen Kreises.
+
+**98.** Man soll ein Dreieck aus :math:`B - C` und :math:`w_a` construiren, wenn zugleich das Verhältniss :math:`\frac{b + c}{a}` gegeben ist.
+
+**99.** In einem Parallelogramm soll eine Linie :math:`AX` nach :math:`X` auf :math:`CD` gezogen werden, so dass :math:`AX = AB + XD`.
+
+Trägt man :math:`AB` auf :math:`AX` ab, so fällt der Endpunkt auf :math:`BD`.
+
+**100.** Von einem Dreieck :math:`ABC` ist :math:`AB` der Grösse und Lage nach gegeben, ferner :math:`\angle A` und der Punkt :math:`D`, in welchem der von :math:`C` aus gezogene Durchmesser :math:`AB` schneidet; man soll den um das Dreieck beschriebenen Kreis construiren.
+
+:math:`BD` wird vom Kreismittelpunkte aus unter einem bekannten Winkel gesehen.
+
+**101.** Von einem Dreieck, worin :math:`AD` den Winkel :math:`A` halbirt, kennt man :math:`AD`, :math:`AB - BD` und :math:`AC - CD`. Man soll das Dreieck construiren.
+
+:math:`BA` und :math:`CA` werden auf :math:`BC` abgetragen, so dass :math:`DA_1` und :math:`DA_2` die gegebenen Differenzen sind. Der Kreis durch :math:`A`, :math:`A_1`, :math:`A_2` ist dem einbeschriebenen Kreise des gesuchten Dreiecks concentrisch und hat einen bekannten Durchmesser.
+
+**102.** Man construire ein Viereck, wenn die Projectionen des Durchschnittspunktes der Diagonalen auf die vier Seiten gegeben sind.
+
+Der Winkel zwischen den auf zwei gegenüberliegenden Seiten errichteten Senkrechten ist bekannt.
+
+**103.** Auf dem einen Schenkel eines rechten Winkels sind die Punkte :math:`A` und :math:`B` gegeben. Man suche auf dem anderen Schenkel einen solchen Punkt :math:`X`, dass :math:`\angle AXB = 2 \angle ABX`.
+
+Man bestimme die Mitte von :math:`XY`, wenn :math:`Y` ein Punkt auf :math:`XB` und :math:`AX = AY`.
+
+**104.** Durch einen gegebenen Punkt eine Gerade zu ziehen, welche

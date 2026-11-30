@@ -1,0 +1,7 @@
+Folio 0071 (p. 55) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``55`` (centered header; omitted from body transcription).
+- **Typography**: Centered short horizontal divider rule between **270.** and the general-problem paragraph ``Mittelst Parallelverschiebung ...`` (represented as a paragraph break in ``.rst``); italicized general theorem *Auf zwei gegebene Curven eine Linie zu legen, welche einer gegebenen gleich und parallel ist.*; bold problem labels ``**269.**``–``**274.**``. Faint reader pencil checkmark in the right margin beside **271.**.
+- **Orthography**: 1879 spellings preserved verbatim (*construiren*, *Mittelst*, *Curven*, *Kreisbogen*, *Transversale*).
+- **Continuity**: Completes the solution to **268.** from fol. ``0070`` (p. 54) and ends cleanly with the solution to **274.** before fol. ``0072`` (p. 56).

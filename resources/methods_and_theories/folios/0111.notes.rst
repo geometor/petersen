@@ -1,0 +1,6 @@
+Folio 0111 — S. 95 (1879)
+=========================
+
+- **Seitenzahl**: ``95`` (ohne Bogensignatur).
+- **Anschluss**: Beginnt unmittelbar oben auf der Seite mit der neuen Hauptabteilung ``Zusätze.`` (ohne Resttext aus Kapitel III, daher kein ``.. unit-break::`` nötig); bricht am Seitenende mitten im Satz ab (``dann drehe`` → ``0112`` ``sie sich um diesen Eckpunkt...``).
+- **Typographie**: Zierstrich im Druck zwischen der zentrierten Überschrift *Zusätze.* und der Abschnittsüberschrift *Ueber den Durchschnitt von Kreisbogen.*; fette Satznummer **1.**; historische Orthographie (*statt finden*, *Hülfe*, *grosse*, *lässt*).

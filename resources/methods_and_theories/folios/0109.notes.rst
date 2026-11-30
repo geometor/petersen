@@ -1,0 +1,6 @@
+Folio 0109 — S. 93 (1879)
+=========================
+
+- **Seitenzahl**: ``93`` (ohne Bogensignatur).
+- **Anschluss**: Setzt Aufgabe **392** von ``0108`` fort und bricht am Ende von **396.** mitten im Wort ab (``Mess-`` → ``0110`` ``tisch bestimmen...``).
+- **Typographie**: Aufgabennummern **393.**–**396.**; historische Orthographie (*gross*, *Verhältniss*, *Drehungsverhältniss*, *Curve*, *Curven*, *Product*, *Messtisch*).

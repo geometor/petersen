@@ -1,0 +1,38 @@
+:folio: 0110
+:page: 94
+:book: Methoden und Theorien (1879)
+:section: ch_03_rotation
+:unit: ch_03_rotation
+:title: S. 94 (fol. 0110) — Aufgabe 396 (Schluss von Kapitel III)
+:language: de
+:kind: body
+:status: ok
+
+tisch bestimmen, der seinem Standpunkte auf dem Felde ent-
+spricht.
+
+Der gesuchte Punkt ist der Drehungspunkt für die Dreiecke
+:math:`ABC` und :math:`abc`. Zieht man mit Hülfe des Diopterlineals Linien
+durch :math:`a`, :math:`b` und :math:`c`, welche verlängert beziehungsweise durch
+:math:`A`, :math:`B` und :math:`C` gehen würden, so bilden diese Linien das so-
+genannte Fehlerdreieck; dieses sei :math:`\alpha\beta\gamma`, und zwar mögen sich
+die Linien durch :math:`a` und :math:`b` in :math:`\gamma` schneiden u. s. w. Die Winkel
+:math:`\alpha`, :math:`\beta` und :math:`\gamma` können bei kleinen Veränderungen in der Stellung
+des Messtisches wegen der grossen Entfernung der Punkte :math:`A`,
+:math:`B` und :math:`C` als constant betrachtet werden. Der gesuchte Punkt
+ist deshalb der Durchschnittspunkt der Kreise :math:`a\gamma b` und :math:`a\beta c`.
+Indessen lassen sich diese Kreise nicht gut für die Construction
+verwenden, da sie sich nur schwierig genau zeichnen lassen
+und ihre Mittelpunkte oft ausserhalb des Tischblattes fallen.
+Nimmt man die inversen Figuren der Kreise mit :math:`a` als Inversions-
+centrum und :math:`a\beta \cdot a\gamma` als Inversionspotenz, so geht der gesuchte
+Punkt über in den Durchschnittspunkt von zwei geraden, be-
+ziehungsweise durch :math:`\beta` und :math:`\gamma` gehenden, Linien, welche mit
+:math:`\beta\gamma` beziehungsweise die Winkel :math:`ab\gamma` und :math:`ac\beta` bilden. Die
+Construction ist also folgende: Man trägt :math:`\angle \beta\gamma O_1 = \beta ca`
+und :math:`\angle \gamma\beta O_1 = \gamma ba` ab (die Umlaufsrichtungen der Winkel sind
+hier berücksichtigt) und bestimmt dadurch einen Punkt :math:`O_1`.
+Nun wird der Messtisch gedreht, bis :math:`O_1 a` die Visirlinie nach
+:math:`A` wird; die Dreiecke :math:`abc` und :math:`ABC` sind dann ähnlich lie-
+gend, und das Fehlerdreieck wird auf den gesuchten Punkt
+reducirt.

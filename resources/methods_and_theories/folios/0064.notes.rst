@@ -1,0 +1,6 @@
+Folio 0064 (p. 48) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``48`` (centered header; omitted from body transcription).
+- **Layout**: Centered closing horizontal rule beneath Problem 245 marks the conclusion of Chapter I (*Geometrische Oerter*) before Chapter II (*Umformung der Figur*) opens on fol. ``0065`` (p. 49); omitted from RST body to avoid a trailing docutils transition.
+- **Continuity**: Completes the hyphenated word from fol. ``0063`` (``ge-`` → ``gebenen``) in Problem 244 and closes ``ch_01_loci/sec_06_loci_of_lines`` cleanly at the end of Problem 245.

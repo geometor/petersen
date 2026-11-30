@@ -1,0 +1,40 @@
+:folio: 0038
+:page: 22
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_01_loci_of_points
+:title: Seite 22 (Fol. 0038)
+:language: de
+:kind: body
+:status: ok
+
+Endpunkten von :math:`w_a` in demselben bekannten Verhältniss :math:`(b + c) : a` stehen.
+
+.. unit-break:: ch_01_loci/sec_02_multiplication
+
+Multiplication von Curven.
+--------------------------
+
+.. picture:: 0038.g1.png
+   :alt: Archivalischer Holzschnitt (1879, Folio 0038, S. 22)
+   :caption: Archivalischer Holzschnitt (1879, Folio 0038, S. 22)
+
+.. picture:: 0038.g1.svg
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0038, 0038.g1)
+   :class: euclid-picture
+
+*Zieht man von einem Punkt* :math:`P` *eine Gerade nach einem beliebigen Punkt einer gegebenen Curve* :math:`K` *und theilt man diese Gerade durch den Punkt* :math:`a` *so, dass* :math:`Pa : PA = m : n`, *dann ist der geometrische Ort für* :math:`a` *eine Curve* :math:`k`, *welche der gegebenen ähnlich ist.*
+
+Man sagt von den beiden Curven, dass sie ähnlich gegen einander liegen. :math:`P` heisst ihr Aehnlichkeitspunkt, die Geraden durch :math:`P` Aehnlichkeitsstrahlen. Homologe Punkte der Curven nennt man solche, welche auf demselben Aehnlichkeitsstrahl liegen, homologe Linien solche, welche homologe Punkte verbinden. Der Begriff lässt sich erweitern, denn irgend ein beliebiger Punkt der Ebene kann als dem einen Systeme angehörig betrachtet werden und erhält dadurch seinen homologen Punkt in dem anderen System. Der Aehnlichkeitspunkt ist dann der Punkt der Ebene, welcher, als zugehörig zu dem einen Systeme betrachtet, mit seinem homologen Punkte in dem anderen System zusammenfällt. Da die Theorie der ähnlichen Lage in den meisten Lehrbüchern der Geometrie behandelt wird, so soll hier nur an folgende Sätze erinnert werden:
+
+Einer geraden Linie oder einem Kreise entspricht eine gerade Linie oder ein Kreis.
+
+Alle homologen Linien sind parallel.
+
+Alle homologen Winkel sind gleich.
+
+Alle homologen Linien stehen in dem Verhältniss :math:`m : n`. Die Figuren heissen deshalb ähnlich nach diesem Verhältniss.
+
+Trägt man :math:`Pa` auf der Verlängerung von :math:`PA` über :math:`P` ab, so gelten doch dieselben Sätze. Man sagt dann, dass die Systeme umgekehrt ähnlich liegen.
+
+Zwei beliebige Kreise können als direct und umgekehrt ähnlich

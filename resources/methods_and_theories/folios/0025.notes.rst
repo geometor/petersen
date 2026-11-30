@@ -1,0 +1,9 @@
+Folio 0025 (p. 9) — Philological & Scan Notes
+===============================================
+
+- **Printed page**: ``9`` (centered header; omitted from body transcription).
+- **Plates**: ``0025.g1`` (perpendicular locus diagram with points :math:`A`, :math:`D`, :math:`B`, :math:`P_1`, :math:`P`) embedded before **h.**.
+- **Typography & math**: Bold locus label ``**h.**``; italicized corollary ``*Zusatz 1.*``; segment-square overbars rendered as ``\overline{...}^2`` inside ``.. math::`` blocks.
+- **Marginalia**: Faint vertical pencil line in the right margin beside **h.** and the construction paragraph; ignored in body transcription.
+- **Orthography**: Historical 1879 spelling preserved verbatim (*rechtwinkeliges*, *Centrale*, *Radicalaxe*, *Potenzcentrum*, *Radicalcentrum*, *nöthig*).
+- **Continuity**: Opens cleanly at **h.**; ends cleanly at the conclusion of *Zusatz 1.* before fol. ``0026`` (p. 10).

@@ -1,0 +1,9 @@
+Folio 0063 (p. 47) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``47`` (centered header; omitted from body transcription).
+- **Typography & orthography**:
+  - Bold locus references ``**e**`` and ``**o**`` in Problem 240.
+  - 1879 spellings preserved verbatim (*Theile*, *theilen*, *folgendermassen*, *bestimmen so dass* without comma, *construiren*, *Verhältniss*, *congruent*, *Halbirungslinie*).
+- **Marginalia**: Hand-drawn vertical ink/pencil margin strokes appear along the right margin beside Problems 238, 239, and 240 (omitted from body transcription); minor print specks appear in the left margin.
+- **Continuity**: Completes Problem 237 from fol. ``0062`` (p. 46) and breaks mid-word at the bottom of Problem 244 (``... durch einen ge-``) onto fol. ``0064`` (p. 48).

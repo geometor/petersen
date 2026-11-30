@@ -1,0 +1,7 @@
+Folio 0075 (p. 59) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``59`` (centered header; omitted from body transcription; no gathering signature).
+- **Typography**: Bold problem labels ``**305.**``–``**309.**``; em-dash ``—`` in **307.** separating ``gesehen. — Ist M die Mitte...``.
+- **Orthography & printer anomalies**: 1879 spellings preserved verbatim (*construiren*, *getheilt*, *Fusspunkt*, *theilen*, *Ueber*, *Product*); printer's line-wrap typo *belie-gen* (for *beliebigen*) in **306.** joined and preserved verbatim as *beliegen*, and *dass* (for *das*) in **309.** (*um dass Stück AB,*) preserved verbatim; missing punctuation after *MD* before lowercase *auch hierdurch* in **307.** also preserved verbatim.
+- **Continuity**: Opens with the one-line solution ``Analog 261.`` completing Problem **304.** from fol. ``0074`` (p. 58); breaks mid-sentence at the end of Problem **309.** (``... um dass Stück AB,``) onto fol. ``0076`` (p. 60).

@@ -1,0 +1,704 @@
+{
+  "0005": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. half-title)."
+  },
+  "0006": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. notice)."
+  },
+  "0007": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. title)."
+  },
+  "0008": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. imprint)."
+  },
+  "0009": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. III)."
+  },
+  "0010": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. IV)."
+  },
+  "0011": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. V)."
+  },
+  "0013": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. VI)."
+  },
+  "0015": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. VII)."
+  },
+  "0017": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 1)."
+  },
+  "0018": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 2)."
+  },
+  "0019": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 3)."
+  },
+  "0020": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 4)."
+  },
+  "0021": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 5)."
+  },
+  "0022": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 6)."
+  },
+  "0023": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 7)."
+  },
+  "0024": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 8)."
+  },
+  "0025": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 9)."
+  },
+  "0026": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 10)."
+  },
+  "0027": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 11)."
+  },
+  "0028": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 12)."
+  },
+  "0029": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 13)."
+  },
+  "0030": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 14)."
+  },
+  "0031": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 15)."
+  },
+  "0032": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 16)."
+  },
+  "0033": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 17)."
+  },
+  "0034": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 18)."
+  },
+  "0035": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 19)."
+  },
+  "0036": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 20)."
+  },
+  "0037": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 21)."
+  },
+  "0038": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 22)."
+  },
+  "0039": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 23)."
+  },
+  "0040": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 24)."
+  },
+  "0041": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 25)."
+  },
+  "0042": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 26)."
+  },
+  "0043": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 27)."
+  },
+  "0044": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 28)."
+  },
+  "0045": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 29)."
+  },
+  "0046": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 30)."
+  },
+  "0047": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 31)."
+  },
+  "0048": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 32)."
+  },
+  "0049": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 33)."
+  },
+  "0050": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 34)."
+  },
+  "0051": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 35)."
+  },
+  "0052": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 36)."
+  },
+  "0053": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 37)."
+  },
+  "0054": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 38)."
+  },
+  "0055": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 39)."
+  },
+  "0056": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 40)."
+  },
+  "0057": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 41)."
+  },
+  "0058": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 42)."
+  },
+  "0059": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 43)."
+  },
+  "0060": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 44)."
+  },
+  "0061": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 45)."
+  },
+  "0062": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 46)."
+  },
+  "0063": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 47)."
+  },
+  "0064": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 48)."
+  },
+  "0065": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 49)."
+  },
+  "0066": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 50)."
+  },
+  "0067": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 51)."
+  },
+  "0068": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 52)."
+  },
+  "0069": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 53)."
+  },
+  "0070": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 54)."
+  },
+  "0071": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 55)."
+  },
+  "0072": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 56)."
+  },
+  "0073": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 57)."
+  },
+  "0074": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 58)."
+  },
+  "0075": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 59)."
+  },
+  "0076": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 60)."
+  },
+  "0077": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 61)."
+  },
+  "0078": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 62)."
+  },
+  "0079": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 63)."
+  },
+  "0080": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 64)."
+  },
+  "0081": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 65)."
+  },
+  "0082": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 66)."
+  },
+  "0083": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 67)."
+  },
+  "0084": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 68)."
+  },
+  "0085": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 69)."
+  },
+  "0086": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 70)."
+  },
+  "0087": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 71)."
+  },
+  "0088": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 72)."
+  },
+  "0089": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 73)."
+  },
+  "0090": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 74)."
+  },
+  "0091": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 75)."
+  },
+  "0092": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 76)."
+  },
+  "0093": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 77)."
+  },
+  "0094": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 78)."
+  },
+  "0095": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 79)."
+  },
+  "0096": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 80)."
+  },
+  "0097": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 81)."
+  },
+  "0098": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 82)."
+  },
+  "0099": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 83)."
+  },
+  "0100": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 84)."
+  },
+  "0101": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 85)."
+  },
+  "0102": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 86)."
+  },
+  "0103": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 87)."
+  },
+  "0104": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 88)."
+  },
+  "0105": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 89)."
+  },
+  "0106": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 90)."
+  },
+  "0107": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 91)."
+  },
+  "0108": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 92)."
+  },
+  "0109": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 93)."
+  },
+  "0110": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 94)."
+  },
+  "0111": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 95)."
+  },
+  "0112": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 96)."
+  },
+  "0113": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 97)."
+  },
+  "0114": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 98)."
+  },
+  "0115": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 99)."
+  },
+  "0116": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 100)."
+  },
+  "0117": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 101)."
+  },
+  "0118": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 102)."
+  },
+  "0119": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 103)."
+  },
+  "0120": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 104)."
+  },
+  "0121": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 105)."
+  },
+  "0122": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 106)."
+  },
+  "0123": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 107)."
+  },
+  "0124": {
+    "status": "verified",
+    "reviewed_at": "2026-11-30T14:29:00Z",
+    "reviewer": "Antigravity Scriptorium Vision Audit",
+    "note": "Visually verified against 300-DPI scan (Authorized German Edition by Dr. R. von Fischer-Benzon (Kopenhagen, 1879), p. 108)."
+  }
+}

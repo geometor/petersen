@@ -1,0 +1,45 @@
+:folio: 0124
+:page: 108
+:book: Methoden und Theorien (1879)
+:section: appendix/sec_03_constructibility
+:unit: appendix/sec_03_constructibility
+:title: S. 108 (fol. 0124) — Aufgaben 409–410 (Schluss)
+:language: de
+:kind: body
+:status: ok
+
+welche Doppelpunkte in den unendlich fernen imaginären
+Kreispunkten und in :math:`A` hat, während sie zugleich durch den
+Kreismittelpunkt geht. Da die Durchmesser einen Strahlen-
+büschel bilden, dessen Scheitel ein nicht ausgezeichneter Punkt der
+Curve ist, ist es eine nothwendige Bedingung für die Lösung
+der Aufgabe, dass die Ordnung der Curve um eine Einheit
+grösser ist als eine Potenz von 2. (S. die oben erwähnten
+Schriften). Die Aufgabe lässt sich deshalb nicht mit Zirkel
+und Lineal lösen.
+
+Während auf solche Weise die Unlösbarkeit dieser alten be-
+rühmten Aufgabe bewiesen ist, ist dasselbe dagegen nicht der Fall
+mit der ebenso berühmten Aufgabe, einen Kreis zu quadriren.
+Hierbei kommt es darauf an zu beweisen, dass :math:`\pi` sich nicht
+durch Quadratwurzeln ausdrücken lässt, aber es ist bis dahin
+Niemandem gelungen diesen Beweis zu führen.
+
+**410.** Ein Punkt :math:`P` und zwei Kreise sind gegeben; man ziehe eine
+Gerade durch :math:`P` und eine Tangente an jeden der Kreise, so
+dass :math:`P` und die beiden Berührungspunkte die Mitten der
+Seiten in dem von den drei Linien gebildeten Dreieck werden.
+
+:math:`X` und :math:`Y` seien die beiden Berührungspunkte. Das Dreieck
+:math:`XYP` muss dann so gelegt werden, dass die Höhen von :math:`X`
+und :math:`Y` durch die Kreismittelpunkte gehen. Dreht man den
+Kreis durch :math:`X` um :math:`P` hinüber auf den Kreis durch :math:`Y`, fällt
+:math:`X` auf einen Punkt :math:`X_1`, so dass :math:`PY` und :math:`PX_1` gleichgrosse
+Winkel mit der von :math:`P` an den Kreismittelpunkt gezogenen
+Linie bilden. Der nach :math:`X_1` gezogene Radius bildet einen
+bekannten Winkel mit :math:`PY`, denn vor der Drehung stand er
+senkrecht auf :math:`PY` und er wurde um einen bekannten Winkel
+gedreht. Sucht man nun das Dreieck :math:`PX_1 O` zu construiren,
+wo :math:`O` den Kreismittelpunkt bedeutet, so ist die Aufgabe auf
+408 reducirt und lässt sich deshalb nicht mit Zirkel und
+Lineal lösen.

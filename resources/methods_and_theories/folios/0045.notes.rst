@@ -1,0 +1,7 @@
+Folio 0045 (p. 29) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``29`` (centered header; omitted from body transcription).
+- **Orthography**: 1879 spellings preserved verbatim (*Secanten*, *zu einander*, *gleichgültig*, *Oerter*).
+- **Typographic note**: Under rule ``b)``, the italic emphasis covers the general principle and the three alternative conditions.
+- **Continuity**: Provides the construction hint for Problem 150 from fol. ``0044`` (p. 28) and breaks mid-word in Problem 154 (``... System von ähn-``) onto fol. ``0046`` (p. 30).

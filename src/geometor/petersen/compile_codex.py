@@ -167,12 +167,8 @@ def export_all_figures(repo_root: Path | None = None) -> list[Path]:
 
 
 def _render_codex_index() -> str:
-    chapter_tocs: list[str] = []
-    for ch in CANONICAL_CHAPTERS:
-        chapter_tocs.append(f"   {ch.slug}/index")
-    chapter_toc_text = "\n".join(chapter_tocs)
-
-    return f""":navigation: header
+    return """\
+:navigation: header
 :order: 1
 :type: book
 :nav_title: Methods and Theories
@@ -182,6 +178,7 @@ def _render_codex_index() -> str:
 :book_subtitle: Julius Petersen (1866 / tr. Sophus Haagensen, 1879)
 :author: Julius Petersen
 :year: 1879
+:tracks: English: index | German: title-de
 
 .. _methods-and-theories-index:
 
@@ -196,7 +193,7 @@ Methods and Theories for Geometrical Constructions
    | **Translator:** :person:`Sophus Haagensen <haagensen>` (Cand. Polyt. C.E., 1879)
    | **First Danish Edition (1866):** *Methoder og Theorier til Løsning af geometriske Konstruktionsopgaver*, Karl Schønbergs Forlag, Kjøbenhavn, 1866 (2nd rev. ed., Andr. Fred. Høst & Søns Forlag, 1879)
    | **Authorized English Edition (1879):** Andr. Fred. Høst & Son, Copenhagen / Sampson Low, Marston, Searle & Rivington, London, 1879 (Public Domain)
-   | **GEOMETOR Digital Edition:** Synchronized 3-track edition (*English 1879 · Summary · Notes*) curated within the GEOMETOR canon
+   | **GEOMETOR Digital Edition:** Synchronized 4-track edition (*English 1879 · German 1879 · Summary · Notes*) curated within the GEOMETOR canon
 
 .. epigraph::
 
@@ -227,13 +224,6 @@ Scholarly Apparatus
 * :ref:`Technical Glossary of Constructive Geometry <glossary>` — Bilingual Danish/English/Greek analytical and transformational vocabulary.
 
 .. toctree::
-   :maxdepth: 2
-   :hidden:
-   :caption: Methods & Theories
-
-{chapter_toc_text}
-
-.. toctree::
    :maxdepth: 1
    :hidden:
    :caption: Scholarly Apparatus
@@ -242,12 +232,18 @@ Scholarly Apparatus
    bibliography
    people/index
    glossary
+
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+   :caption: Title Pages
+
+   title-de
 """
 
 
 def _render_chapter_container(ch: ChapterSpec, sections: list[SectionSpec]) -> str:
-    sec_tocs = [f"   {s.section}/index" for s in sections if s.section]
-    sec_toc_text = "\n".join(sec_tocs)
+    _ = sections
     head = _underline(ch.title, "=")
     ch_page = _folio_page(ch.folio)
     return f""":layout: book
@@ -266,12 +262,6 @@ def _render_chapter_container(ch: ChapterSpec, sections: list[SectionSpec]) -> s
 
 .. collection::
    :sort: order
-
-.. toctree::
-   :maxdepth: 1
-   :hidden:
-
-{sec_toc_text}
 """
 
 
@@ -290,7 +280,7 @@ def _render_section_tracks(
     en_doc = f""":layout: book
 :order: {spec.order}
 :folio: {spec.folio}
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-{s}:
 .. _petersen-{s}-en:
@@ -311,6 +301,7 @@ def _render_section_tracks(
 .. toctree::
    :hidden:
 
+   de
    summary
    notes
 """
@@ -322,7 +313,7 @@ def _render_section_tracks(
     sum_doc = f""":layout: book
 :order: {spec.order}
 :folio: {spec.folio}
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-{s}-summary:
 {legacy_sum}
@@ -360,7 +351,7 @@ def _render_section_tracks(
     notes_doc = f""":layout: book
 :order: {spec.order}
 :folio: {spec.folio}
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-{s}-notes:
 {legacy_notes}

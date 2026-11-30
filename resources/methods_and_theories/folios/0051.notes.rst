@@ -1,0 +1,12 @@
+Folio 0051 (p. 35) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``35`` (centered header; omitted from body transcription).
+- **Printer signature**: ``3*`` at bottom right beneath the last line (omitted from body transcription).
+- **Archival plates**:
+  - ``0051.g1`` (inverse of straight line ``AB`` into circle on diameter ``PB_1``) placed beside the first italicized theorem.
+  - ``0051.g2`` (inversion of a circle not through ``P`` via rays ``PA`` and ``PB``) placed immediately below the circle-inversion theorem.
+- **Emended printer error**:
+  - Line 19: printed ``Inversionscentrnm`` (turned ``u``), emended to ``Inversionscentrum``.
+- **Marginalia**: Handwritten pencil ``P`` added by a reader after ``Inversionscentrum.`` on line 8 (omitted from transcription); slight ink mark inside the larger circle of ``0051.g2``.
+- **Continuity**: Continues from fol. ``0050`` (p. 34) and breaks mid-sentence at the bottom (``... und deshalb ist auch``) onto fol. ``0052`` (p. 36).

@@ -1,0 +1,31 @@
+:folio: 0060
+:page: 44
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_06_loci_of_lines
+:title: Seite 44 (Fol. 0060)
+:language: de
+:kind: body
+:status: ok
+
+Die gegebenen Punkte seien :math:`A` und :math:`B`; ein beliebiger durch diese beiden gezogener Kreis schneide den gegebenen Kreis in :math:`C` und :math:`D`. Die Linie :math:`CD` wird dann die :math:`AB` in dem gesuchten geometrischen Ort :math:`O` schneiden; denn schneidet ein anderer beliebiger Kreis, welcher durch :math:`A` und :math:`B` geht, den festen Kreis in den Punkten :math:`E` und :math:`F`, so sind die Linien :math:`FE`, :math:`DC` und :math:`BA` die Potenzlinien der drei Kreise, und da diese sich in einem Punkte schneiden, muss :math:`EF` durch :math:`O` gehen.
+
+**Beispiele.**
+
+**220.** Durch einen gegebenen Punkt eine Gerade zu ziehen, welche von einem gegebenen Kreise unter einer Sehne von gegebener Länge geschnitten wird.
+
+Die Aufgabe wird durch **l** auf 16 reducirt.
+
+**221.** Eine gerade Linie zu ziehen, welche von zwei gegebenen Kreisen unter gegebenen Sehnen geschnitten wird.
+
+**222.** Eine gerade Linie zu ziehen, welche eine gegebene Gerade in :math:`X` und einen gegebenen Kreis in :math:`Y` und :math:`Z` so schneidet, dass :math:`XY` und :math:`YZ` gegebene Längen haben.
+
+Wird durch **l** auf 11 reducirt.
+
+**223.** In einen gegebenen Kreis ein Dreieck zu beschreiben, welches einem gegebenen ähnlich ist, so dass die eine Seite durch einen gegebenen Punkt geht.
+
+**224.** In einem gegebenen Kreise eine Sehne von gegebener Länge und Richtung zu ziehen.
+
+**225.** In einen gegebenen Kreis ein Dreieck zu beschreiben, dessen eine Seite einer gegebenen Linie gleich und parallel ist, wenn zugleich die Halbirungslinie des gegenüberliegenden Winkels durch einen gegebenen Punkt gehen soll.
+
+Die eine Seite erhält man sofort (**l**); man kennt dann zwei Punkte von der Halbirungslinie des gegenüberliegenden Winkels.

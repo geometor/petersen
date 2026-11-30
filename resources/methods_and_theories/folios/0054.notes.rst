@@ -1,0 +1,6 @@
+Folio 0054 (p. 38) — Philological & Scan Notes
+================================================
+
+- **Printed page**: ``38`` (centered header; omitted from body transcription).
+- **Marginalia / print marks**: In Problem 200, line 10, a stray vertical ink/pencil tick appears between ``b`` and ``und`` (``b |und``); omitted from transcription.
+- **Continuity**: Opens cleanly at Problem 198 and closes ``ch_01_loci/sec_04_inversion`` cleanly at the end of Problem 200 (``... auf jede Figur mit gerader Seitenzahl ausdehnen.``) before ``sec_05_loci_in_general`` begins on fol. ``0055`` (p. 39).

@@ -1,0 +1,35 @@
+:folio: 0088
+:page: 72
+:book: Methoden und Theorien (1879)
+:section: ch_03_rotation
+:unit: ch_03_rotation
+:title: Seite 72 (Fol. 0088)
+:language: de
+:kind: body
+:status: ok
+
+schliessenden Seiten, so wird die gedrehte Curve die andere gegebene Curve in den Punkten schneiden, auf welche der zweite Eckpunkt des Dreiecks fallen kann; den dritten Eckpunkt erhält man, wenn man den gegebenen Winkel bei :math:`O` anträgt.
+
+Kennt man statt der Form des Dreiecks den Winkel, dessen Scheitelpunkt auf den gegebenen Punkt fällt, und das Produkt der diesen Winkel einschliessenden Seiten, so wird die Aufgabe in ähnlicher Weise gelöst, indem man nur statt eine Curve zu drehen, welche einer der gegebenen ähnlich ist, die inverse Curve derselben dreht.
+
+**Beispiele.**
+
+**349.** Ein gleichseitiges Dreieck mit den Eckpunkten auf drei Parallelen zu legen.
+
+Der eine Eckpunkt kann auf einen beliebigen Punkt der einen Linie gelegt werden; dieser Punkt wird der Drehungspunkt; :math:`v = 60^\circ`, :math:`f = 1`.
+
+**350.** Ein gleichseitiges Dreieck mit den Eckpunkten auf drei concentrische Kreise zu legen.
+
+**351.** In ein Parallelogramm ein gleichschenkeliges Dreieck mit einem gegebenen Winkel zu beschreiben; die Spitze soll auf dem einen Eckpunkt des Parallelogrammes liegen.
+
+**352.** In ein gegebenes Dreieck ein anderes zu beschreiben, welches einem gegebenen ähnlich ist, so dass der eine Eckpunkt auf einen gegebenen Punkt der einen Seite fällt.
+
+**353.** In einen gegebenen Kreisabschnitt ein Dreieck zu beschreiben, welches einem gegebenen ähnlich ist, so dass der eine Eckpunkt auf einen gegebenen Punkt der Sehne fällt.
+
+**354.** In einem gegebenen Kreise eine Sehne zn ziehen, deren Länge in gegebenen Verhältnissen zu den Abständen ihrer Endpunkte von einem gegebenen Punkt steht.
+
+**355.** In ein Parallelogramm ein Rechteck zu beschreiben mit gegebenem Winkel zwischen den Diagonalen,
+
+Die Mittelpunkte der beiden Parallelogramme müssen zusammenfallen.
+
+**356.** In ein Parallelogramm einen Rhombus mit gegebenem Verhältniss der Diagonalen zu beschreiben.

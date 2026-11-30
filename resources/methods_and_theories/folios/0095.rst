@@ -1,0 +1,51 @@
+:folio: 0095
+:page: 79
+:book: Methoden und Theorien (1879)
+:section: ch_03_rotation
+:unit: ch_03_rotation
+:title: S. 79 (fol. 0095) — Drehungstheorie (375–376, 8)
+:language: de
+:kind: body
+:status: ok
+
+stehen, und da die Medianen solche Linien sind, muss er auf
+dem Durchschnittspunkte dieser liegen. Da die Durchschnitts-
+punkte der Höhen homologe Punkte sind, und dieser Punkt
+des kleinen Dreiecks der Mittelpunkt des um das grosse
+Dreieck beschriebenen Kreises ist, so sieht man, dass in jedem
+Dreieck der Durchschnittspunkt der Höhen, der Durchschnitts-
+punkt der Medianen und der Mittelpunkt des umbeschriebenen
+Kreises auf einer Geraden liegen, deren Abschnitte sich wie
+:math:`1 : 2` verhalten.
+
+**376.** Gegeben sind ein Kreis, die Punkte :math:`O` und :math:`P` und ein Winkel
+:math:`v`; eine durch :math:`P` gezogene Gerade schneidet den Kreis in :math:`A`
+und :math:`B`; man bestimme den geometrischen Ort für einen
+solchen Punkt :math:`X`, dass :math:`\angle OBX = \angle OAX = v`.
+
+Der Kreis :math:`AOXB` schneidet :math:`OP` in zwei festen Punkten. Er
+bewegt sich deshalb um :math:`O` als Drehungspunkt, so dass sein
+Mittelpunkt eine gerade Linie durchläuft. :math:`X` durchläuft des-
+halb auch eine gerade Linie. Falls :math:`O` der Mittelpunkt des
+gegebenen Kreises ist, und :math:`v = 90^\circ`, durchläuft :math:`X` die Polare
+von :math:`P`.
+
+**8.** Hat man drei ähnliche Systeme :math:`A`, :math:`B` und :math:`C`, und ist ein
+Punkt :math:`O` der Drehungspunkt für :math:`A` und :math:`B`, und zugleich für :math:`B`
+und :math:`C`, so muss er auch der Drehungspunkt für :math:`A` und :math:`C` sein;
+der Punkt wird also gemeinschaftlicher Drehungspunkt für die drei
+Systeme, und dasselbe kann natürlich der Fall für eine beliebige
+Anzahl von Systemen sein.
+
+Verbindet man drei homologe Punkte :math:`a`, :math:`b` und :math:`c` der drei Sy-
+steme mit dem Drehungspunkte :math:`O`, so müssen die Verhältnisse
+dieser Linien, sowie die Winkel, welche sie mit einander bilden,
+constant sein; daraus folgt, das die Form des Dreiecks :math:`abc` auch
+constant ist, und ich will es deshalb *das Grunddreieck* nennen. Auf
+dieselbe Weise sieht man, dass mehreren ähnlichen Figuren mit
+einem gemeinschaftlichen Drehungspunkt ein gewisses Grundpolygon
+von constanter Form entspricht; dreht dasselbe sich um den Dre-
+hungspunkt, so dass der eine Eckpunkt die eine Figur durchläuft,
+werden die übrigen Eckpunkte die übrigen Figuren durchlaufen, und
+jeder andere Punkt der Ebene, als zugehörig zum Grundpolygon be-
+trachtet, wird eine den übrigen ähnliche Figur durchlaufen. Da

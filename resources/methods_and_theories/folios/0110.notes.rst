@@ -1,0 +1,6 @@
+Folio 0110 — S. 94 (1879)
+=========================
+
+- **Seitenzahl**: ``94`` (ohne Bogensignatur).
+- **Anschluss**: Beendet Aufgabe **396** (``Mess-`` → ``tisch bestimmen...``) und schließt Kapitel III (*Drehungstheorie*) mit einer zentrierten kurzen Schlusslinie (``----``) ab; der Anhang (*Zusätze*) beginnt neu oben auf ``0111``.
+- **Typographie & Textkritik**: Historische Orthographie (*Hülfe*, *Messtisches*, *grossen*, *ausserhalb*, *Inversionscentrum*, *Visirlinie*, *reducirt*); im Druck steht in Z. 17 ``a\beta . a\gamma`` mit Grundlinien-Punkt (hier als ``\cdot`` wiedergegeben); die griechischen Buchstaben :math:`\alpha`, :math:`\beta`, :math:`\gamma` (Fehlerdreieck) bleiben eindeutig von den lateinischen Messtischpunkten :math:`a`, :math:`b`, :math:`c` (einschließlich Inversionszentrum :math:`a` in :math:`a\gamma b`, :math:`a\beta c` und :math:`a\beta \cdot a\gamma`) geschieden.

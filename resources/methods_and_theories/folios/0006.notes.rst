@@ -1,0 +1,6 @@
+Folio 0006 — Notes
+===================
+
+* **Printed page**: Unnumbered half-title verso (``notice``).
+* **Typography & orthography**: Preserves ``Uebersetzungen``, ``Harpers Brothers.`` (with period inside parentheses), German quotation marks ``„Methoden und Theorien“``, and condensed display/bold type for ``Theorie der algebraischen Gleichungen.``, ``Malthe-Bruun & Crone``, ``Quatre modèles``, ``Avec quelques remarques``, and ``Mr. le Docteur H. G. Zeuthen``.
+* **Scan condition**: Clean scan; slight bleed-through from the title page on the recto of the next leaf does not obscure legibility.

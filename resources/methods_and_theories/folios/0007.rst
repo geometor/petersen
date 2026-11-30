@@ -1,0 +1,45 @@
+:folio: 0007
+:page: title
+:book: Methoden und Theorien (1879)
+:section: 00_frontmatter
+:unit: title-de
+:title: Title Page — Methoden und Theorien (1879)
+:language: de
+:kind: frontmatter
+:status: ok
+
+Methoden und Theorien
+
+zur
+
+Auflösung geometrischer Constructionsaufgaben,
+
+angewandt auf etwa 400 Aufgaben
+
+von
+
+**Dr. Jul. Petersen.**
+
+Docent an der polytechnischen Schule in Kopenhagen,
+
+Mitglied der königlich dänischen Gesellschaft der Wissenschaften.
+
+Unter Mitwirkung des Verfassers nach der zweiten Auflage des Originals
+
+ins Deutsche übertragen
+
+von
+
+**Dr. R. von Fischer-Benzon,**
+
+Oberlehrer am Gymnasium in Kiel.
+
+**Kopenhagen.**
+
+Andr. Fred. Høst & Sohn,
+
+Universitätsbuchhändler,
+
+Kommissionäre d. kgl. dän. Gesellschaft der Wissenschaften.
+
+1879.

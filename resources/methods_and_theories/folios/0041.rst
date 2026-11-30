@@ -1,0 +1,47 @@
+:folio: 0041
+:page: 25
+:book: Methoden und Theorien (1879)
+:section: ch_01_loci
+:unit: ch_01_loci/sec_02_multiplication
+:title: Seite 25 (Fol. 0041)
+:language: de
+:kind: body
+:status: ok
+
+**123.** Durch einen auf einer Kreisperipherie gegebenen Punkt eine Sehne zu ziehen, welche von einer anderen gegebenen Sehne halbirt wird.
+
+Man nehme den gegebenen Punkt als Aehnlichkeitspunkt und multiplicire die gegebene Sehne mit :math:`2` oder den Kreis mit :math:`\frac{1}{2}`.
+
+**124.** Durch zwei concentrische Kreise eine gerade Linie zu ziehen, so dass die kleine Sehne die Hälfte der grossen ist.
+
+**125.** Ein Dreieck zu construiren aus :math:`a`, :math:`\frac{b}{c}` und :math:`m_c`.
+
+**126.** Ein Dreieck zu construiren aus einem Winkel und zwei Medianen.
+
+**127.** Ein Dreieck aus seinen drei Medianen zu construiren.
+
+Lässt sich auf 121 zurückführen, da die Medianen sich gegenseitig nach dem Verhältniss :math:`1 : 2` theilen.
+
+**128.** Für die Construction eines Dreiecks sind gegeben: Der Schwerpunkt desselben (Durchschnittspunkt der Medianen), ein Eckpunkt und zwei Curven (gerade Linien oder Kreise), auf welche die beiden anderen fallen sollen.
+
+**129.** Ein Dreieck zu construiren aus :math:`a`, :math:`m_b` und :math:`\angle (m_a, b)`.
+
+**130.** Ein Dreieck zu construiren aus :math:`b`, :math:`m_b` und :math:`\angle (m_a, a)`.
+
+**131.** Ein einbeschriebenes Viereck zu construiren aus :math:`\angle A`, :math:`DB`, :math:`\angle ACB` und dem Verhältniss zwischen den Abschnitten von :math:`AC`.
+
+**132.** Man soll ein Parallelogramm zeichnen, von dem zwei gegenüberliegende Eckpunkte in gegebenen Punkten und die beiden anderen auf einer gegebenen Kreisperipherie liegen.
+
+**133.** In einem Dreieck soll man von :math:`A` nach :math:`BC` eine Linie :math:`AD` ziehen, welche die mittlere Proportionale zwischen :math:`BD` und :math:`DC` ist.
+
+Man benutze den umbeschriebenen Kreis des Dreiecks.
+
+**134.** Ein Dreieck zu construiren aus :math:`a`, :math:`b` und :math:`w_c`.
+
+**135.** Ein Dreieck zu construiren aus :math:`A`, :math:`b` und :math:`\angle (m_a, a)`.
+
+**136.** In einem gegebenen Dreieck eine Linie durch :math:`A` so zu ziehen, dass die Abschnitte derselben von :math:`A` bis an die Projectionen von :math:`B` und :math:`C` in einem gegebenen Verhältniss stehen.
+
+**137.** An zwei Kreise die gemeinschaftlichen Tangenten zu ziehen.
+
+Zwei Kreise, als ähnlich liegende Figuren betrachtet, haben zwei Aehnlichkeitspunkte. Diese liegen auf der Centrale, und

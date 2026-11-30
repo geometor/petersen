@@ -1,0 +1,7 @@
+Folio 0098 — S. 82 (1879)
+=========================
+
+- **Seitenzahl**: ``82`` (ohne Bogensignatur).
+- **Anschluss**: Setzt ``0097`` (S. 81) mitten im Wort fort (``das-`` → ``selbe bleiben...``); bricht am Seitenende in Satz **12.** mitten im Satz ab (``...durch N gehen, und``).
+- **Figurenhinweis**: Links neben dem Beweis zu **12.** steht ein nicht extrahierter archivalischer Holzschnitt (zwei Vierecke :math:`ABCD` und :math:`A_1 B_1 C_1 D_1` mit den festen Schnittpunkten :math:`M`, :math:`N`, :math:`P` sowie zwei gestrichelten Umkreisen durch :math:`B, B_1, M, N, O` und :math:`C, C_1, N, P, O`); da im Folio-Verzeichnis kein ``0098.g1``-Plattenasset vorliegt, wird hier keine ``.. picture::``-Direktive gesetzt.
+- **Typographie & Textkritik**: Fette Satznummer **12.** und fetter Verweis **5**; kursivierte Lehrsätze; in Z. 30 steht im Druck ``ersichtlich, das alle Lagen`` [sic: dass], diplomatisch beibehalten; historische Orthographie (*Construction*, *construiren*).
