@@ -17,25 +17,9 @@ Julius Petersen
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/unit02-apollonius-two-loci.svg
-         :alt: Petersen Locus f — Circle of Apollonius and the Method of Two Loci
-         :target: methods_and_theories/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Authorized English Edition · 1879 · 3 Chapters + Appendix · 410 Problems
-
-      **Methods and Theories for Geometrical Constructions** — Petersen's systematic manual of ruler-and-compass problem solving, guiding students from fundamental point and line loci through transformation methods, rotational symmetry, circle systems, and quadratic constructibility.
-
-      .. container:: home-actions
-
-         * :doc:`Open Methods & Theories → <methods_and_theories/index>`
-         * :doc:`Chapter I: Geometric Loci → <methods_and_theories/ch_01_loci/index>`
-         * :doc:`Chapter II: Transformations → <methods_and_theories/ch_02_transformation/index>`
+.. card:: methods_and_theories/index
+   :layout: hero
+   :highlights: Chapter I: Geometric Loci <methods_and_theories/ch_01_loci/index>, Chapter II: Transformations <methods_and_theories/ch_02_transformation/index>
 
 Key Features
 ------------
