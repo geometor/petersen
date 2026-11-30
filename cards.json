@@ -385,20 +385,45 @@
         "cite-wantzel-1837"
       ]
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/altshiller-court-1952": {
+      "id": "concordance/altshiller-court-1952",
+      "docname": "concordance/altshiller-court-1952",
+      "type": "reference",
+      "title": "Altshiller Court 1952",
+      "url": "https://geometor.github.io/petersen/concordance/altshiller-court-1952.html",
+      "kicker": "GEOMETOR • petersen",
+      "description": "Nathan Altshiller-Court (1952) — College Geometry: An Introduction to the Modern Geometry of the Triangle and the Circle (2nd ed.) Nathan Altshiller-Court — College Geometry: An Introduction to the Modern…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Altshiller Court 1952",
+      "facets": {
+        "year": "1952",
+        "year_sort": 1952,
+        "year_display": "1952",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "altshiller_court_1952"
+      },
+      "labels": [
+        "cite-altshiller-court-1952"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/petersen/concordance.html",
+      "url": "https://geometor.github.io/petersen/concordance/",
       "kicker": "GEOMETOR • petersen",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following petersen.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "petersen-concordance",
-        "cite-altshiller-court-1952"
+        "petersen-concordance"
       ]
     },
     "demos/index": {
@@ -2591,6 +2616,9 @@
           "English"
         ]
       },
+      "bib": {
+        "citation_key": "petersen_1879_bsb"
+      },
       "labels": [
         "source-petersen-1879-bsb"
       ]
@@ -2653,8 +2681,8 @@
     "cite-schroeter-1874": "bibliography/schroeter-1874",
     "cite-steiner-1826": "bibliography/steiner-1826",
     "cite-wantzel-1837": "bibliography/wantzel-1837",
-    "petersen-concordance": "concordance",
-    "cite-altshiller-court-1952": "concordance",
+    "cite-altshiller-court-1952": "concordance/altshiller-court-1952",
+    "petersen-concordance": "concordance/index",
     "demos-index": "demos/index",
     "petersen-appendix": "methods_and_theories/appendix/index",
     "petersen-appendix-en": "methods_and_theories/appendix/index",
