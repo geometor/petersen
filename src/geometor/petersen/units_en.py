@@ -112,10 +112,6 @@ Locus ``f`` — The Circle of Apollonius (pp. 11–12)
 
 *[p. 11]* **f.** *The locus of the points, the distances of which from two given points have a given ratio* (:math:`m : n`), *is a circle* (:person:`Apollonius <apollonius>`, :term:`Circle of Apollonius <apollonius-circle>`).
 
-.. picture:: 0023.g1.png
-   :alt: Archival woodcut plate from Petersen 1879 p. 7 showing the Circle of Apollonius on harmonic segment A, C, B, C1
-   :caption: Archival woodcut plate (1879, f. 0023, p. 7): Circle of Apollonius through P on diameter C–C1.
-
 .. picture:: 0023.g1.svg
    :alt: Calibrated interactive SVG diagram of Petersen Locus f, Circle of Apollonius on harmonic range A, C, B, C1
    :class: euclid-picture
@@ -133,19 +129,11 @@ The points :math:`C` and :math:`C_1` are therefore **fixed points** dividing :ma
 .. folio:: 0024
    :page: 8
 
-.. picture:: 0024.g1.png
-   :alt: Archival woodcut plate from Petersen 1879 p. 8 showing the construction of harmonic conjugate points C and C1 via D, E, F
-   :caption: Archival woodcut plate (1879, f. 0024, p. 8): Construction of harmonic division points C and C1.
-
 .. picture:: 0024.g1.svg
    :alt: Calibrated interactive SVG diagram of Petersen harmonic division construction for points C and C1
    :class: euclid-picture
 
 * **Locus g** (*p. 12*): *The locus of the points, the distances of which from two given straight lines have a given ratio* (:math:`m : n`), *consists of two straight lines passing through the point of intersection of the given lines.* Together with the two given lines, these two locus lines form four :term:`harmonical rays <harmonical-rays>`, intersecting every transversal in four harmonic points.
-
-.. picture:: 0024.g2.png
-   :alt: Archival woodcut plate from Petersen 1879 p. 8 showing a harmonic pencil of rays through O
-   :caption: Archival woodcut plate (1879, f. 0024, p. 8): Locus g — Harmonic pencil of four rays at O.
 
 .. picture:: 0024.g2.svg
    :alt: Calibrated interactive SVG diagram of Petersen Locus g harmonic pencil of rays at O
@@ -155,10 +143,6 @@ The points :math:`C` and :math:`C_1` are therefore **fixed points** dividing :ma
    :page: 9
 
 * **Locus h** (*pp. 12–13*): *The locus of the points, the squares of the distances of which from two given points A and B have a given constant difference* (:math:`\overline{PB}^2 - \overline{PA}^2 = a^2`), *is a straight line perpendicular to AB.*
-
-  .. picture:: 0025.g1.png
-     :alt: Archival woodcut plate from Petersen 1879 p. 9 showing perpendicular locus PD for constant difference of squares
-     :caption: Archival woodcut plate (1879, f. 0025, p. 9): Locus h — Perpendicular line PD for constant difference of squares.
 
   .. picture:: 0025.g1.svg
      :alt: Calibrated interactive SVG diagram of Petersen Locus h perpendicular line locus and radical axis
@@ -171,10 +155,6 @@ The points :math:`C` and :math:`C_1` are therefore **fixed points** dividing :ma
    :page: 10
 
 * **Locus i** (*p. 13*): *The locus of the points, the sum of the squares of whose distances from two given points A and B equals a given square* (:math:`\overline{PA}^2 + \overline{PB}^2 = a^2`), *is a circle whose centre is the middle point C of AB.* By the median identity, :math:`\overline{PA}^2 + \overline{PB}^2 = 2\overline{PC}^2 + \tfrac{1}{2}\overline{AB}^2`, whence :math:`\overline{PC}^2 = \tfrac{1}{2}a^2 - \tfrac{1}{4}\overline{AB}^2` (real precisely when :math:`a^2 \ge \tfrac{1}{2}\overline{AB}^2`).
-
-.. picture:: 0026.g1.png
-   :alt: Archival woodcut plate from Petersen 1879 p. 10 showing circle locus centered at midpoint C for constant sum of squares
-   :caption: Archival woodcut plate (1879, f. 0026, p. 10): Locus i — Circle centered at midpoint C of AB.
 
 .. picture:: 0026.g1.svg
    :alt: Calibrated interactive SVG diagram of Petersen Locus i constant sum of squares circle
@@ -209,10 +189,6 @@ Selected Canonical Problems on Point Loci (Problems 1–116)
 -----------------------------------------------------------------
 
 *[pp. 22–24]* Take a fixed point :math:`P` and join it to an arbitrary point :math:`a` of a given curve :math:`k`. If along the straight line :math:`Pa` we determine :math:`A` such that :math:`PA : Pa = m : n`—either on the same side of :math:`P` (*multiplication by* :math:`+\frac{m}{n}`) or on the opposite side (*multiplication by* :math:`-\frac{m}{n}`)—the locus of :math:`A` is a curve :math:`K` similar and similarly situated (*homothetic*) to :math:`k`, with :math:`P` as :term:`centre of similitude <centre-of-similitude>` (a pure specialization of Chapter III's revolution with :math:`v = 0^\circ` or :math:`180^\circ`):
-
-.. picture:: 0038.g1.png
-   :alt: Archival woodcut plate from Petersen 1879 p. 22 showing multiplication of curve k from centre P into homothetic curve K
-   :caption: Archival woodcut plate (1879, f. 0038, p. 22): Multiplication of curves k → K from centre of similitude P.
 
 .. picture:: 0038.g1.svg
    :alt: Calibrated interactive SVG diagram of Petersen Section 2 multiplication of curves from centre P
@@ -269,19 +245,11 @@ then as :math:`A` traces a curve :math:`k`, :math:`A_1` traces its :term:`invers
 
 1. **Circle Through the Centre** (*p. 34*): *The inverse curve of a circle passing through the centre of inversion is a straight line* perpendicular to the diameter through :math:`P` (and conversely, the inverse of any straight line not passing through :math:`P` is a circle through :math:`P`).
 
-   .. picture:: 0051.g1.png
-      :alt: Archival woodcut plate from Petersen 1879 p. 35 showing inversion of a straight line AB through P into a circle
-      :caption: Archival woodcut plate (1879, f. 0051, p. 35): Inverse of a straight line is a circle through P.
-
    .. picture:: 0051.g1.svg
       :alt: Calibrated interactive SVG diagram of Petersen Section 4 inverse of a straight line through P
       :class: euclid-picture
 
 2. **Circle Not Through the Centre** (*p. 34*): *The inverse curve of a circle not passing through* :math:`P` *is another circle, and* :math:`P` *is a centre of similitude of both circles.* In particular, if :math:`I` equals the tangent power of :math:`P` with respect to the given circle, that circle is its **own** inverse!
-
-   .. picture:: 0051.g2.png
-      :alt: Archival woodcut plate from Petersen 1879 p. 35 showing inverse of a circle not passing through centre P
-      :caption: Archival woodcut plate (1879, f. 0051, p. 35): Inverse of a circle not through P is a homothetic circle.
 
    .. picture:: 0051.g2.svg
       :alt: Calibrated interactive SVG diagram of Petersen Section 4 inverse of a circle not through centre P
@@ -366,10 +334,6 @@ Parallel Translation (pp. 49–59, Problems 246–308)
 
 1. **Translation of the Triangle (Medians, p. 47)**: In :math:`\triangle ABC` with medians meeting at centroid :math:`G` (or :math:`O` in Petersen's diagram, shifting :math:`AB` and :math:`AC` to form parallelogram extensions), translating the sides or medians gathers a triangle whose three sides equal **twice the three medians** :math:`(2m_a, 2m_b, 2m_c)` and whose area is three times :math:`\triangle ABC`, solving **Problem 246** (*Construct a triangle, the three medians being given*) at a single stroke, followed by **Problems 247–258** combining altitudes and medians.
 
-   .. picture:: 0066.g1.png
-      :alt: Archival woodcut plate from Petersen 1879 p. 50 showing parallel translation of medians around triangle ABC
-      :caption: Archival woodcut plate (1879, f. 0066, p. 50): Parallel translation of triangle ABC and its medians.
-
    .. picture:: 0066.g1.svg
       :alt: Calibrated interactive SVG diagram of Petersen Chapter II.A parallel translation of triangle medians
       :class: euclid-picture
@@ -378,10 +342,6 @@ Parallel Translation (pp. 49–59, Problems 246–308)
    :page: 51
 
 2. **Translation of the Quadrilateral (pp. 48–49)**: In any quadrilateral :math:`ABCD`, translating :math:`AB` and :math:`AD` to :math:`CB_1` and :math:`CD_1` forms a **parallelogram** :math:`BD_1` whose sides equal and parallel the **diagonals** :math:`AC, BD`, whose angles equal the angle between the diagonals, whose area is twice that of :math:`ABCD`, and whose own diagonals equal **twice the segments joining the midpoints of opposite sides**! Meanwhile the four sides of :math:`ABCD` radiate from the single interior point :math:`C`.
-
-   .. picture:: 0067.g1.png
-      :alt: Archival woodcut plate from Petersen 1879 p. 51 showing parallel translation of quadrilateral ABCD to B1 D1
-      :caption: Archival woodcut plate (1879, f. 0067, p. 51): Parallel translation of a quadrilateral.
 
    .. picture:: 0067.g1.svg
       :alt: Calibrated interactive SVG diagram of Petersen Chapter II.A parallel translation of a quadrilateral
@@ -445,10 +405,6 @@ Chapter III — The Theory of Revolution (pp. 70–94, §§ 1–5 & Problems 349
 
    \angle aOA = v \qquad\text{and}\qquad \frac{OA}{Oa} = f = \text{const.}
 
-.. picture:: 0086.g1.png
-   :alt: Archival woodcut plate from Petersen 1879 p. 70 showing spiral revolution of curve k to curve K around pivot O
-   :caption: Archival woodcut plate (1879, f. 0086, p. 70): Theory of Revolution — spiral similarity around pivot O.
-
 .. picture:: 0086.g1.svg
    :alt: Calibrated interactive SVG diagram of Petersen Chapter III spiral similarity revolution around pivot O
    :class: euclid-picture
@@ -496,10 +452,6 @@ Canonical Rotation & Spiral-Similarity Problems (pp. 67–68)
 
 * **Problem 387** (*p. 91*): *Through one intersection point B of two given intersecting circles to draw a secant MB cutting the circles again in D and E so that the chords or tangent powers satisfy a prescribed ratio*, analyzed by revolving one circle around :math:`A` onto the other.
 
-.. picture:: 0107.g1.png
-   :alt: Archival woodcut plate from Petersen 1879 p. 91 showing two intersecting circles at A, B with secant M, E, D, B
-   :caption: Archival woodcut plate (1879, f. 0107, p. 91): Problem 387 — Secant through intersection B of two circles.
-
 .. picture:: 0107.g1.svg
    :alt: Calibrated interactive SVG diagram of Petersen Problem 387 intersecting circles and secant through M
    :class: euclid-picture
@@ -522,10 +474,6 @@ By decomposing complex contact systems into circular-arc triangles and applying 
    :page: 99
 
 * **Theorem 11 — Monge's Theorem** (*pp. 92–93*, :person:`Monge <monge>`): *The three external centres of similitude for each pair of three circles lie in one straight line* (and likewise any two internal centres with the third external centre).
-
-.. picture:: 0115.g1.png
-   :alt: Archival woodcut plate from Petersen 1879 p. 99 illustrating Monge's Theorem with three circles A, B, C and collinear similitude centres alpha, beta, gamma
-   :caption: Archival woodcut plate (1879, f. 0115, p. 99): Theorem 11 — Monge's Theorem on collinearity of external centres of similitude.
 
 .. picture:: 0115.g1.svg
    :alt: Calibrated interactive SVG diagram of Petersen Monge's Theorem showing circles A, B, C and external tangents meeting along line alpha-beta-gamma

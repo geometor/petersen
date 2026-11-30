@@ -11,7 +11,8 @@
         1200,
         773
       ],
-      "unit": "ch_02_transformation/sec_01_parallel_translation"
+      "unit": "ch_02_transformation/sec_01_parallel_translation",
+      "publish_png": false
     }
   ]
 }

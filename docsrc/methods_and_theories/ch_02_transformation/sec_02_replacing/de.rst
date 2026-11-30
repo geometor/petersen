@@ -2,15 +2,13 @@
 :layout: book
 :order: 2
 :folio: 0076
+:folios: 0076, 0077, 0078, 0079, 0080, 0081
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_02_transformation-sec_02_replacing-de:
 
 Section 2: B. Replacing (Umlegung) (Deutsch, 1879)
 ==================================================
-
-.. folio:: 0076
-   :page: p. 60
 
 B. Umlegung.
 ------------
@@ -28,9 +26,6 @@ Jetzt ist es nur nöthig, das Dreieck :math:`ABC` in seine ursprüngliche Lage z
 **312.** Ein Viereck :math:`ABCD`, in welches sich ein Kreis beschreiben lässt, zu construiren aus :math:`AD`, :math:`AB`, :math:`\angle D` und :math:`\angle B`.
 
 Dreht man :math:`ADC` um die Linie, welehe :math:`\angle A` halbirt, so werden :math:`D` und :math:`C` auf :math:`D_1` und :math:`C_1` fallen, und :math:`D_1C_1` wird fortfahren Tangente zu sein. Man kann jetzt das Dreieck construiren, dessen eine Seite :math:`BD_1` ist, da man diese Seite und die beiden anliegenden Winkel kennt; der Kreis lässt sich dann leicht zeichnen, da er die drei Seiten dieses Dreiecks berührt.
-
-.. folio:: 0077
-   :page: p. 61
 
 2) *Die gegebenen Stücke in die Figur einzuführen.*
 
@@ -56,9 +51,6 @@ Man multiplicire die Seiten des Dreiecks :math:`ABC` mit :math:`AD : AB` nnd leg
 
 Das gesuchte Dreieck sei :math:`ABC`, :math:`\gamma` die Mitte von :math:`AB`, :math:`\beta` von :math:`AC` und :math:`\alpha` von :math:`BC`. Dreht man den Punkt :math:`A` um :math:`\gamma`, und darauf um :math:`\alpha` und :math:`\beta`, so muss er wieder auf :math:`A` fallen, während ein beliebiger Punkt der Kreisperipherie, welcher in einer gewissen Entfernung von :math:`A` liegt, durch die gleiche Operation wieder in dieselbe Entfernung von :math:`A` kommen wird, aber nach der entgegengesetzten Seite. :math:`A` lässt sich also bestimmen indem man von einem beliebigen Punkt ausgeht, da :math:`A` in der Mitte zwischen den beiden Lagen dieses Punktes liegen muss. Die Aufgabe lässt sich auf ein :math:`n`\ eck ausdehnen; man sieht leicht, dass sie unbestimmt oder unmöglich wird für ein gerades :math:`n`, aber bestimmt für ein ungerades :math:`n`.
 
-.. folio:: 0078
-   :page: p. 62
-
 **318.** Gegeben ist eine Gerade und darauf ein Punkt :math:`A`; man ziehe von dem Mittelpunkte :math:`O` eines gegebenen Kreises eine Gerade, welche die Peripherie in :math:`Y` und die gegebene Gerade in :math:`X` so schneidet, dass :math:`XY` und :math:`XA` in einem gegebenen Verhältniss stehen.
 
 Bringt man :math:`XY` (wachsend) zur Deckung mit :math:`XA`, so fällt :math:`O` auf einen bekannten Punkt :math:`O_1`, und :math:`AY` ist der :math:`O_1 O` parallel.
@@ -76,9 +68,6 @@ Man errichte eine Senkrechte in dem gegebenen Punkte und halbire den Winkel zwis
 **321.** Einen Kreis zu construiren, welcher eine gegebene Gerade in einem gegebenen Punkte berührt und einen gegebenen Kreis unter einem gegebenen Winkel schneidet.
 
 Legt man den gegebenen Kreis so um, dass er die gegebene Gerade in dem gegebenen Punkte unter dem gegebenen Winkel schneidet, so muss die Symmetrieaxe der beiden Kreise durch den Mittelpunkt des gesuchten Kreises gehen.
-
-.. folio:: 0079
-   :page: p. 63
 
 5) *Einen Theil der Figur in eine solche Lage zu bringen, dass zwei unbekannte Punkte in einen zusammen fallen, während zwei hierdurch gehende gerade Linien einen bekannten Winkel mit einander bilden und jede einen bekannten Punkt enthalten.* Man kann dann einen Kreis zeichnen, welcher durch den Durchschnittspunkt der beiden Linien geht.
 
@@ -103,9 +92,6 @@ Die Aufgabe ist 317 analog.
 
 Legt man den Rhombus mit den beiden anderen Seiten auf die Parallelen, so fällt :math:`AB` in eine neue Lage, deren Richtung bekannt ist. Der Winkel zwischen dieser und :math:`AB` bestimmt den Winkel des Rhombus.
 
-.. folio:: 0080
-   :page: p. 64
-
 **327.** Ein Dreieck mit gegebener Grundlinie zu construiren, dessen Spitze auf einer gegebenen Linie liegt, wenn zugleich die Differenz der Winkel an der Grundlinie gegeben ist.
 
 Man lege das Dreieck um wie in 313 und benutze die Aehnlichkeitsmethode.
@@ -125,9 +111,6 @@ Man bringe :math:`ABP`, indem man zugleich die Grösse verändert, in die Lage :
 **332.** Ein Viereck aus den vier Seiten so zu construiren, dass die eine Diagonale den einen Winkel des Vierecks halbirt.
 
 **333.** Zwei Kreise mit den Mittelpunkten :math:`A` und :math:`B` sind gegeben; man zeichne einen Kreis, welcher durch :math:`A` und :math:`B` geht und die beiden Kreise beziehungsweise in :math:`X` und :math:`Y` (auf verschiedenen Seiten von :math:`AB`) schneidet, so dass die Summe der Winkel :math:`ABY` und :math:`BAX` einem gegebenen Winkel gleich ist.
-
-.. folio:: 0081
-   :page: p. 65
 
 Man bringe das Dreieck :math:`ABY` in die Lage :math:`BAY_1`, so dass :math:`\angle XAY_1` der gegebene Winkel ist.
 

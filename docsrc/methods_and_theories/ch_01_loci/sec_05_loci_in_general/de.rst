@@ -2,6 +2,7 @@
 :layout: book
 :order: 5
 :folio: 0055
+:folios: 0055, 0056, 0057, 0058
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_05_loci_in_general-de:
@@ -9,18 +10,12 @@
 Section 5: Geometrical Loci in General (Deutsch, 1879)
 ======================================================
 
-.. folio:: 0055
-   :page: p. 39
-
 Geometrische Oerter im Allgemeinen.
 -----------------------------------
 
 Ausser den geometrischen Oertern, welche im Vorhergehenden Erwähnung fanden, giebt es viele, welche häufig angewandt werden, deren einzelne Aufführung aber zu weitläufig werden würde. Man muss deshalb bei jeder Aufgabe, bei welcher die früher erwähnten Oerter sich nicht anwenden lassen, selbst suchen gerade Linien oder Kreise zu finden, welche geometrische Oerter für die Punkte der Figur sind. Eine genau ausgeführte Zeichnung kann hier ein, allerdings wenig wissenschaftliches, aber sehr practisches Hülfsmittel abgeben.
 
 Häufig kommt es vor, dass man, wenn man eine Figur in einer gewissen bestimmten Lage zeichnen soll, dieselbe nach Fortnahme einer der gestellten Bedingungen in einer zum Theil willkührlichen Lage zeichnen, und darauf durch paralleles Verschieben oder durch Drehen um einen gewissen Punkt in die verlangte Lage bringen kann Die geometrischen Oerter für die Punkte der Figur sind dann beziehungsweise parallele Gerade oder concentrische Kreise.
-
-.. folio:: 0056
-   :page: p. 40
 
 **Beispiele.**
 
@@ -42,9 +37,6 @@ Man zeichne den Kreis, so dass er an einer beliebigen Stelle von der gegebenen G
 
 **209.** Durch einen Punkt eine Gerade zu ziehen, so dass das Stück derselben, welches zwischen zwei concentrischen Kreisen abgeschnitten wird, von dem Mittelpunkt dieser aus unter einem gegebenen Winkel gesehen wird.
 
-.. folio:: 0057
-   :page: p. 41
-
 **210.** Gegeben sind zwei Kreise; man soll einen solchen Punkt bestimmen, dass die von ihm an die beiden Kreise gezogenen Tangenten einen gegebenen Winkel einschliessen, und die eine eine gegebene Länge hat.
 
 Man zeichne die Tangente, deren Länge gegeben ist, so dass sie den einen Kreis in einem beliebigen Punkte berührt und trage an dem Endpunkt derselben den gegebenen Winkel an; dann drehe man den anderen Kreis um den Mittelpunkt des ersten, bis er die soeben gezogene Linie berührt, und führe ihn dann nebst der Tangente in seine frühere Stellung zurück.
@@ -62,9 +54,6 @@ Die Linie muss der Diagonale des Parallelogrammes parallel sein, welches von den
 **215.** In einen gegebenen Kreis ein Dreieck zu beschreiben, von dem eine Seite und die zu einer der anderen Seiten gehörige Mediane gegeben ist, wenn zugleich der Durchschnittspunkt der Medianen auf einen gegebenen Durchmesser fallen soll.
 
 **216.** In einem gegebenen Kreise soll man eine Sehne von gegebener Länge ziehen, so dass sie von einem gegebenen Durchmesser nach gegebenem Verhältniss getheilt werde.
-
-.. folio:: 0058
-   :page: p. 42
 
 **217.** In ein gegebenes Viereck ein Parallelogramm zu beschreiben, dessen Seiten gegebene Richtungen haben.
 

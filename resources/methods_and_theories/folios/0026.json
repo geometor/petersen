@@ -11,7 +11,8 @@
         1200,
         1120
       ],
-      "unit": "ch_01_loci/sec_01_loci_of_points"
+      "unit": "ch_01_loci/sec_01_loci_of_points",
+      "publish_png": false
     }
   ]
 }

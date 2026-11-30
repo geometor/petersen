@@ -2,15 +2,13 @@
 :layout: book
 :order: 6
 :folio: 0058
+:folios: 0058, 0059, 0060, 0061, 0062, 0063, 0064
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_06_loci_of_lines-de:
 
 Section 6: B. Geometrical Loci for Lines (Loci l–p) (Deutsch, 1879)
 ===================================================================
-
-.. folio:: 0058
-   :page: p. 42
 
 B. Geometrische Oerter für Linien.
 ----------------------------------
@@ -21,9 +19,6 @@ Sofern man also zwei geometrische Oerter für eine Linie bestimmen kann, ist die
 
 1. Eine gerade Linie durch zwei gegebene Punkte zu ziehen.
 2. Von einem gegebenen Punkte eine Tangente an einen Kreis zu ziehen. (16).
-
-.. folio:: 0059
-   :page: p. 43
 
 3\. An zwei Kreise die gemeinschaftlichen Tangenten zu ziehen. (137).
 
@@ -44,9 +39,6 @@ Soll *die Differenz der Abstände* gleich einer gegebenen Linie sein, so besteht
 **o.** *Zeichnet man in einem Kreise Peripheriewinkel auf demselben Bogen und theilt alle in dieselben beiden Winkel, so wird der geometrische Ort für die Theilungslinien der Punkt des Bogens, welchen man erhält, wenn man einen beliebigen der Peripheriewinkel auf die gegebene Weise theilt.*
 
 **p.** *Zeichnet man durch zwei gegebene Punkte Kreise, welche einen gegebenen Kreis schneiden (oder berühren), so ist der geometrische Ort für die gemeinschaftlichen Sehnen ein Punkt auf der Verbindungslinie der gegebenen Punkte.*
-
-.. folio:: 0060
-   :page: p. 44
 
 Die gegebenen Punkte seien :math:`A` und :math:`B`; ein beliebiger durch diese beiden gezogener Kreis schneide den gegebenen Kreis in :math:`C` und :math:`D`. Die Linie :math:`CD` wird dann die :math:`AB` in dem gesuchten geometrischen Ort :math:`O` schneiden; denn schneidet ein anderer beliebiger Kreis, welcher durch :math:`A` und :math:`B` geht, den festen Kreis in den Punkten :math:`E` und :math:`F`, so sind die Linien :math:`FE`, :math:`DC` und :math:`BA` die Potenzlinien der drei Kreise, und da diese sich in einem Punkte schneiden, muss :math:`EF` durch :math:`O` gehen.
 
@@ -69,9 +61,6 @@ Wird durch **l** auf 11 reducirt.
 **225.** In einen gegebenen Kreis ein Dreieck zu beschreiben, dessen eine Seite einer gegebenen Linie gleich und parallel ist, wenn zugleich die Halbirungslinie des gegenüberliegenden Winkels durch einen gegebenen Punkt gehen soll.
 
 Die eine Seite erhält man sofort (**l**); man kennt dann zwei Punkte von der Halbirungslinie des gegenüberliegenden Winkels.
-
-.. folio:: 0061
-   :page: p. 45
 
 **226.** In einen gegebenen Kreis ein Dreieck zu beschreiben, wenn man die Richtung der einen Seite kennt, die Halbirungslinie des gegenüberliegenden Winkels, sowie einen Punkt dieser letzteren.
 
@@ -97,9 +86,6 @@ Man zeichne den umbeschriebenen Kreis mit :math:`a` als Sehne; dann kennt man zw
 
 Die rechtwinkeligen Dreiecke, welche durch die drei gegebenen Linien bestimmt sind, lassen sich sofort zeichnen; man kennt nun :math:`A` und die Gerade auf der :math:`a` liegt; es kommt darauf an, die Punkte :math:`B` und :math:`C` zu bestimmen. Diese erhält man, wenn man den umbeschriebenen Kreis des Dreiecks construirt. Verlängert man nämlich :math:`w_a`, und errichtet eine Senkrechte auf der Mitte von :math:`a`, so müssen diese Linien sich auf der Mitte des zu :math:`a` gehörigen Bogens schneiden; hat man diesen Punkt gefunden, so ist der Kreis leicht gezeichnet.
 
-.. folio:: 0062
-   :page: p. 46
-
 **233.** An einen Kreis eine Tangente zu ziehen, deren Abstände von zwei gegebenen Punkten eine gegebene Summe haben.
 
 **234.** Gegeben ist ein Viereck :math:`ABCD`; man soll durch dasselbe eine Gerade ziehen, welche gleichen Abstand von :math:`A` und :math:`C`, sowie gleichen Abstand von :math:`B` und :math:`D` hat. (Die gleich grossen Abstände mit entgegengesetzten Vorzeichen).
@@ -115,9 +101,6 @@ Ueber :math:`AB` und :math:`CD` als Durchmesser beschreibe man Kreise, welche al
 **237.** Ein Viereck zu zeichnen, welches einem gegebenen ähnlich ist, und dessen Seiten einzeln durch vier gegebene Punkte gehen.
 
 Diese Aufgabe ist eine leichte Erweiterung der vorhergehenden und lässt sich auf ähnliche Weise lösen, da die Diagonalen die Winkel des Vierecks in bekannte Theile theilen.
-
-.. folio:: 0063
-   :page: p. 47
 
 **238.** Durch zwei gegebene Punkte einen Kreis zu ziehen, welcher einen gegebenen Kreis berührt.
 
@@ -138,8 +121,5 @@ Man lege :math:`BD` hin und bestimme den Punkt :math:`A` durch **e** und **o**.
 **243.** Ein Dreieck zu zeichnen, welches einem gegebenen congruent ist, so dass zwei Seiten durch gegebene Punkte gehen und die Halbirungslinie des von diesen gebildeten Winkels einen gegebenen Kreis berührt.
 
 **244.** Gegeben sind zwei Parallelen, auf der einen ein Punkt :math:`A`, auf der anderen ein Punkt :math:`B`; man soll durch einen gegebenen Punkt :math:`P` eine Gerade ziehen, welche die Parallelen in :math:`X` und :math:`Y` so schneidet, dass :math:`AX` und :math:`BY` in einem gegebenen Verhältniss stehen.
-
-.. folio:: 0064
-   :page: p. 48
 
 **245.** Gegeben sind ein Kreis und drei Punkte, :math:`A`, :math:`B` und :math:`C`. Man soll durch :math:`A` und :math:`B` zwei Sehnen :math:`ZX` und :math:`VY` ziehen, so dass :math:`XY` und :math:`ZV` durch :math:`C` gehen.

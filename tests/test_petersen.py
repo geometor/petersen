@@ -54,7 +54,7 @@ def _assert_has_conclude(model) -> None:
 
 
 def test_package_version_and_registry() -> None:
-    assert __version__ == "0.2.0"
+    assert __version__ == "0.2.1"
     assert len(ALL_CONSTRUCTIONS) == 8
 
 
@@ -248,7 +248,6 @@ def test_book_codex_and_apparatus_integrity(tmp_path: Path) -> None:
         assert ch_idx.is_file(), f"Missing chapter index {ch_idx}"
         ch_txt = ch_idx.read_text(encoding="utf-8")
         assert f":folio: {ch.folio}" in ch_txt
-        assert f".. folio:: {ch.folio}" in ch_txt
 
     assert len(CANONICAL_SECTIONS) == 14
     all_folios: list[int] = []
@@ -261,11 +260,13 @@ def test_book_codex_and_apparatus_integrity(tmp_path: Path) -> None:
             content = track_rst.read_text(encoding="utf-8")
             assert content.startswith(":layout: book\n")
             assert f":folio: {spec.folio}" in content
-            assert f".. folio:: {spec.folio}" in content
             assert ".. py_file::" not in content
             assert "$" not in content
             if fname == "index.rst":
-                found = [int(m) for m in re.findall(r"^\s*\.\.\s+folio::\s+(\d{4})", content, re.M)]
+                assert ".. folio::" not in content
+                m_fms = re.search(r"^:folios:\s*(.+)$", content, re.M)
+                assert m_fms, f"Missing :folios: frontmatter in {track_rst}"
+                found = [int(m) for m in re.findall(r"\b(\d{4})\b", m_fms.group(1))]
                 assert found == sorted(found), f"Non-monotonic folios in {track_rst}: {found}"
                 all_folios.extend(found)
 
@@ -300,15 +301,18 @@ def test_archival_plates_and_calibrated_svgs() -> None:
     ]
     ns = {"svg": "http://www.w3.org/2000/svg"}
 
+    res_folios = REPO_ROOT / "resources" / "methods_and_theories" / "folios"
     for rel_dir, gid in paired_plates:
         sec_dir = codex_root / rel_dir
         png_path = sec_dir / f"{gid}.png"
+        res_png = res_folios / f"{gid}.png"
         svg_path = sec_dir / f"{gid}.svg"
-        assert png_path.is_file(), f"Missing archival bitmap {png_path}"
+        assert not png_path.exists(), f"Superseded diagram PNG should not be in docsrc: {png_path}"
+        assert res_png.is_file(), f"Missing archival witness crop {res_png}"
         assert svg_path.is_file(), f"Missing calibrated SVG {svg_path}"
 
         idx_txt = (sec_dir / "index.rst").read_text(encoding="utf-8")
-        assert f".. picture:: {gid}.png" in idx_txt
+        assert f".. picture:: {gid}.png" not in idx_txt
         assert f".. picture:: {gid}.svg" in idx_txt
         assert ":align:" not in idx_txt
         assert ":width:" not in idx_txt

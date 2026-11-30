@@ -2,15 +2,13 @@
 :layout: book
 :order: 3
 :folio: 0044
+:folios: 0044, 0045, 0046, 0047, 0048, 0049, 0050
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_03_similitude-de:
 
 Section 3: The Method of Similitude (Deutsch, 1879)
 ===================================================
-
-.. folio:: 0044
-   :page: p. 28
 
 Die Aehnlichkeitsmethode.
 -------------------------
@@ -35,9 +33,6 @@ Ein beliebiges Dreieck mit dem Winkel :math:`A`, in welchem die diesen Winkel ei
 
 **150.** Gegeben ist ein Centriwinkel :math:`ACB`; man ziehe eine Tangente welche durch den Berührungspunkt und die Schenkel des Centriwinkels nach einem gegebenen Verhältniss getheilt werde.
 
-.. folio:: 0045
-   :page: p. 29
-
 Man beginne mit der Tangente, deren Grösse beliebig gewählt wird, und suche den Kreismittelpunkt. Die Figur hat nun die richtige Form und erhält leicht die richtige Grösse, wenn man den Kreismittelpunkt als Aehnlichkeitspunkt nimmt.
 
 **151.** Ein Dreieck zu construiren aus :math:`A`, :math:`h_a` und dem Verhältniss der durch :math:`h_a` auf :math:`a` gebildeten Abschnitte.
@@ -55,9 +50,6 @@ b) Bei den oben angeführten Aufgaben war die Lage der gesuchten Figur gleichgü
 **154.** In ein gegebenes Dreieck :math:`ABC` ein anderes :math:`abc` zu beschreiben, so dass die Seiten desselben gegebenen Geraden parallel werden.
 
 Nimmt man die Forderung fort, dass :math:`a` auf :math:`BC` fallen soll, so wird den übrigen Forderungen durch ein System von ähnlichen Dreiecken genügt, welche :math:`A` als Aehnlichkeitspunkt haben. Zeichnet man irgend eines von diesen Dreiecken, etwa :math:`a_1 b_1 c_1`, so wird :math:`Aa_1` die Seite :math:`BC` in :math:`a` schneiden.
-
-.. folio:: 0046
-   :page: p. 30
 
 **155.** Ein Quadrat zu beschreiben in ein gegebenes Dreieck, Sector oder Segment.
 
@@ -83,9 +75,6 @@ Das Dreieck, in dem die gegebenen Linien Seiten sind, kann sofort gezeichnet wer
 
 **163.** Auf einer Kreislinie ist ein Punkt :math:`A` und ausserdem eine Sehne :math:`BC` gegeben. Man soll eine Sehne :math:`AD` ziehen, welche :math:`BC` in :math:`E` so schneidet, dass :math:`DE` und :math:`DC` in einem gegebenen Verhältniss stehen.
 
-.. folio:: 0047
-   :page: p. 31
-
 Man kennt die Form des Dreiecks :math:`CED` und zeichnet ein diesem ähnliches Dreieck, indem man :math:`C` als Aehnlichkeitspunkt nimmt.
 
 **164.** In einem Kreise sind zwei Radien gegeben; man ziehe eine Sehne, welche von diesen in drei gleiche Theile getheilt wird.
@@ -108,9 +97,6 @@ Man betrachte :math:`BC` als nicht vorhanden (aber nicht die Linie von :math:`A`
 
 Man nehme :math:`\triangle ABC` als das verlangte an und führe die gegebene Summe in die Figur ein, indem man die Höhe :math:`BD` bis :math:`E` verlängert; dann muss :math:`DE = 2 AD` sein, so dass die Form von :math:`\triangle ADE` bekannt ist; die Aufgabe ist dann leicht gelöst, wenn man :math:`E` als Aehnlichkeitspunkt nimmt.
 
-.. folio:: 0048
-   :page: p. 32
-
 **172.** In ein Dreieck ein Rechteck mit gegebenem Umfang zu beschreiben.
 
 Man führe den halben Umfang in die Figur ein.
@@ -131,9 +117,6 @@ Man nehme :math:`P` fort und wähle auf :math:`AX` den Punkt :math:`X_1` beliebi
 
 **178.** In einem Dreieck :math:`ABC` eine Linie mit gegebener Richtung zu ziehen, welche :math:`AB` in :math:`X`, :math:`BC` in :math:`Y` so schneidet, dass :math:`AX` und :math:`CY` in einem gegebenen Verhältniss stehen.
 
-.. folio:: 0049
-   :page: p. 33
-
 Die Form von :math:`AXYC` ist bekannt; man nehme :math:`A` als Aehnlichkeitspunkt und wähle :math:`B` statt :math:`X`.
 
 **179.** In dem Dreieck :math:`ABC` soll eine Transversale :math:`XY` so gezogen werden, dass :math:`BX = XY = YC`.
@@ -153,9 +136,6 @@ Ein beliebiger Kreis, welcher die beiden Geraden berührt, muss gegen den gesuch
 Man nehme den gegebenen Punkt fort und wähle den Durchschnittspunkt der gegebenen Geraden zum Aehnlichkeitspunkt. In Wirklichkeit ist die Aufgabe dieselbe, wie die vorhergehende.
 
 **183.** Auf einer gegebenen Geraden soll man einen Punkt bestimmen, dessen Abstände von einem gegebenen Punkt und einer gegebenen Geraden in einem gegebenen Verhältnisse stehen. (Durchschnitt zwischen einer Geraden und einem Kegelschnitt, der durch Brennpunkt, Leitlinie und Excentricität bestimmt ist). An Stelle der Senkrechten von dem gesuchten Punkte auf die gegebene Gerade kann man eine Gerade nehmen, welche mit der gegebenen Geraden einen gegebenen Winkel bildet, ohne dass die Lösung wesentlich verändert wird.
-
-.. folio:: 0050
-   :page: p. 34
 
 **184.** Einen Kreis zu zeichnen, der seinen Mittelpunkt auf einer gegebenen Geraden hat, durch einen gegebenen Punkt geht, und von dem eine gegebene Gerade einen Bogen mit gegebenem Centriwinkel abschneidet.
 
