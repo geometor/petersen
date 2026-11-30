@@ -1,14 +1,15 @@
 """GEOMETOR • petersen: Digital Scriptorium Codex & Exact Constructive Pattern Library.
 
-Scholarly 3-track edition (*English 1879 · Summary · Notes*) and 100% exact symbolic
+Scholarly 4-track edition (*English 1879 · German 1879 · Summary · Notes*) and 100% exact symbolic
 :mod:`geometor.model` constructions for Julius Petersen's *Methods and Theories for the
 Solution of Problems of Geometrical Constructions, Applied to 410 Problems*
-(Copenhagen, 1866; Authorized English Edition translated by Sophus Haagensen, 1879).
+(Copenhagen, 1866; Authorized English Edition translated by Sophus Haagensen, 1879;
+Authorized German Edition translated by R. von Fischer-Benzon, 1879).
 """
 
 from __future__ import annotations
 
-__version__ = "0.1.4"
+__version__ = "0.2.0"
 
 from geometor.petersen.compile_codex import build_codex, export_all_figures
 from geometor.petersen.concordance import (

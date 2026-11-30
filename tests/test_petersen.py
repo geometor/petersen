@@ -54,7 +54,7 @@ def _assert_has_conclude(model) -> None:
 
 
 def test_package_version_and_registry() -> None:
-    assert __version__ == "0.1.4"
+    assert __version__ == "0.2.0"
     assert len(ALL_CONSTRUCTIONS) == 8
 
 
