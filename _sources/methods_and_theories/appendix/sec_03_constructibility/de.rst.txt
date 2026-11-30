@@ -2,15 +2,13 @@
 :layout: book
 :order: 3
 :folio: 0120
+:folios: 0120, 0121, 0122, 0123, 0124
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-appendix-sec_03_constructibility-de:
 
 Section 3: On the Possibility of Solving Problems by Straight Edge and Compasses (Deutsch, 1879)
 ================================================================================================
-
-.. folio:: 0120
-   :page: p. 104
 
 Ueber die Möglichkeit, eine gegebene Aufgabe mit Hülfe von Zirkel und Lineal zu lösen.
 -----------------------------------------------------------------------------------------
@@ -48,9 +46,6 @@ Eine Untersuchung der Gleichungen, welche sich durch Quadrat-
 wurzeln auflösen lassen, findet sich in des Verfassers «Om Lig-
 ninger, der kunne loses ved Kvadratrod», und «Theorie der algebraischen Gleichungen, Kopenhagen, Andr. Fred. Høst & Sohn
 1878. Kap. VII.» Hierin findet man folgende Sätze bewiesen:
-
-.. folio:: 0121
-   :page: p. 105
 
 **1.** *Ausser den Kegelschnitten giebt es keine Curven, deren
 Durchschnittspunkte mit einer beliebigen geraden Linie durch Zirkel
@@ -111,9 +106,6 @@ Lineal bestimmen. Sind diese Punkte nicht die gesuchten, so lässt
 sich die Aufgabe nicht mit Zirkel und Lineal lösen. Ein diesem
 analoges Verfahren lässt sich im zweiten Falle benutzen.
 
-.. folio:: 0122
-   :page: p. 106
-
 Wenn man eine Aufgabe mit Zirkel und Lineal gelöst hat,
 kann man daraus mit Hülfe der oben angeführten Sätze schliessen,
 dass die geometrischen Oerter für gewisse Punkte Kegelschnitte
@@ -136,9 +128,6 @@ Lineal lösen. Für gewisse Lagen des Punktes (wenn er z. B.
 auf der Halbirungslinie des Winkels liegt) kann die Linie
 eine so besondere Lage im Verhältniss zur Conchoide be-
 kommen, dass die Aufgabe sich lösen lässt.
-
-.. folio:: 0123
-   :page: p. 107
 
 **406.** Von zwei festen Punkten sind gerade Linien an einen belie-
 bigen Punkt eines gegebenen Kreises gezogen; man beweise,
@@ -192,9 +181,6 @@ der Aufgabe, dass die Ordnung der Curve um eine Einheit
 grösser ist als eine Potenz von 2. (S. die oben erwähnten
 Schriften). Die Aufgabe lässt sich deshalb nicht mit Zirkel
 und Lineal lösen.
-
-.. folio:: 0124
-   :page: p. 108
 
 Während auf solche Weise die Unlösbarkeit dieser alten be-
 rühmten Aufgabe bewiesen ist, ist dasselbe dagegen nicht der Fall

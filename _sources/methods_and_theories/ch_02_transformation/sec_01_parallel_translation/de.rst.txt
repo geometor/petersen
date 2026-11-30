@@ -2,15 +2,13 @@
 :layout: book
 :order: 1
 :folio: 0065
+:folios: 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_02_transformation-sec_01_parallel_translation-de:
 
 Section 1: A. Parallel Translation (Deutsch, 1879)
 ==================================================
-
-.. folio:: 0065
-   :page: p. 49
 
 Zweites Kapitel.
 ================
@@ -29,21 +27,11 @@ A. Parallelverschiebung.
 
 Man bedient sich dieser Methode um die gegebenen Stücke zusammen zu rücken, indem man einige Linien der Figur in neue Lagen verschiebt, die den ursprünglichen parallel sind. Im Besonderen wird sich diese Methode oft anwenden lassen, wenn man von der Figur zwei Linien und den Winkel, welchen sie mit einander bilden, kennt, da man, wenn man die eine Linie so verschiebt, dass ihr einer Endpunkt mit dem einen Endpunkt der anderen zusammenfällt, ein Dreieck erhält, welches sich sofort construiren lässt. Bei einem beliebigen Polygon kann man die Stücke in der Weise zusammenbringen, dass man alle Seiten derartig verschiebt, dass sie alle von demselben Punkte ausgehen. Die Linien können in solcher Richtung gezogen werden, dass die Winkel welche sie mit einander bilden, gleich den Aussenwinkeln des ursprünglichen Polygons sind, deren Summe bekanntlich 4 Rechte beträgt. Verbindet man die Endpunkte der Linien, so erhält man ein neues Polygon, welches oft leichter zu construiren ist als das ursprüngliche. Die folgenden speciellen Fälle werden dieses genauer erläutern.
 
-.. folio:: 0066
-   :page: p. 50
-
-.. picture:: 0066.g1.png
-   :alt: Archivalischer Holzschnitt (1879, Folio 0066, S. 50)
-   :caption: Archivalischer Holzschnitt (1879, Folio 0066, S. 50)
-
 .. picture:: 0066.g1.svg
    :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0066, 0066.g1)
    :class: euclid-picture
 
 *Das Dreieck.* Durch Verschiebung bildet man aus dem Dreieck :math:`ABC` das Dreieck :math:`CDE`, :math:`AE = AB`, und :math:`DB = AC`. Die Linien, welche von :math:`A` ausgehen, sind dann die Seiten des ursprünglichen Dreiecks, und die Winkel bei :math:`A` die Aussenwinkel desselben. Da :math:`DC = 2\,CO`, so sind die Seiten des neuen Dreiecks die doppelten Medianen des ursprünglichen, während umgekehrt :math:`A` der Durchschnittspunkt der Medianen des neuen Dreiecks ist. Da :math:`B` und :math:`D` gleiche Entfernung von :math:`AC` haben, so werden die Höhen des Dreiecks :math:`ABC` auch Höhen der in :math:`A` zusammenstossenden Dreiecke sein. Da die Winkel bei paralleler Verschiebung nicht verändert werden, werden alle Winkel, welche Seiten, Höhen und Medianen mit einander bilden, auch in der neuen Figur vorkommen. Da :math:`\triangle DAC = \triangle ABC`, ist der Flächeninhalt von :math:`DEC` dreimal so gross wie der von :math:`ABC`. Sobald man :math:`\triangle DEC` oder eins der kleinen Dreiecke zeichnen kann, kann man leicht von diesem auf das :math:`\triangle ABC` zurückkommen.
-
-.. folio:: 0067
-   :page: p. 51
 
 **Beispiele.**
 
@@ -79,10 +67,6 @@ Ein Dreieck zu construiren aus
 
 **258.** :math:`h_a`, :math:`b + c` und :math:`h_b : h_c`.
 
-.. picture:: 0067.g1.png
-   :alt: Archivalischer Holzschnitt (1879, Folio 0067, S. 51)
-   :caption: Archivalischer Holzschnitt (1879, Folio 0067, S. 51)
-
 .. picture:: 0067.g1.svg
    :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0067, 0067.g1)
    :class: euclid-picture
@@ -99,9 +83,6 @@ Die Winkel zwischen den von :math:`C` ausgehenden Linien und den Seiten des Para
 
 Der Flächeninhalt des Parallelogrammes ist doppelt so gross wie der des Vierecks.
 
-.. folio:: 0068
-   :page: p. 52
-
 Die Diagonalen des Parallelogramms sind doppelt so gross wie die Linien, welche die Mitten der gegenüberliegenden Seiten des Vierecks mit einander verbinden; das ergiebt sich leicht wenn man das Parallelogramm betrachtet, welches entsteht, wenn man die Mitten der Seiten des Vierecks der Reihe nach mit einander verbindet.
 
 Es kommen also in dem Parallelogramm alle die Grössen vor, welche man im Allgemeinen beim Viereck betrachtet. Die Verschiebung erweist sich namentlich nützlich, wenn man die Diagonalen und deren Winkel kennt, denn in diesem Falle lässt das Parallelogramm sich sofort zeichnen, und dadurch wird die Aufgabe darauf reducirt, den Punkt :math:`C` zu bestimmen. Für diesen giebt es sofort zwei geometrische Oerter, sobald man von den oben genannten Stücken zwei oder eine gewisse Abhängigkeit zwischen mehreren kennt (z. B. das Verhältniss zweier Seiten, die Summe oder Differenz ihrer Quadrate u. s. w.). Die zahlreiche Klasse von Aufgaben, welche sich hierdurch ohne weiteres lösen lässt, wird noch ferner vermehrt, wenn man beachtet, dass man in einem Viereck zwei gegenüberliegende Seiten als Diagonalen und die Diagonalen als Seiten betrachten kann; dadurch lassen sich nämlich alle entsprechenden Aufgaben lösen, bei denen statt der Diagonalen und deren Winkel zwei gegenüberliegende Seiten und deren Winkel gegeben sind.
@@ -115,9 +96,6 @@ Zur genaueren Darlegung der Methode soll in dem Folgenden die Anwendung derselbe
 Verschiebt man die eine der nicht parallelen Seiten bis an die andere, so entsteht ein Dreieck, in dem alle drei Seiten bekannt sind.
 
 **260.** In einem Kreise sind zwei Sehnen, :math:`AB` und :math:`CD`, gezogen; man soll auf der Peripherie einen solchen Punkt :math:`X` bestimmen, dass die Linien :math:`XA` und :math:`XB` von der Sehne :math:`CD` ein Stück :math:`FG` abschneiden, welches einer gegebenen Linie gleich ist.
-
-.. folio:: 0069
-   :page: p. 53
 
 Verschiebt man :math:`FG` bis :math:`F` auf :math:`A` fällt, so wird :math:`G` auf einen Punkt :math:`H` fallen, der sich sofort bestimmen lässt; darauf bestimmt man den Punkt :math:`G` mit Hülfe von **e**, da :math:`\angle G = \angle X` (Peripheriewinkel auf dem Bogen :math:`AB`).
 
@@ -134,9 +112,6 @@ Die Projection der Centrale auf die gesuchte Linie ist gleich der halben gegeben
 **263.** Ein Rechteck mit einer gegebenen Seite zu zeichnen, so dass jede Seite durch einen gegebenen Punkt geht. (262).
 
 **264.** In einem gegebenen Dreieck :math:`ABC` eine Linie von einem Punkte :math:`X` auf :math:`AB` bis nach einem Punkte :math:`Y` auf :math:`BC` zu ziehen, so dass :math:`XY` eine gegebene Länge erhält und :math:`AX : CY = p : q`.
-
-.. folio:: 0070
-   :page: p. 54
 
 Verschiebt man :math:`XY` bis in die Lage :math:`AY_1`, so kann man den Punkt :math:`Y_1` bestimmen, da man seine Entfernung von :math:`A` und die Form des Dreiecks :math:`Y_1YC` kennt.
 
@@ -155,9 +130,6 @@ Man verschiebe das Dreieck :math:`AXP` um ein Stück, gleich und parallel der Ce
 **268.** Ein Parallelogramm aus den Seiten und dem Winkel der Diagonalen zu construiren.
 
 Verschiebt man die eine Diagonale, bis ihr Endpunkt auf den Endpunkt der anderen Diagonale fällt, so lässt sich das Dreieck construiren, in dem die Diagonalen Seiten sind (18).
-
-.. folio:: 0071
-   :page: p. 55
 
 **269.** Ein Trapez zu construiren aus den Diagonalen, der Linie, welche die Mitten der nicht parallelen Seiten verbindet, und einem Winkel.
 
@@ -181,9 +153,6 @@ Verschiebt man die eine Curve um ein Stück gleich und parallel der gegebenen Li
 
 Beschreibt man durch die gegebenen Punkte Bogen, welche die gegebenen Winkel fassen, so ist die Aufgabe auf 271 zurückgeführt.
 
-.. folio:: 0072
-   :page: p. 56
-
 Eine eigenthümliche Art von Parallelverschiebung wird oft angewandt, wenn man es mit Kreisen zu thun hat, welche andere Kreise oder gerade Linien berühren; man denkt sich dann den Radius des einen Kreises bis Null abnehmend, so dass der Kreis auf seinen Mittelpunkt reducirt wird, während gleichzeitig die berührenden Geraden oder Kreise mitfolgen, die ersteren mit Beibehaltung ihrer Richtung, die letzteren mit Beibehaltung ihrer Mittelpunkte. Dadurch gelingt es oft, eine Aufgabe auf eine einfachere zu reduciren, indem die gestellten Bedingungen im Uebrigen dieselben bleiben, aber ein Kreis durch einen Punkt ersetzt wird.
 
 **275.** An zwei Kreise die gemeinschaftlichen Tangenten zu ziehen.
@@ -204,9 +173,6 @@ Vermischte Beispiele für Parallelverschiebung.
 **279.** Ein Viereck zu construiren aus den vier Seiten und dem Winkel zwischen zwei gegenüberliegenden Seiten.
 
 **280.** Ein Viereck zu construiren aus den Diagonalen, dem Winkel derselben und zwei gegenüberliegenden Winkeln.
-
-.. folio:: 0073
-   :page: p. 57
 
 **281.** Ein Trapez zu construiren aus den Diagonalen, dem Winkel derselben, und der Summe oder Differenz zweier aneinanderstossender Seiten.
 
@@ -240,9 +206,6 @@ Der Winkel zwischen den beiden gegebenen Linien wird durch diese und den Fläche
 
 **294.** Gegeben sind zwei Parallelen :math:`L` und :math:`M`, eine dritte Gerade :math:`N` und ein Punkt :math:`P`; man soll durch :math:`P` eine Gerade ziehen, welche die gegebenen beziehungsweise in den Punkten :math:`A`, :math:`B` und :math:`C` so schneidet, dass :math:`AB` und :math:`CP` in einem gegebenen Verhältniss stehen.
 
-.. folio:: 0074
-   :page: p. 58
-
 Man verschiebe :math:`AB` und :math:`CP` in die Lagen :math:`A_1Q` und :math:`QP_1`, wo :math:`Q` den Durchschnittspunkt zwischen :math:`M` und :math:`N` bedeutet, und bestimme :math:`P_1`.
 
 **295.** In einem Dreieck :math:`AXBYC` soll die :math:`XY` in gegebener Richtung so gezogen werden, dass :math:`AX` und :math:`YC` eine gegebene Summe haben.
@@ -269,9 +232,6 @@ Analog der vorhergehenden oder 261.
 
 **304.** Ein Viereck zu construiren aus zwei gegenüberliegenden Seiten, der Linie, welche die beiden anderen gegenüberliegen Seiten nach einem gegebenen Verhältniss theilt, dem Winkel zwischen diesen und ihrem Verhältniss.
 
-.. folio:: 0075
-   :page: p. 59
-
 Analog 261.
 
 **305.** Ein Trapez zu construiren aus den Diagonalen, der Linie, welche die Mitten der Diagonalen verbindet, und der Linie, welche die Mitten von zwei gegenüberliegenden Seiten verbindet.
@@ -289,8 +249,5 @@ Ueber :math:`AB` als Sehne beschreibe man einen beliebigen Kreis, und ziehe, ind
 **309.** Durch einen gegebenen Punkt :math:`P` eine Gerade zu ziehen, deren Abstände :math:`AX` und :math:`BY` von zwei gegebenen Punkten :math:`A` und :math:`B` ein gegebenes Product haben.
 
 Verschiebt man :math:`BY` bis :math:`AY_1`, so wird der Ort für :math:`Y_1` eine Gerade, während der Ort für :math:`X` ein Kreis über :math:`AP` als Durchmesser ist; verschiebt man die Gerade um dass Stück :math:`AB`, so erhällt man eine Gerade und einen Kreis als geometrische Oerter für :math:`Y`.
-
-.. folio:: 0076
-   :page: p. 60
 
 **310.** Von einem gegebenen Punkte :math:`P` ist eine Linie :math:`PA` nach einem Punkte :math:`A` auf einer gegebenen Curve gezogen, und von einem anderen gegebenen Punkte :math:`L` die Linie :math:`LB` parallel der :math:`PA`, so dass :math:`LB : PA = m : n`; was wird der geometrische Ort für :math:`B`?

@@ -1,6 +1,7 @@
 :layout: book
 :order: 6
 :folio: 0058
+:folios: 0058, 0059, 0060, 0061, 0062, 0063, 0064
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_06_loci_of_lines:
@@ -11,9 +12,6 @@ Section 6: B. Geometrical Loci for Lines (Loci l–p)
 ===================================================
 
 .. rubric:: Julius Petersen — *Methods and Theories* (Authorized Translation by Sophus Haagensen, 1879 · pp. 42–48)
-
-.. folio:: 0058
-   :page: 42
 
 .. contents:: In This Section
    :local:
@@ -48,12 +46,6 @@ Fundamental Line Loci ``l`` – ``p`` (pp. 40–41)
 * **Locus p** (*p. 41*): *Describe all circles passing through two given points A and B and intersecting (or touching) a fixed given circle; the locus of their common chords (or common tangents at contact) with the fixed circle is a single fixed point O on the straight line AB.*
   - *Proof*: Let two circles through :math:`A` and :math:`B` cut the fixed circle in :math:`C, D` and :math:`E, F` respectively. The three lines :math:`AB`, :math:`CD`, and :math:`EF` are the pairwise :term:`radical axes <radical-axis>` of the three circles, and therefore concur at the single point :math:`O = AB \cap CD`!
 
-.. folio:: 0059
-   :page: 43
-
-.. folio:: 0060
-   :page: 44
-
 Selected Canonical Problems on Line Loci (Problems 220–245, pp. 42–45)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -63,18 +55,6 @@ Selected Canonical Problems on Line Loci (Problems 220–245, pp. 42–45)
 * **Problem 232** (*p. 43*): *Construct a triangle from* :math:`h_a, v_A`\ *, and* :math:`m_a`. Drawing :math:`h_a, v_A, m_a` from :math:`A` fixes vertex :math:`A`, the line of side :math:`BC`, and its midpoint :math:`M`; by **o**, the extension of internal bisector :math:`v_A` meets the perpendicular bisector of :math:`BC` at the midpoint of arc :math:`BC` on the circumcircle, whence circumcentre :math:`O` and vertices :math:`B, C` are immediately constructed!
 * **Problem 236** (*p. 44*): *To draw a square, each side of which contains one of four given points* :math:`A, B, C, D`. Describe circles on diameters :math:`AB` and :math:`CD`; by **o**, the diagonal of the square bisects the right angles at opposite vertices and therefore passes through the midpoints of the appropriate semicircles on :math:`AB` and :math:`CD`!
 * **Problem 238** (*p. 44*): *Describe a circle passing through two given points A and B and touching a given circle.* Draw *any* auxiliary circle through :math:`A` and :math:`B` cutting the given circle in :math:`C, D`; by **p**, line :math:`CD` meets :math:`AB` in the radical centre :math:`O`, from which tangents drawn to the given circle determine the exact points of contact!
-
-.. folio:: 0061
-   :page: 45
-
-.. folio:: 0062
-   :page: 46
-
-.. folio:: 0063
-   :page: 47
-
-.. folio:: 0064
-   :page: 48
 
 .. toctree::
    :hidden:

@@ -2,15 +2,13 @@
 :layout: book
 :order: 1
 :folio: 0017
+:folios: 0017, 0018, 0019, 0020
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-intro-de:
 
 Preface & Introduction — The Four-Stage Anatomy of Construction (Deutsch, 1879)
 ===============================================================================
-
-.. folio:: 0017
-   :page: p. 1
 
 Einleitung.
 ===========
@@ -22,9 +20,6 @@ Bei der Auflösung von Constructionsaufgaben muss man, da dieselbe durch Zeichne
 Diese Einschränkung bringt es mit sich, dass viele anscheinend sogar einfache Aufgaben sich nicht lösen lassen (die Dreitheilung des Winkels, Quadratur des Kreises u. s. w.); allgemein lässt sich nachweisen, dass dies der Fall mit solchen Aufgaben ist, deren Berechnung auf Gleichungen führt, die sich nicht auf den ersten oder zweiten Grad reduciren lassen.
 
 Eine Aufgabe ist überbestimmt, wenn mehr Bedingungen für die gesuchte Figur gestellt sind, als für deren Bestimmung nothwendig sind, sie ist bestimmt, wenn sie eine endliche, unbestimmt, wenn sie eine unendliche Anzahl von Lösungen hat.
-
-.. folio:: 0018
-   :page: p. 2
 
 Bei der Auflösung der bestimmten Aufgabe sind anzugeben:
 
@@ -40,9 +35,6 @@ Eine vollkommen allgemeine Methode für die Auflösung geometrischer Aufgaben ha
 
 In Folge dieser Schwierigkeiten bei der directen Anwendung von Descartes' Geometrie hat man in neuerer Zeit eine Menge specieller Methoden (durch verschiedene Coordinatensysteme u. s. w.) angegeben, wodurch die Auflösung der einzelnen Aufgabe natürlicher und eleganter wird, aber die Schwierigkeit wird nun auf die Wahl der Methode übertragen. Man hat dadurch einen Uebergang von dem algebraischen zu dem rein geometrischen Verfahren gebildet. Durch letzteres sucht man die Auflösung der Aufgabe dadurch abzuleiten, dass man auf geometrischem Wege untersucht, welche Verbindungen zwischen den gegebenen und den gesuchten Stücken der Figur statt finden. Um diese Untersuchungen zu erleichtern beginnt man allemal damit, *eine Figur zu zeichnen*, welche die gesuchte Lösung darstellt, und es kommt nun darauf an, diese mit Hülfe der aus der Geometrie bekannten Sätze zu untersuchen.
 
-.. folio:: 0019
-   :page: p. 3
-
 Zeigt es sich nun, was bei einer grossen Menge einfacherer Aufgaben der Fall ist, dass Alles auf die Bestimmung eines unbekannten Punktes ankommt, so ergiebt sich die Methode, welche man anzuwenden hat, unmittelbar aus dem Vorhergehenden:
 
 *Man betrachte die beiden Bedingungen, welche der gesuchte Punkt erfüllen soll, jede für sich; jeder derselben wird dann ein geometrischer Ort entsprechen, und sind diese gerade Linien oder Kreise, ist die Aufgabe gelöst, denn da der Punkt auf beiden liegen soll, muss er dort liegen, wo sie sich schneiden.*
@@ -52,9 +44,6 @@ Sind die geometrischen Oerter zwei gerade Linien, so erhält die Aufgabe nur ein
 Sobald die geometrischen Oerter andere Curven werden, kann man dieselben nicht direct für die Construction verwenden, sondern muss die Aufgabe von anderen Seiten betrachten. Doch ist es zu beachten, dass ein Punkt, der durch eine Gerade und einen Kegelschnitt bestimmt wird, auch durch eine Gerade und einen Kreis bestimmt werden kann, während die Construction unausführbar ist, sobald der Punkt durch zwei Kegelschnitte, die von einander unabhängig sind, bestimmt wird.
 
 Die Methode, welche hier auf die einfachsten Aufgaben angewandt wurde, lässt sich für die zusammengesetzteren erweitern. Die Regel würde dann folgende werden:
-
-.. folio:: 0020
-   :page: p. 4
 
 *Man denke sich eine von den für die gesuchte Figur gestellten Bedingungen als nicht vorhanden und suche geometrische Oerter für die Punkte der dann unbestimmten Figur.*
 

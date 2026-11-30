@@ -108,6 +108,21 @@
         ]
       }
     },
+    "log/26.334-084500/index": {
+      "id": "log/26.334-084500/index",
+      "docname": "log/26.334-084500/index",
+      "type": "log",
+      "title": "Release v0.2.1 — Vector-First Graphic Curation",
+      "url": "https://geometor.github.io/petersen/log/26.334-084500/",
+      "kicker": "GEOMETOR • petersen",
+      "description": "Adopted photon-platform/publish v0.9.0 vector-first graphic curation across all 13 geometric problem diagram manifests (publish_png: false), src/geometor/petersen/assemble.py, and units_en.py. Removed all 13 superseded routine diagram…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Release v0.2.1 — Vector-First Graphic Curation",
+      "facets": {
+        "date": "2026-11-30 08:45:00"
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",
@@ -129,8 +144,8 @@
       "kicker": "GEOMETOR • petersen",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/appendix/sec_02_circle_systems/0115.g1_300w_c09c343d.webp",
-      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0115, S. 99)",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/appendix/sec_02_circle_systems/0115.g1.svg",
+      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0115, 0115.g1)",
       "labels": [
         "petersen-appendix",
         "petersen-appendix-en"
@@ -231,8 +246,8 @@
       "description": "Von den Bedingungen, durch welche ein Kreis bestimmt werden kann, sind besonders zu bemerken, 1) dass der Kreis durch einen gegebenen Punkt gehen soll, 2) dass er eine gegebene gerade Linie berühren soll und 3) dass er einen gegebenen…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/appendix/sec_02_circle_systems/0115.g1_300w_c09c343d.webp",
-      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0115, S. 99)",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/appendix/sec_02_circle_systems/0115.g1.svg",
+      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0115, 0115.g1)",
       "facets": {
         "languages": [
           "English",
@@ -253,8 +268,8 @@
       "description": "Appendix II — Systems of Circles, Monge’s Theorem & Apollonius’s Problem (pp. 98–103)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/appendix/sec_02_circle_systems/0115.g1_300w_c09c343d.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 99 illustrating Monge's Theorem with three circles A, B, C and collinear similitude centres alpha, beta, gamma",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/appendix/sec_02_circle_systems/0115.g1.svg",
+      "image_alt": "Calibrated interactive SVG diagram of Petersen Monge's Theorem showing circles A, B, C and external tangents meeting along line alpha-beta-gamma",
       "facets": {
         "languages": [
           "English",
@@ -276,8 +291,8 @@
       "description": "Historical, Mathematical & GEOMETOR Commentary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/appendix/sec_02_circle_systems/0115.g1_300w_c09c343d.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 99 illustrating Monge's Theorem with three circles A, B, C and collinear similitude centres alpha, beta, gamma",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/appendix/sec_02_circle_systems/0115.g1.svg",
+      "image_alt": "Calibrated interactive SVG diagram of Petersen Monge's Theorem showing circles A, B, C and external tangents meeting along line alpha-beta-gamma",
       "facets": {
         "languages": [
           "English",
@@ -298,8 +313,8 @@
       "description": "Architectural Overview (pp. 98–103)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/appendix/sec_02_circle_systems/0115.g1_300w_c09c343d.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 99 illustrating Monge's Theorem with three circles A, B, C and collinear similitude centres alpha, beta, gamma",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/appendix/sec_02_circle_systems/0115.g1.svg",
+      "image_alt": "Calibrated interactive SVG diagram of Petersen Monge's Theorem showing circles A, B, C and external tangents meeting along line alpha-beta-gamma",
       "facets": {
         "languages": [
           "English",
@@ -454,8 +469,8 @@
       "kicker": "GEOMETOR • petersen",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_01_loci_of_points/0023.g1_300w_61f6a92b.webp",
-      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0023, S. 7)",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_01_loci_of_points/0023.g1.svg",
+      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0023, 0023.g1)",
       "labels": [
         "petersen-ch_01_loci",
         "petersen-ch_01_loci-en"
@@ -471,8 +486,8 @@
       "description": "a. Der geometrische Ort für alle Punkte, welche von einem gegebenen Punkte eine gegebene Entfernung haben, ist ein Kreis um den gegebenen Punkt als Mittelpunkt und mit der gegebenen Entfernung als Radius.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_01_loci_of_points/0023.g1_300w_61f6a92b.webp",
-      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0023, S. 7)",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_01_loci_of_points/0023.g1.svg",
+      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0023, 0023.g1)",
       "facets": {
         "languages": [
           "English",
@@ -493,8 +508,8 @@
       "description": "Chapter I — Loci · A. Loci of Points",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_01_loci_of_points/0023.g1_300w_61f6a92b.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 7 showing the Circle of Apollonius on harmonic segment A, C, B, C1",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_01_loci_of_points/0023.g1.svg",
+      "image_alt": "Calibrated interactive SVG diagram of Petersen Locus f, Circle of Apollonius on harmonic range A, C, B, C1",
       "facets": {
         "languages": [
           "English",
@@ -519,8 +534,8 @@
       "description": "Historical, Mathematical & GEOMETOR Commentary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_01_loci_of_points/0023.g1_300w_61f6a92b.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 7 showing the Circle of Apollonius on harmonic segment A, C, B, C1",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_01_loci_of_points/0023.g1.svg",
+      "image_alt": "Calibrated interactive SVG diagram of Petersen Locus f, Circle of Apollonius on harmonic range A, C, B, C1",
       "facets": {
         "languages": [
           "English",
@@ -565,8 +580,8 @@
       "description": "Zieht man von einem Punkt P eine Gerade nach einem beliebigen Punkt einer gegebenen Curve K und theilt man diese Gerade durch den Punkt a so, dass Pa : PA = m : n, dann ist der geometrische Ort für a eine Curve k, welche der gegebenen…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_02_multiplication/0038.g1_300w_e3242d8d.webp",
-      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0038, S. 22)",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_02_multiplication/0038.g1.svg",
+      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0038, 0038.g1)",
       "facets": {
         "languages": [
           "English",
@@ -587,8 +602,8 @@
       "description": "Multiplication of Curves (Homothety, pp. 22–27, Problems 117–149)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_02_multiplication/0038.g1_300w_e3242d8d.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 22 showing multiplication of curve k from centre P into homothetic curve K",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_02_multiplication/0038.g1.svg",
+      "image_alt": "Calibrated interactive SVG diagram of Petersen Section 2 multiplication of curves from centre P",
       "facets": {
         "languages": [
           "English",
@@ -610,8 +625,8 @@
       "description": "Historical, Mathematical & GEOMETOR Commentary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_02_multiplication/0038.g1_300w_e3242d8d.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 22 showing multiplication of curve k from centre P into homothetic curve K",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_02_multiplication/0038.g1.svg",
+      "image_alt": "Calibrated interactive SVG diagram of Petersen Section 2 multiplication of curves from centre P",
       "facets": {
         "languages": [
           "English",
@@ -632,8 +647,8 @@
       "description": "Architectural Overview (pp. 22–27)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_02_multiplication/0038.g1_300w_e3242d8d.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 22 showing multiplication of curve k from centre P into homothetic curve K",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_02_multiplication/0038.g1.svg",
+      "image_alt": "Calibrated interactive SVG diagram of Petersen Section 2 multiplication of curves from centre P",
       "facets": {
         "languages": [
           "English",
@@ -747,8 +762,8 @@
       "description": "Eine Gerade drehe sich um einen festen Punkt P (das Inversionscentrum), während zugleich ein beweglicher Punkt A der Geraden einer gegebenen Curve K folgt. Auf der Geraden bestimme man einen Punkt A_1 derartig, dass PA \\cdot PA_1 = I, wo…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_04_inversion/0051.g1_300w_7591cbe8.webp",
-      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0051, S. 35)",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_04_inversion/0051.g1.svg",
+      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0051, 0051.g1)",
       "facets": {
         "languages": [
           "English",
@@ -769,8 +784,8 @@
       "description": "Inverse Figures (pp. 34–38, Problems 192–201)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_04_inversion/0051.g1_300w_7591cbe8.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 35 showing inversion of a straight line AB through P into a circle",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_04_inversion/0051.g1.svg",
+      "image_alt": "Calibrated interactive SVG diagram of Petersen Section 4 inverse of a straight line through P",
       "facets": {
         "languages": [
           "English",
@@ -792,8 +807,8 @@
       "description": "Historical, Mathematical & GEOMETOR Commentary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_04_inversion/0051.g1_300w_7591cbe8.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 35 showing inversion of a straight line AB through P into a circle",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_04_inversion/0051.g1.svg",
+      "image_alt": "Calibrated interactive SVG diagram of Petersen Section 4 inverse of a straight line through P",
       "facets": {
         "languages": [
           "English",
@@ -1028,8 +1043,8 @@
       "kicker": "GEOMETOR • petersen",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_02_transformation/sec_01_parallel_translation/0066.g1_300w_8a036193.webp",
-      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0066, S. 50)",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_02_transformation/sec_01_parallel_translation/0066.g1.svg",
+      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0066, 0066.g1)",
       "labels": [
         "petersen-ch_02_transformation",
         "petersen-ch_02_transformation-en"
@@ -1045,8 +1060,8 @@
       "description": "Die Bedingung für die Anwendbarkeit der in dem vorhergehenden Abschnitt entwickelten Methoden ist, dass die gegebenen Stücke in der gezeichneten Figur in einigermassen einfachen Verbindungen mit einander vorkommen, und namentlich, dass…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_02_transformation/sec_01_parallel_translation/0066.g1_300w_8a036193.webp",
-      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0066, S. 50)",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_02_transformation/sec_01_parallel_translation/0066.g1.svg",
+      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0066, 0066.g1)",
       "facets": {
         "languages": [
           "English",
@@ -1067,8 +1082,8 @@
       "description": "Chapter II — Transformation of the Figure · A. Parallel Translation",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_02_transformation/sec_01_parallel_translation/0066.g1_300w_8a036193.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 50 showing parallel translation of medians around triangle ABC",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_02_transformation/sec_01_parallel_translation/0066.g1.svg",
+      "image_alt": "Calibrated interactive SVG diagram of Petersen Chapter II.A parallel translation of triangle medians",
       "facets": {
         "languages": [
           "English",
@@ -1092,8 +1107,8 @@
       "description": "Historical, Mathematical & GEOMETOR Commentary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_02_transformation/sec_01_parallel_translation/0066.g1_300w_8a036193.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 50 showing parallel translation of medians around triangle ABC",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_02_transformation/sec_01_parallel_translation/0066.g1.svg",
+      "image_alt": "Calibrated interactive SVG diagram of Petersen Chapter II.A parallel translation of triangle medians",
       "facets": {
         "languages": [
           "English",
@@ -1327,8 +1342,8 @@
       "description": "1. Wenn man von einem gegebenen Punkte O gerade Linien nach den Punkten einer gegebenen Curve k zieht und diese Linien um einen Winkel v um O dreht, während man sie gleichzeitig nach einem gegebenen Verhältniss f wachsen lässt, so erhält…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_03_rotation/0086.g1_300w_6fbea68e.webp",
-      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0086, S. 70)",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_03_rotation/0086.g1.svg",
+      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0086, 0086.g1)",
       "facets": {
         "languages": [
           "English",
@@ -1349,8 +1364,8 @@
       "description": "Chapter III — The Theory of Revolution (pp. 70–94, §§ 1–5 & Problems 349–402)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_03_rotation/0086.g1_300w_6fbea68e.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 70 showing spiral revolution of curve k to curve K around pivot O",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_03_rotation/0086.g1.svg",
+      "image_alt": "Calibrated interactive SVG diagram of Petersen Chapter III spiral similarity revolution around pivot O",
       "facets": {
         "languages": [
           "English",
@@ -1374,8 +1389,8 @@
       "description": "Historical, Mathematical & GEOMETOR Commentary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_03_rotation/0086.g1_300w_6fbea68e.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 70 showing spiral revolution of curve k to curve K around pivot O",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_03_rotation/0086.g1.svg",
+      "image_alt": "Calibrated interactive SVG diagram of Petersen Chapter III spiral similarity revolution around pivot O",
       "facets": {
         "languages": [
           "English",

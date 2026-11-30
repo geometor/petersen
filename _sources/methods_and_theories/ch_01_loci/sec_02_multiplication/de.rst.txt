@@ -2,6 +2,7 @@
 :layout: book
 :order: 2
 :folio: 0038
+:folios: 0038, 0039, 0040, 0041, 0042, 0043, 0044
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_02_multiplication-de:
@@ -9,15 +10,8 @@
 Section 2: Multiplication of Curves (Deutsch, 1879)
 ===================================================
 
-.. folio:: 0038
-   :page: p. 22
-
 Multiplication von Curven.
 --------------------------
-
-.. picture:: 0038.g1.png
-   :alt: Archivalischer Holzschnitt (1879, Folio 0038, S. 22)
-   :caption: Archivalischer Holzschnitt (1879, Folio 0038, S. 22)
 
 .. picture:: 0038.g1.svg
    :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0038, 0038.g1)
@@ -39,9 +33,6 @@ Trägt man :math:`Pa` auf der Verlängerung von :math:`PA` über :math:`P` ab, s
 
 Zwei beliebige Kreise können als direct und umgekehrt ähnlich liegend betrachtet werden. Die beiden Aehnlichkeitspunkte heissen dann der äussere und der innere Aehnlichkeitspunkt der beiden Kreise.
 
-.. folio:: 0039
-   :page: p. 23
-
 Mit Hülfe des hier gesagten kann man eine allgemeine Aufgabe lösen, welche eine sehr häufige Anwendung findet:
 
 *Durch einen Punkt* :math:`P` *eine Gerade zu ziehen, welche zwei gegebene Curven* :math:`K` *und* :math:`K'` *in den Punkten* :math:`A` *und* :math:`a` *so schneidet, dass* :math:`PA` *und* :math:`Pa` *in einem gegebenen Verhältniss* :math:`m : n` *stehen.*
@@ -62,9 +53,6 @@ Soll ein Kreis multiplicirt werden, so muss man Mittelpunkt und Radius oder Mitt
 
 Man nehme :math:`O` als Aehnlichkeitspunkt, multiplicire die eine gegebene Gerade mit :math:`\pm \frac{m}{n}` und ziehe eine Linie durch :math:`O` und den gefundenen Durchschnittspunkt.
 
-.. folio:: 0040
-   :page: p. 24
-
 **118.** Durch den Punkt :math:`O` innerhalb eines gegebenen Kreises eine Sehne zu ziehen, welche durch den Punkt in zwei Abschnitte getheilt wird, die sich wie :math:`m : n` verhalten.
 
 Man nehme :math:`O` als Aehnlichkeitspunkt und multiplicire den Kreis mit :math:`-\frac{m}{n}`; die gesuchten Linien gehen dann nach den Punkten, in denen der neue Kreis den gegebenen schneidet. Liegt der gegebene Punkt ausserhalb des Kreises, so multiplicire man mit :math:`\frac{m}{n}` oder :math:`\frac{n}{m}`.
@@ -84,9 +72,6 @@ Man lege :math:`m_c = CE` hin, und beschreibe um :math:`C` als Mittelpunkt mit d
 **122.** Ein Dreieck zu construiren aus :math:`a`, :math:`A` und :math:`m_b`.
 
 Ueber :math:`a` beschreibe man den Bogen, welcher :math:`\angle A` fasst. Von :math:`B` aus schlage man einen Bogen mit dem Radius :math:`m_b`; diesen multiplicire man mit :math:`2` oder den ersten Kreis mit :math:`\frac{1}{2}`, indem man :math:`C` als Aehnlichkeitspunkt nimmt.
-
-.. folio:: 0041
-   :page: p. 25
 
 **123.** Durch einen auf einer Kreisperipherie gegebenen Punkt eine Sehne zu ziehen, welche von einer anderen gegebenen Sehne halbirt wird.
 
@@ -126,9 +111,6 @@ Man benutze den umbeschriebenen Kreis des Dreiecks.
 
 Zwei Kreise, als ähnlich liegende Figuren betrachtet, haben zwei Aehnlichkeitspunkte. Diese liegen auf der Centrale, und eine durch die Endpunkte von zwei parallelen Radien gezogene Gerade geht durch den äusseren oder inneren Aehnlichkeitspunkt, je nachdem die Radien gleich oder entgegengesetzt gerichtet sind. Eine Tangente von dem einen Aehnlichkeitspunkt an den einen Kreis berührt auch den anderen.
 
-.. folio:: 0042
-   :page: p. 26
-
 **138.** Gegeben sind ein Punkt :math:`O` und zwei Kreise; man soll an jeden der Kreise eine Tangente so ziehen, dass die beiden Tangenten parallel sind und dass ihre Abstände von :math:`O` in einem gegebenen Verhältniss stehen.
 
 Durch eine Multiplication des einen Kreises mit Beziehung auf :math:`O` wird die Aufgabe auf 137 reducirt.
@@ -142,9 +124,6 @@ Multiplicirt man :math:`AX` mit Beziehung auf den Kreismittelpunkt, so dass :mat
 **141.** Ein Dreieck zu zeichnen, wenn man die Lage von drei Punkten kennt, welche die drei Seiten nach gegebenen Verhältnissen theilen.
 
 :math:`ABC` sei das gesuchte Dreieck, :math:`D`, :math:`E` und :math:`F` die gegebenen Punkte und :math:`BD : DA = m : n`; :math:`AF : FC = p : q`; :math:`CE : EB = r : s`. Nimmt man :math:`D` als Aehnlichkeitspunkt und multiplicirt :math:`BD` mit :math:`-\frac{n}{m}`, so bleibt :math:`D` liegen, und :math:`B` fällt auf den unbekannten Punkt :math:`A`; multiplicirt man darauf :math:`DA` mit :math:`-\frac{q}{p}` mit Beziehung auf :math:`F`, so fällt :math:`A` auf :math:`C`, und :math:`D` kommt auf einen bekannten Punkt :math:`D_1`; multiplicirt man darauf :math:`D_1C` mit :math:`-\frac{s}{r}` mit Beziehung auf :math:`E`, so fällt :math:`C` auf :math:`B` und :math:`D_1` auf einen neuen bekannten Punkt :math:`D_2`. Da die Richtung einer Geraden durch Multiplication nicht verändert wird, muss :math:`BD_2` parallel :math:`DB` sein, so dass :math:`DD_2` mit :math:`AB` zusammenfällt. Um die Seite :math:`BC` zu erhalten, wiederholt man dieselben Operationen auf entgegengesetztem Wege, indem man von :math:`E` ausgeht.
-
-.. folio:: 0043
-   :page: p. 27
 
 Dieselbe Construction lässt sich auf ein beliebiges Polygon anwenden. Im Besonderen beachte man den Fall, wo die Mitten aller Seiten gegeben sind und die Seitenzahl gerade ist; die Aufgabe ist dann unbestimmt oder unmöglich (Mathematisk Tidsskrift for 1862 pag. 159).
 
@@ -169,6 +148,3 @@ Dieses Verhältniss lässt sich leicht construiren, indem man zwei Linien so zie
 **144.** In einem Kreise mit dem Mittelpunkt :math:`O` ist der feste Durchmesser :math:`AOB` gezogen und eine Sehne :math:`BC`, welche bis :math:`D` verlängert ist, so dass :math:`CD = BC`. Man suche den geometrischen Ort für den Durchschnittspunkt von :math:`OD` und :math:`AC`.
 
 **145.** Man bestimme den geometrischeu Ort für den zu einem festen Punkte :math:`A` symmetrischen Punkt mit Beziehung auf eine Gerade, welche sich um einen anderen festen Punkt :math:`B` dreht.
-
-.. folio:: 0044
-   :page: p. 28

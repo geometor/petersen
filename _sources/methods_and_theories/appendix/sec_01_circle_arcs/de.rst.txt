@@ -2,15 +2,13 @@
 :layout: book
 :order: 1
 :folio: 0111
+:folios: 0111, 0112, 0113, 0114
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-appendix-sec_01_circle_arcs-de:
 
 Section 1: On the Intersection of Circular Arcs (Deutsch, 1879)
 ===============================================================
-
-.. folio:: 0111
-   :page: p. 95
 
 Zusätze.
 ========
@@ -48,9 +46,6 @@ sich dann nach und nach um Winkel gedreht, welche theils gleich
 den Seiten des Polygons, theils gleich den Nebenwinkeln der Poly-
 gonwinkel sind, aber da sie sich gerade ein Mal herumgedreht hat,
 ist die Summe dieser Winkel gleich 4 R.
-
-.. folio:: 0112
-   :page: p. 96
 
 Der Einfachheit wegen wurde vorausgesetzt, dass die Linie nach
 einer Umdrehung in ihre Anfangslage zurückkehrt; bei nicht con-
@@ -90,9 +85,6 @@ der beiden Dreiecke betrachtet, in welche das Zweieck getheilt ist.
 Paares jeder auf einem Kreise des anderen Paares liegen, so
 schneiden die beiden Kreise jedes Paares sich unter demselben
 Winkel* (**2**).
-
-.. folio:: 0113
-   :page: p. 97
 
 **6.** *In einem einbeschriebenen Viereck ist die Summe von zwei
 gegenüberliegenden Winkeln gleich der Summe der beiden an-
@@ -147,6 +139,3 @@ welche den Winkel zwischen den beiden Tangenten halbirt. Da
 nun der Kreis :math:`EF` seinen Mittelpunkt auf derselben Linie hat, muss
 er auch die gemeinschaftliche Tangente und die Tangente in :math:`F` oder
 den Kreis :math:`S` unter gleichen Winkeln schneiden.
-
-.. folio:: 0114
-   :page: p. 98
