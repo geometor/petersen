@@ -1,7 +1,7 @@
 :layout: book
 :order: 2
 :folio: 0114
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-appendix-sec_02_circle_systems-summary:
 

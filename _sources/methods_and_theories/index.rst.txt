@@ -8,6 +8,7 @@
 :book_subtitle: Julius Petersen (1866 / tr. Sophus Haagensen, 1879)
 :author: Julius Petersen
 :year: 1879
+:tracks: English: index | German: title-de
 
 .. _methods-and-theories-index:
 
@@ -22,7 +23,7 @@ Methods and Theories for Geometrical Constructions
    | **Translator:** :person:`Sophus Haagensen <haagensen>` (Cand. Polyt. C.E., 1879)
    | **First Danish Edition (1866):** *Methoder og Theorier til Løsning af geometriske Konstruktionsopgaver*, Karl Schønbergs Forlag, Kjøbenhavn, 1866 (2nd rev. ed., Andr. Fred. Høst & Søns Forlag, 1879)
    | **Authorized English Edition (1879):** Andr. Fred. Høst & Son, Copenhagen / Sampson Low, Marston, Searle & Rivington, London, 1879 (Public Domain)
-   | **GEOMETOR Digital Edition:** Synchronized 3-track edition (*English 1879 · Summary · Notes*) curated within the GEOMETOR canon
+   | **GEOMETOR Digital Edition:** Synchronized 4-track edition (*English 1879 · German 1879 · Summary · Notes*) curated within the GEOMETOR canon
 
 .. epigraph::
 
@@ -61,3 +62,10 @@ Scholarly Apparatus
    bibliography
    people/index
    glossary
+
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+   :caption: Title Pages
+
+   title-de

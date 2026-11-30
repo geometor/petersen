@@ -1,7 +1,7 @@
 :layout: book
 :order: 1
 :folio: 0021
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_01_loci_of_points-summary:
 .. _petersen-unit-02-loci-of-points-summary:
@@ -64,3 +64,8 @@ Complete Dictionary of Point Loci (``a`` – ``k``)
    * - **k**
      - Constant sum or difference :math:`a` of distances from two intersecting lines
      - Four segments of a rectangle (sum) plus eight infinite prolongations (difference)
+
+.. picture:: /_static/figures/unit02-apollonius-two-loci.svg
+   :class: euclid-picture
+
+**Figure 2.1 — Petersen's Locus** ``f`` **(Circle of Apollonius) & the Method of Two Loci.** Points :g:`C` and :g:`C1` divide :g:`[ A B ]` internally and externally in ratio :math:`m : n = 2 : 1` so :math:`(A, B; C, C_1) = -1`. The Apollonius circle :g:`( M C )` centered at midpoint :g:`M` meets parallel locus :g:`[ H0 LocusB ]` (:math:`h = 8`) in exact integer solutions :g:`P1` and :g:`P2` with :math:`P_1 A : P_1 B = 2 : 1`, while bisectors :g:`[ P1 C ]` and :g:`[ P1 C1 ]` meet orthogonally.

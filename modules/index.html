@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=74ac3328" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=ed04ea08" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
@@ -105,15 +105,17 @@
         <section class="level-1" id="module-geometor.petersen">
         <span id="geometor-petersen"></span><h1>geometor.petersen<a class="headerlink" href="#module-geometor.petersen" title="Link to this heading">¶</a></h1>
         <p>GEOMETOR • petersen: Digital Scriptorium Codex &amp; Exact Constructive Pattern Library.</p>
-        <p>Scholarly 3-track edition (<em>English 1879 · Summary · Notes</em>) and 100% exact symbolic
+        <p>Scholarly 4-track edition (<em>English 1879 · German 1879 · Summary · Notes</em>) and 100% exact symbolic
         <code class="xref py py-mod docutils literal notranslate"><span class="pre">geometor.model</span></code> constructions for Julius Petersen’s <em>Methods and Theories for the
         Solution of Problems of Geometrical Constructions, Applied to 410 Problems</em>
-        (Copenhagen, 1866; Authorized English Edition translated by Sophus Haagensen, 1879).</p>
+        (Copenhagen, 1866; Authorized English Edition translated by Sophus Haagensen, 1879;
+        Authorized German Edition translated by R. von Fischer-Benzon, 1879).</p>
         <section class="level-2" id="submodules">
         <h2>Submodules<a class="headerlink" href="#submodules" title="Link to this heading">¶</a></h2>
         <div class="toctree-wrapper compound">
         <ul>
         <li class="toctree-l1"><a class="reference internal" href="api/geometor/petersen/__main__/index.html">geometor.petersen.__main__</a></li>
+        <li class="toctree-l1"><a class="reference internal" href="api/geometor/petersen/assemble/index.html">geometor.petersen.assemble</a></li>
         <li class="toctree-l1"><a class="reference internal" href="api/geometor/petersen/compile_codex/index.html">geometor.petersen.compile_codex</a></li>
         <li class="toctree-l1"><a class="reference internal" href="api/geometor/petersen/concordance/index.html">geometor.petersen.concordance</a></li>
         <li class="toctree-l1"><a class="reference internal" href="api/geometor/petersen/constructions/index.html">geometor.petersen.constructions</a></li>
@@ -214,7 +216,7 @@
         <h2>Package Contents<a class="headerlink" href="#package-contents" title="Link to this heading">¶</a></h2>
         <dl class="py data">
         <dt class="sig sig-object py" id="geometor.petersen.__version__">
-        <span class="sig-prename descclassname"><span class="pre">geometor.petersen.</span></span><span class="sig-name descname"><span class="pre">__version__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'0.1.4'</span></span><a class="headerlink" href="#geometor.petersen.__version__" title="Link to this definition">¶</a></dt>
+        <span class="sig-prename descclassname"><span class="pre">geometor.petersen.</span></span><span class="sig-name descname"><span class="pre">__version__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'0.2.0'</span></span><a class="headerlink" href="#geometor.petersen.__version__" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
         <dl class="py function">
@@ -563,6 +565,7 @@
     <aside class="aside-recent-logs">
       <h3>Recent Logs</h3>
       <ul>
+        <li><a href="../log/26.334-071000/index.html">4-Track Codex Upgrade & 117-Folio German Fischer-Benzon Pipeline (v0.2.0)</a></li>
         <li><a href="../log/26.102-initial-codex/index.html">Initial 3-Track Digital Scriptorium Codex & Exact Symbolic Pattern Library</a></li>
       </ul>
     </aside>
@@ -571,10 +574,12 @@
       <ul>
         <li><a href="../tags/codex.html">codex</a></li>
         <li><a href="../tags/constructibility.html">constructibility</a></li>
+        <li><a href="../tags/folio-pipeline.html">folio-pipeline</a></li>
         <li><a href="../tags/homothety.html">homothety</a></li>
         <li><a href="../tags/inversion.html">inversion</a></li>
         <li><a href="../tags/loci.html">loci</a></li>
         <li><a href="../tags/petersen.html">petersen</a></li>
+        <li><a href="../tags/release.html">release</a></li>
         <li><a href="../tags/rotation.html">rotation</a></li>
       </ul>
     </aside>
@@ -588,9 +593,12 @@
       <h3>Types</h3>
       <ul>
         <li><a href="../types/book.html">book</a></li>
+        <li><a href="../types/book_title.html">book_title</a></li>
+        <li><a href="../types/de.html">de</a></li>
         <li><a href="../types/log.html">log</a></li>
         <li><a href="../types/person.html">person</a></li>
         <li><a href="../types/source_record.html">source_record</a></li>
+        <li><a href="../types/summary.html">summary</a></li>
       </ul>
     </aside>
   </div>
@@ -613,10 +621,10 @@
 
   <script src="../_static/jquery.js?v=5d32c60e"></script>
   <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../_static/documentation_options.js?v=fd825880"></script>
+  <script src="../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
-  <script src="../_static/js/collection_controls.js?v=35d67a15"></script>
+  <script src="../_static/js/collection_controls.js?v=aec22690"></script>
   <script src="../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>

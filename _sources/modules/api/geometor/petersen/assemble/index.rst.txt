@@ -1,0 +1,70 @@
+geometor.petersen.assemble
+==========================
+
+.. py:module:: geometor.petersen.assemble
+
+.. autoapi-nested-parse::
+
+   Auditable folio-to-codex assembly pipeline for GEOMETOR Petersen.
+
+   Compiles the 117 visually verified 1879 German Fischer-Benzon folio
+   transcriptions under ``resources/methods_and_theories/folios/`` into
+   ``title-de.rst`` and all 14 canonical Book Codex ``de.rst`` sections under
+   ``docsrc/methods_and_theories/``, synchronizes all 13 paired archival plates
+   (``.g*.png`` + ``.g*.svg``), synchronizes English/German folio milestones, and
+   injects live GitHub scholar-audit provenance tables into every section's
+   ``notes.rst``.
+
+   Usage::
+
+       python -m geometor.petersen.assemble --check
+       python -m geometor.petersen.assemble
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.petersen.assemble.EDITION_SLUG
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.petersen.assemble.collect_edition_folios
+   geometor.petersen.assemble.inject_provenance_into_notes
+   geometor.petersen.assemble.assemble_edition
+   geometor.petersen.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'methods_and_theories'
+
+
+.. py:function:: collect_edition_folios(repo_root: pathlib.Path) -> dict[str, list[photon_platform.publish.folio_assemble.FolioRecord]]
+
+   Load all transcribed content folios and group them by canonical relative unit ID.
+
+
+.. py:function:: inject_provenance_into_notes(notes_path: pathlib.Path, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str, write: bool = True) -> str
+
+   Insert or refresh the GitHub scholar-audit provenance table in ``notes_path``.
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | None = None, *, write: bool = True) -> dict[str, Any]
+
+   Audit and compile ``title-de.rst`` and all 14 German leaves of Petersen (1879).
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entry point for the GEOMETOR Petersen auditable folio assembler.
+
+

@@ -1,7 +1,7 @@
 :layout: book
 :order: 3
 :folio: 0044
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_03_similitude:
 .. _petersen-ch_01_loci-sec_03_similitude-en:
@@ -34,10 +34,11 @@ The Method of Similitude (pp. 28–33, Problems 150–191)
 * **Case b — Positional Similitude by Omitting One Boundary Condition (pp. 28–33, Problems 154–191)**:
   *[pp. 28–29]* Even when the sought figure must be inscribed in or placed upon a given figure, *if omitting one condition leaves a system of figures that remain similar and similarly situated with respect to a fixed* :term:`centre of similitude <centre-of-similitude>`, then **every point of the variable figure describes a straight line (or scaled curve) through that centre of similitude**! Drawing *any one* convenient prototype figure fixes that straight-line locus, whose intersection with the omitted boundary immediately gives the true figure!
 
-.. picture:: /_static/figures/unit06-homothety-inscribed-square.svg
-   :class: euclid-picture
+.. folio:: 0045
+   :page: 29
 
-**Figure 6.1 — Petersen's Problem 155 (p. 29): Inscribing a Square in a Given Triangle by Homothety.** Suppressing the condition that the upper-right vertex lie on :g:`[ B C ]`, we erect prototype square :g:`< D0 E0 F0 C >` of side :math:`h_c = 12` resting on base :g:`[ A B ]` with upper-left vertex at :g:`C` on :g:`[ A C ]`. Taking :g:`A` as **centre of similitude**, the locus of the free vertex is ray :g:`[ A F0 ]`, which intersects :g:`[ B C ]` at :g:`F` :math:`= (119/13, 84/13)`, yielding exact inscribed square :g:`< D E F G >` of side :math:`84/13`.
+.. folio:: 0046
+   :page: 30
 
 .. folio:: 0047
    :page: 31
@@ -52,8 +53,18 @@ Flagship Homothety Constructions (Problems 154–191)
 * **Problem 170** (*p. 30*): *In a triangle to inscribe a rhombus, one vertex of which coincides with one of the vertices of the triangle* (homothety from :math:`A`, coinciding with the internal angle bisector :math:`v_A`).
 * **Problem 181** (*p. 31*): *Construct a circle passing through a given point* :math:`P` *and touching two given intersecting straight lines* — take the intersection of the two lines as centre of similitude, draw *any* prototype circle touching both lines, intersect ray :math:`OP` with the prototype circle at :math:`P_1, P_2`, and scale by :math:`OP / OP_1` and :math:`OP / OP_2` (**two solutions**)!
 
+.. folio:: 0048
+   :page: 32
+
+.. folio:: 0049
+   :page: 33
+
+.. folio:: 0050
+   :page: 34
+
 .. toctree::
    :hidden:
 
+   de
    summary
    notes

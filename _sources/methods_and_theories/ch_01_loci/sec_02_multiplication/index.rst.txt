@@ -1,7 +1,7 @@
 :layout: book
 :order: 2
 :folio: 0038
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_02_multiplication:
 .. _petersen-ch_01_loci-sec_02_multiplication-en:
@@ -35,13 +35,29 @@ Multiplication of Curves (Homothety, pp. 22–27, Problems 117–149)
 1. **Multiplying a Straight Line**: Yields a parallel straight line whose distance from :math:`P` is multiplied by :math:`\pm \frac{m}{n}`.
 2. **Multiplying a Circle**: Yields a circle whose centre and radius are both multiplied from :math:`P` by :math:`\pm \frac{m}{n}`. Conversely, *any two unequal circles have two centres of similitude*—the **external centre** (dividing the line of centres externally in ratio :math:`+R_1 : R_2`) and the **internal centre** (dividing it internally in ratio :math:`-R_1 : R_2`).
 
+.. folio:: 0039
+   :page: 23
+
+.. folio:: 0040
+   :page: 24
+
 .. folio:: 0041
    :page: 25
 
 3. **Intersections With Scaled Curves** (*Problems 117–145*): To draw through :math:`P` a secant cut by two curves :math:`k, K_1` in segments :math:`Pa : PA = n : m`, multiply :math:`k` from :math:`P` by :math:`\pm \frac{m}{n}` and intersect with :math:`K_1`!
 
+.. folio:: 0042
+   :page: 26
+
+.. folio:: 0043
+   :page: 27
+
+.. folio:: 0044
+   :page: 28
+
 .. toctree::
    :hidden:
 
+   de
    summary
    notes

@@ -1,7 +1,7 @@
 :layout: book
 :order: 1
 :folio: 0017
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-intro:
 .. _petersen-intro-en:
@@ -61,13 +61,6 @@ The complete solution of a :term:`determinate problem <determinate-problem>` con
 3. **The Proof of its Correctness** (*Synthesis*): Deductive demonstration that the figure constructed by the stated proceeding satisfies every condition of the problem.
 4. **The Discussion** (:term:`*Diorismos* <discussion>`): Investigation of the conditions and limits imposed upon the given magnitudes in order that the problem may admit ``0``, ``1``, ``2``, or more real solutions, together with any degenerate or indeterminate cases.
 
-.. _figure-petersen-unit1:
-
-.. picture:: /_static/figures/unit01-discussion-schema.svg
-   :class: euclid-picture
-
-**Figure 1.1 — The Four-Part Schema & Discussion of Solutions (Problem 42, p. 15).** Dividing hypotenuse :g:`[ B C ]` (:math:`a = 10`) so that altitude :g:`/ A1 D1 /` (:math:`h = 4`) is mean proportional between :g:`B`–:g:`D1` and :g:`D1`–:g:`C`. Intersecting the Thales semicircle :g:`( M B )` (Locus ``e``) with parallel line :g:`[ H Lh ]` (Locus ``b``) yields **two symmetric solutions** :g:`A1` and :g:`A2` when :math:`h < \tfrac{1}{2}a`, **one tangent solution** :g:`K` when :math:`h = \tfrac{1}{2}a`, and **none** when :math:`h > \tfrac{1}{2}a`.
-
 *[p. 5]* Two cardinal heuristic principles govern nearly all elementary constructions:
 
 * **First Fundamental Rule — The Method of Two Loci**: When a problem is reduced to the determination of a *single unknown point* (the rest of the figure being already drawn or immediately constructible from that point), that point is generally subject to two independent conditions. *Leave out one of the conditions!* The problem then becomes indeterminate, and the sought point will trace a curve called its **geometrical locus**. Restoring the first condition and leaving out the second yields a second geometrical locus. The sought point must lie on both curves simultaneously, and is therefore determined as **their point (or points) of intersection** (:term:`Method of Two Loci <method-of-two-loci>`). If both loci consist solely of straight lines and circles, the problem is solved by straight edge and compasses.
@@ -77,6 +70,12 @@ The complete solution of a :term:`determinate problem <determinate-problem>` con
 * **Second Fundamental Rule — Transformation of the Figure**: *[pp. 5–6]* When the given elements of the sought figure lie scattered apart so that no triangle or sub-figure can be drawn directly, *we transform the drawn figure into another related figure, in which the given parts are gathered together* by :term:`parallel translation <parallel-translation>`, :term:`replacing <replacing>`, :term:`revolution around an axis <revolution-around-an-axis>`, or :term:`spiral revolution around a pivot point <theory-of-revolution>`. Once the auxiliary figure is constructed, the inverse transformation restores the figure demanded.
 
 .. _petersen-en-notation:
+
+.. folio:: 0018
+   :page: 2
+
+.. folio:: 0019
+   :page: 3
 
 .. folio:: 0020
    :page: 4
@@ -97,5 +96,6 @@ Standard Triangle Notation (p. 6)
 .. toctree::
    :hidden:
 
+   de
    summary
    notes

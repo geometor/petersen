@@ -1,7 +1,7 @@
 :layout: book
 :order: 3
 :folio: 0120
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-appendix-sec_03_constructibility-summary:
 .. _petersen-unit-07-inversion-and-constructibility-summary:

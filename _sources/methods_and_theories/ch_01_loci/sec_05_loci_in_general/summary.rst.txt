@@ -1,7 +1,7 @@
 :layout: book
 :order: 5
 :folio: 0055
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_05_loci_in_general-summary:
 

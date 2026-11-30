@@ -1,7 +1,7 @@
 :layout: book
 :order: 1
 :folio: 0017
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-intro-notes:
 .. _petersen-unit-01-anatomy-of-construction-notes:
@@ -51,3 +51,41 @@ Cross-Repository Concordance Links
   - :external+altshiller_court:doc:`geometor/altshiller-court — Chapter I, §§ 1–5 (Geometric Constructions — Analysis, Construction, Proof, Discussion) <college_geometry/ch01-geometric-constructions/index>`: Altshiller-Court explicitly cites Petersen (1866/1879) as the canonical model for the four-step construction schema and locus relaxation.
   - :external+pappus:doc:`geometor/pappus — Synagoge Book VII (Treasury of Analysis) <index>`: Ancient Hellenistic source of the analytic method (analyomenos) assuming that which is sought as already obtained.
   - :external+lemoine:doc:`geometor/lemoine — Géométrographie (1902), Part I <geometrographie/index>`: Pairs Petersen's heuristic discovery stage with quantitative operational counting of straightedge and compass steps.
+
+----
+
+.. BEGIN_FOLIO_PROVENANCE
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0017``
+     - 1
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0017.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0017.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0017.notes.rst>`_
+   * - ``0018``
+     - 2
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0018.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0018.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0018.notes.rst>`_
+   * - ``0019``
+     - 3
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0019.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0019.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0019.notes.rst>`_
+   * - ``0020``
+     - 4
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0020.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0020.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0020.notes.rst>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `methods_and_theories/intro <https://github.com/geometor/petersen/blob/main/docsrc/methods_and_theories/intro>`_.
+
+.. END_FOLIO_PROVENANCE

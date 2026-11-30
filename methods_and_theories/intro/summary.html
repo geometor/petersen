@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=74ac3328" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=ed04ea08" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
@@ -101,6 +101,8 @@
               <nav class="book-tracks-nav" aria-label="Document Tracks">
                 <a class="book-track-item" href="index.html">English</a>
                 <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="de.html">German</a>
+                <span class="book-track-sep">&middot;</span>
                 <strong class="book-track-item is-active" aria-current="page">Summary</strong>
                 <span class="book-track-sep">&middot;</span>
                 <a class="book-track-item" href="notes.html">Notes</a>
@@ -110,7 +112,7 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../ch_01_loci/index.html" title="Chapter I — Geometrical Loci"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../ch_01_loci/summary.html" title="Chapter I — Geometrical Loci"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </header>
@@ -179,6 +181,105 @@
         </tr>
         </tbody>
         </table>
+        <figure class="photon-picture photon-svg euclid-picture" id="figure-petersen-unit1">
+            <svg class="euclid-graphic" xmlns="http://www.w3.org/2000/svg" width="700" height="420" viewBox="0 0 700 420" data-graphic-id="petersen-u01" role="img" aria-label="Petersen Problem 42 — Four-Part Construction &amp; Discussion Schema" data-svg-scope="s-72c32c36">
+          <style>
+            svg[data-svg-scope="s-72c32c36"] { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif }
+            svg[data-svg-scope="s-72c32c36"] .geom-circle { fill: none; stroke: #0284c7; stroke-width: 1.9; opacity: 0.88 }
+            svg[data-svg-scope="s-72c32c36"] .geom-circle.given-circle { stroke: #475569; stroke-width: 2.0; opacity: 0.92 }
+            svg[data-svg-scope="s-72c32c36"] .geom-circle.inversion-circle { stroke: #db2777; stroke-width: 1.75; stroke-dasharray: 6, 4; opacity: 0.86 }
+            svg[data-svg-scope="s-72c32c36"] .geom-circle.inverse-circle { stroke: #7c3aed; stroke-width: 1.85; stroke-dasharray: 4, 3 }
+            svg[data-svg-scope="s-72c32c36"] .geom-circle.envelope-circle { stroke: #0d9488; stroke-width: 2.05; stroke-dasharray: 6, 3.5 }
+            svg[data-svg-scope="s-72c32c36"] .geom-circle.construction-arc { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 4, 3.5; opacity: 0.65 }
+            svg[data-svg-scope="s-72c32c36"] .geom-circle.solution-circle { stroke: #d97706; stroke-width: 2.85; opacity: 0.97 }
+            svg[data-svg-scope="s-72c32c36"] .geom-line { fill: none; stroke: #475569; stroke-width: 1.55; stroke-linecap: round }
+            svg[data-svg-scope="s-72c32c36"] .geom-line.carrier-line { stroke: #475569; stroke-width: 1.95; opacity: 0.9 }
+            svg[data-svg-scope="s-72c32c36"] .geom-line.aux-line { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4, 3.5; opacity: 0.68 }
+            svg[data-svg-scope="s-72c32c36"] .geom-line.locus-line { stroke: #0284c7; stroke-width: 2.05; stroke-dasharray: 7, 4; opacity: 0.92 }
+            svg[data-svg-scope="s-72c32c36"] .geom-line.bisector-line { stroke: #059669; stroke-width: 1.55; stroke-dasharray: 5, 3; opacity: 0.82 }
+            svg[data-svg-scope="s-72c32c36"] .geom-line.solution-line { stroke: #d97706; stroke-width: 2.55; opacity: 0.96 }
+            svg[data-svg-scope="s-72c32c36"] .geom-segment { fill: none; stroke: #d97706; stroke-width: 2.95; stroke-linecap: round }
+            svg[data-svg-scope="s-72c32c36"] .geom-segment.aux-segment { stroke: #7c3aed; stroke-width: 2.0; stroke-dasharray: 5, 3 }
+            svg[data-svg-scope="s-72c32c36"] .geom-polygon.given-poly { fill: #475569; fill-opacity: 0.06; stroke: #475569; stroke-width: 1.85; stroke-linejoin: round }
+            svg[data-svg-scope="s-72c32c36"] .geom-polygon.proto-poly { fill: #7c3aed; fill-opacity: 0.08; stroke: #7c3aed; stroke-width: 1.75; stroke-dasharray: 5, 3; stroke-linejoin: round }
+            svg[data-svg-scope="s-72c32c36"] .geom-polygon.solution-poly { fill: #d97706; fill-opacity: 0.13; stroke: #d97706; stroke-width: 2.55; stroke-linejoin: round }
+            svg[data-svg-scope="s-72c32c36"] .geom-point { fill: #0f172a; stroke: #fafaf9; stroke-width: 1.5 }
+            svg[data-svg-scope="s-72c32c36"] .geom-point.solution-point { fill: #d97706; stroke-width: 1.8 }
+            svg[data-svg-scope="s-72c32c36"] .geom-point.harmonic-point { fill: #059669; stroke-width: 1.7 }
+            svg[data-svg-scope="s-72c32c36"] .geom-point.inverse-point { fill: #db2777; stroke-width: 1.6 }
+            svg[data-svg-scope="s-72c32c36"] .geom-point.locus-point { fill: #0284c7 }
+            svg[data-svg-scope="s-72c32c36"] .geom-point.aux-point { opacity: 0.76 }
+            svg[data-svg-scope="s-72c32c36"] .geom-label { fill: #1c1917; font-size: 13.5px; font-weight: 600; paint-order: stroke fill; stroke: #fafaf9; stroke-opacity: 0.92; stroke-width: 3.6px; stroke-linejoin: round }
+            svg[data-svg-scope="s-72c32c36"] .geom-label-sub { font-size: 10px; font-weight: 600 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-circle { stroke: #38bdf8 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-circle.given-circle { stroke: #94a3b8 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-circle.inversion-circle { stroke: #f472b6 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-circle.inverse-circle { stroke: #c084fc }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-circle.envelope-circle { stroke: #2dd4bf }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-circle.construction-arc { stroke: #64748b }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-circle.solution-circle { stroke: #fbbf24 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-line { stroke: #94a3b8 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-line.carrier-line { stroke: #94a3b8 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-line.aux-line { stroke: #64748b }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-line.locus-line { stroke: #38bdf8 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-line.bisector-line { stroke: #34d399 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-line.solution-line { stroke: #fbbf24 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-segment { stroke: #fbbf24 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-segment.aux-segment { stroke: #c084fc }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-polygon.given-poly { fill: #94a3b8; fill-opacity: 0.07; stroke: #94a3b8 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-polygon.proto-poly { fill: #c084fc; fill-opacity: 0.1; stroke: #c084fc }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-polygon.solution-poly { fill: #fbbf24; fill-opacity: 0.14; stroke: #fbbf24 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-point { fill: #e2e8f0; stroke: #141417 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-point.solution-point { fill: #fbbf24 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-point.harmonic-point { fill: #34d399 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-point.inverse-point { fill: #f472b6 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-point.locus-point { fill: #38bdf8 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-72c32c36"] .geom-label { fill: #f4f4f5; stroke: #141417 }
+          </style>
+          <title>Petersen Problem 42 — Four-Part Construction &amp; Discussion Schema</title>
+          <defs>
+            <marker id="geom-tick-1" viewBox="-6 -6 12 12" orient="auto" markerUnits="userSpaceOnUse">
+              <path d="M 0 -4.5 L 0 4.5" stroke="currentColor" stroke-width="1.6" fill="none" />
+            </marker>
+            <marker id="geom-tick-2" viewBox="-6 -6 12 12" orient="auto" markerUnits="userSpaceOnUse">
+              <path d="M -2 -4.5 L -2 4.5 M 2 -4.5 L 2 4.5" stroke="currentColor" stroke-width="1.6" fill="none" />
+            </marker>
+            <marker id="geom-tick-3" viewBox="-6 -6 12 12" orient="auto" markerUnits="userSpaceOnUse">
+              <path d="M -3.5 -4.5 L -3.5 4.5 M 0 -4.5 L 0 4.5 M 3.5 -4.5 L 3.5 4.5" stroke="currentColor" stroke-width="1.6" fill="none" />
+            </marker>
+          </defs>
+          <g id="elements">
+            <g id="graphics">
+              <polygon class="geom-polygon solution-poly" points="137.5,303.5 222.5,133.5 562.5,303.5" data-ref="&lt; B A1 C &gt;" />
+              <circle class="geom-circle" cx="350" cy="303.5" r="212.5" data-ref="( M B )" data-aliases="cThales" fill="none"><title>( M B ): y**2 + (x - 5)**2 - 25 = 0</title></circle>
+              <path class="geom-line carrier-line" d="M 14 303.5 L 350 303.5 L 686 303.5" data-ref="[ B C ]" data-aliases="BC | [ B M ] | [ B D1 ]" fill="none"><title>[ B C ]: y = 0</title></path>
+              <path class="geom-line locus-line" d="M 14 133.5 L 350 133.5 L 686 133.5" data-ref="[ H J ]" data-aliases="Lh | [ H A1 ] | [ H A2 ]" fill="none"><title>[ H J ]: y - 4 = 0</title></path>
+              <path class="geom-line aux-line" d="M 86.25 406 L 184.25 210 L 282.25 14" data-ref="[ B A1 ]" data-aliases="BA1" fill="none"><title>[ B A1 ]: -4*x + 2*y = 0</title></path>
+              <path class="geom-line aux-line" d="M 14 29.25 L 350 197.25 L 686 365.25" data-ref="[ C A1 ]" data-aliases="CA1" fill="none"><title>[ C A1 ]: -4*x - 8*y + 40 = 0</title></path>
+              <path class="geom-segment" d="M 222.5 133.5 L 222.5 218.5 L 222.5 303.5" data-ref="/ A1 D1 /" fill="none" />
+            </g>
+            <g id="highlights" style="pointer-events: none;"></g>
+            <g id="points">
+              <circle class="geom-point" cx="137.5" cy="303.5" r="4" data-ref="B"><title>B = (0, 0)</title></circle>
+              <circle class="geom-point" cx="562.5" cy="303.5" r="4" data-ref="C"><title>C = (10, 0)</title></circle>
+              <circle class="geom-point" cx="350" cy="303.5" r="4" data-ref="M"><title>M = (5, 0)</title></circle>
+              <circle class="geom-point aux-point" cx="137.5" cy="133.5" r="3.2" data-ref="H"><title>H = (0, 4)</title></circle>
+              <circle class="geom-point solution-point" cx="222.5" cy="133.5" r="4.9" data-ref="A1"><title>A1 = (2, 4)</title></circle>
+              <circle class="geom-point solution-point" cx="477.5" cy="133.5" r="4.9" data-ref="A2"><title>A2 = (8, 4)</title></circle>
+              <circle class="geom-point" cx="222.5" cy="303.5" r="4" data-ref="D1"><title>D1 = (2, 0)</title></circle>
+            </g>
+            <g id="labels">
+              <text class="geom-label" x="118.87" y="293.62" data-ref="B">B</text>
+              <text class="geom-label" x="556.65" y="289.26" data-ref="C">C</text>
+              <text class="geom-label" x="344.15" y="289.26" data-ref="M">M</text>
+              <text class="geom-label" x="213.86" y="118.36" data-ref="A1">A<tspan class="geom-label-sub" dy="3">1</tspan></text>
+              <text class="geom-label" x="468.86" y="118.36" data-ref="A2">A<tspan class="geom-label-sub" dy="3">2</tspan></text>
+              <text class="geom-label" x="213.86" y="327.26" data-ref="D1">D<tspan class="geom-label-sub" dy="3">1</tspan></text>
+            </g>
+          </g>
+        </svg>
+        </figure>
+        <p><strong>Figure 1.1 — The Four-Part Schema &amp; Discussion of Solutions (Problem 42, p. 15).</strong> Dividing hypotenuse <span class="geom-ref" data-ref="[ B C ]" title="[ B C ]">BC</span> (<span class="math notranslate nohighlight">\(a = 10\)</span>) so that altitude <span class="geom-ref" data-ref="/ A1 D1 /" title="/ A1 D1 /">A1D1</span> (<span class="math notranslate nohighlight">\(h = 4\)</span>) is mean proportional between <span class="geom-ref" data-ref="B" title="B">B</span>–<span class="geom-ref" data-ref="D1" title="D1">D1</span> and <span class="geom-ref" data-ref="D1" title="D1">D1</span>–<span class="geom-ref" data-ref="C" title="C">C</span>. Intersecting the Thales semicircle <span class="geom-ref" data-ref="( M B )" title="( M B )">MB</span> (Locus <code class="docutils literal notranslate"><span class="pre">e</span></code>) with parallel line <span class="geom-ref" data-ref="[ H Lh ]" title="[ H Lh ]">HLh</span> (Locus <code class="docutils literal notranslate"><span class="pre">b</span></code>) yields <strong>two symmetric solutions</strong> <span class="geom-ref" data-ref="A1" title="A1">A1</span> and <span class="geom-ref" data-ref="A2" title="A2">A2</span> when <span class="math notranslate nohighlight">\(h &lt; \tfrac{1}{2}a\)</span>, <strong>one tangent solution</strong> <span class="geom-ref" data-ref="K" title="K">K</span> when <span class="math notranslate nohighlight">\(h = \tfrac{1}{2}a\)</span>, and <strong>none</strong> when <span class="math notranslate nohighlight">\(h &gt; \tfrac{1}{2}a\)</span>.</p>
         </section>
         </section>
 
@@ -197,7 +298,7 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../ch_01_loci/index.html" title="Chapter I — Geometrical Loci"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../ch_01_loci/summary.html" title="Chapter I — Geometrical Loci"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </footer>
@@ -246,6 +347,7 @@
     <aside class="aside-recent-logs">
       <h3>Recent Logs</h3>
       <ul>
+        <li><a href="../../log/26.334-071000/index.html">4-Track Codex Upgrade & 117-Folio German Fischer-Benzon Pipeline (v0.2.0)</a></li>
         <li><a href="../../log/26.102-initial-codex/index.html">Initial 3-Track Digital Scriptorium Codex & Exact Symbolic Pattern Library</a></li>
       </ul>
     </aside>
@@ -254,10 +356,12 @@
       <ul>
         <li><a href="../../tags/codex.html">codex</a></li>
         <li><a href="../../tags/constructibility.html">constructibility</a></li>
+        <li><a href="../../tags/folio-pipeline.html">folio-pipeline</a></li>
         <li><a href="../../tags/homothety.html">homothety</a></li>
         <li><a href="../../tags/inversion.html">inversion</a></li>
         <li><a href="../../tags/loci.html">loci</a></li>
         <li><a href="../../tags/petersen.html">petersen</a></li>
+        <li><a href="../../tags/release.html">release</a></li>
         <li><a href="../../tags/rotation.html">rotation</a></li>
       </ul>
     </aside>
@@ -271,9 +375,12 @@
       <h3>Types</h3>
       <ul>
         <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/book_title.html">book_title</a></li>
+        <li><a href="../../types/de.html">de</a></li>
         <li><a href="../../types/log.html">log</a></li>
         <li><a href="../../types/person.html">person</a></li>
         <li><a href="../../types/source_record.html">source_record</a></li>
+        <li><a href="../../types/summary.html">summary</a></li>
       </ul>
     </aside>
   </div>
@@ -296,10 +403,10 @@
 
   <script src="../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../_static/documentation_options.js?v=fd825880"></script>
+  <script src="../../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
-  <script src="../../_static/js/collection_controls.js?v=35d67a15"></script>
+  <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
   <script src="../../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>

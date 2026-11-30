@@ -1,7 +1,7 @@
 :layout: book
 :order: 1
 :folio: 0021
-:tracks: English: index | Summary: summary | Notes: notes
+:tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_01_loci_of_points:
 .. _petersen-ch_01_loci-sec_01_loci_of_points-en:
@@ -48,6 +48,9 @@ Fundamental Point Loci ``a`` – ``k`` (pp. 7–14)
 
 .. _petersen-en-apollonius-locus:
 
+.. folio:: 0022
+   :page: 6
+
 .. folio:: 0023
    :page: 7
 
@@ -63,11 +66,6 @@ Locus ``f`` — The Circle of Apollonius (pp. 11–12)
 .. picture:: 0023.g1.svg
    :alt: Calibrated interactive SVG diagram of Petersen Locus f, Circle of Apollonius on harmonic range A, C, B, C1
    :class: euclid-picture
-
-.. picture:: /_static/figures/unit02-apollonius-two-loci.svg
-   :class: euclid-picture
-
-**Figure 2.1 — Petersen's Locus** ``f`` **(Circle of Apollonius) & the Method of Two Loci.** Points :g:`C` and :g:`C1` divide :g:`[ A B ]` internally and externally in ratio :math:`m : n = 2 : 1` so :math:`(A, B; C, C_1) = -1`. The Apollonius circle :g:`( M C )` centered at midpoint :g:`M` meets parallel locus :g:`[ H0 LocusB ]` (:math:`h = 8`) in exact integer solutions :g:`P1` and :g:`P2` with :math:`P_1 A : P_1 B = 2 : 1`, while bisectors :g:`[ P1 C ]` and :g:`[ P1 C1 ]` meet orthogonally.
 
 Let :math:`A` and :math:`B` be the given points, and :math:`P` any point such that :math:`PA : PB = m : n` (:math:`m \neq n`). Draw the internal and external bisectors :math:`PC` and :math:`PC_1` of :math:`\angle APB` meeting the straight line :math:`AB` in :math:`C` and :math:`C_1`. By :cite:`Euclid VI.3 <euclid:elements>` and its external counterpart,
 
@@ -129,10 +127,16 @@ The points :math:`C` and :math:`C_1` are therefore **fixed points** dividing :ma
    :alt: Calibrated interactive SVG diagram of Petersen Locus i constant sum of squares circle
    :class: euclid-picture
 
+.. folio:: 0027
+   :page: 11
+
 .. folio:: 0028
    :page: 12
 
 * **Locus k** (*pp. 13–14*): *The locus of points whose distances from two given intersecting lines have a given sum or difference* :math:`a` *consists of four straight line segments forming a rectangle* (for the sum) *and their eight infinite prolongations* (for the difference).
+
+.. folio:: 0029
+   :page: 13
 
 .. folio:: 0030
    :page: 14
@@ -148,14 +152,36 @@ Selected Canonical Problems on Point Loci (Problems 1–116)
 * **Problem 37** (*p. 15*): Construct a triangle of :math:`a, A` and :math:`b^2 - c^2` (**e** and **h**).
 * **Problem 42** (*p. 15*): Divide a given line into two parts having a given line as a mean proportional (**e** and **b**).
 
+.. folio:: 0031
+   :page: 15
+
+.. folio:: 0032
+   :page: 16
+
+.. folio:: 0033
+   :page: 17
+
 .. folio:: 0034
    :page: 18
 
 * **Problem 45** (*p. 15*): Find a point from which three contiguous segments :math:`AB, BC, CD` of a straight line are seen under equal angles (**f**, since the internal bisector of :math:`\angle BPC` divides :math:`BC` in the ratio :math:`PB : PC`!).
 * **Problem 47** (*p. 15*): To find a point from which three given circles appear under equal visual angles (*their distances from the centres must stand in the same ratios as the radii; solved by* **f**).
 
+.. folio:: 0035
+   :page: 19
+
+.. folio:: 0036
+   :page: 20
+
+.. folio:: 0037
+   :page: 21
+
+.. folio:: 0038
+   :page: 22
+
 .. toctree::
    :hidden:
 
+   de
    summary
    notes

@@ -79,6 +79,30 @@
         ]
       }
     },
+    "log/26.334-071000/index": {
+      "id": "log/26.334-071000/index",
+      "docname": "log/26.334-071000/index",
+      "type": "log",
+      "title": "4-Track Codex Upgrade & 117-Folio German Fischer-Benzon Pipeline (v0.2.0)",
+      "url": "https://geometor.github.io/petersen/log/26.334-071000/",
+      "description": "Upgraded geometor/petersen from a 3-track to a synchronized 4-track Book Codex (English · German · Summary · Notes) backed by all 129 BSB Munich scans of Dr. R. von Fischer-Benzon’s authorized 1879 German edition (Methoden und Theorien…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "4-Track Codex Upgrade & 117-Folio German Fischer-Benzon Pipeline (v0.2.0)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.334-071000",
+        "tags": [
+          "folio-pipeline",
+          "petersen",
+          "codex",
+          "release"
+        ],
+        "categories": [
+          "curation"
+        ]
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",
@@ -99,10 +123,24 @@
       "description_source": "empty",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
       "image": "https://geometor.github.io/petersen/methods_and_theories/appendix/sec_02_circle_systems/0115.g1_300w_c09c343d.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 99 illustrating Monge's Theorem with three circles A, B, C and collinear similitude centres alpha, beta, gamma",
+      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0115, S. 99)",
       "labels": [
         "petersen-appendix",
         "petersen-appendix-en"
+      ]
+    },
+    "methods_and_theories/appendix/sec_01_circle_arcs/de": {
+      "id": "methods_and_theories/appendix/sec_01_circle_arcs/de",
+      "docname": "methods_and_theories/appendix/sec_01_circle_arcs/de",
+      "type": "de",
+      "title": "Section 1: On the Intersection of Circular Arcs (Deutsch, 1879)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/appendix/sec_01_circle_arcs/de.html",
+      "description": "Das Vorhergehende hat häufig gezeigt, wie wichtig es ist, eine Figur einer sorgfältigen Untersuchung zu unterwerfen, um die ein- fachen Beziehungen zu finden, welche zwischen den Stücken der Figur, namentlich zwischen ihren Winkeln statt…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Section 1: On the Intersection of Circular Arcs (Deutsch, 1879)",
+      "labels": [
+        "petersen-appendix-sec_01_circle_arcs-de"
       ]
     },
     "methods_and_theories/appendix/sec_01_circle_arcs/index": {
@@ -146,6 +184,21 @@
       "image_alt": "Section 1: On the Intersection of Circular Arcs — Summary",
       "labels": [
         "petersen-appendix-sec_01_circle_arcs-summary"
+      ]
+    },
+    "methods_and_theories/appendix/sec_02_circle_systems/de": {
+      "id": "methods_and_theories/appendix/sec_02_circle_systems/de",
+      "docname": "methods_and_theories/appendix/sec_02_circle_systems/de",
+      "type": "de",
+      "title": "Section 2: Systems of Circles (Deutsch, 1879)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/appendix/sec_02_circle_systems/de.html",
+      "description": "Von den Bedingungen, durch welche ein Kreis bestimmt werden kann, sind besonders zu bemerken, 1) dass der Kreis durch einen gegebenen Punkt gehen soll, 2) dass er eine gegebene gerade Linie berühren soll und 3) dass er einen gegebenen…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/appendix/sec_02_circle_systems/0115.g1_300w_c09c343d.webp",
+      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0115, S. 99)",
+      "labels": [
+        "petersen-appendix-sec_02_circle_systems-de"
       ]
     },
     "methods_and_theories/appendix/sec_02_circle_systems/index": {
@@ -192,6 +245,20 @@
       "image_alt": "Archival woodcut plate from Petersen 1879 p. 99 illustrating Monge's Theorem with three circles A, B, C and collinear similitude centres alpha, beta, gamma",
       "labels": [
         "petersen-appendix-sec_02_circle_systems-summary"
+      ]
+    },
+    "methods_and_theories/appendix/sec_03_constructibility/de": {
+      "id": "methods_and_theories/appendix/sec_03_constructibility/de",
+      "docname": "methods_and_theories/appendix/sec_03_constructibility/de",
+      "type": "de",
+      "title": "Section 3: On the Possibility of Solving Problems by Straight Edge and Compasses (Deutsch, 1879)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/appendix/sec_03_constructibility/de.html",
+      "description": "Befindet man sich in der Lage, die Auflösung einer gegebenen Aufgabe nicht finden zu können, so würde die Frage sein, ob der Grund dafür darin liegt, dass man es nicht verstanden hat, die Aufgabe richtig anzufassen, oder ob der Grund…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Section 3: On the Possibility of Solving Problems by Straight Edge and Compasses (Deutsch, 1879)",
+      "labels": [
+        "petersen-appendix-sec_03_constructibility-de"
       ]
     },
     "methods_and_theories/appendix/sec_03_constructibility/index": {
@@ -241,6 +308,20 @@
         "petersen-unit-07-inversion-and-constructibility-summary"
       ]
     },
+    "methods_and_theories/appendix/summary": {
+      "id": "methods_and_theories/appendix/summary",
+      "docname": "methods_and_theories/appendix/summary",
+      "type": "summary",
+      "title": "Summary — Appendix: Additions (pp. 95–108)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/appendix/summary.html",
+      "description": "The Appendix (folios 0111–0124, pp. 95–108, Problems 401–410) extends the elementary methods in three directions: circular-arc intersection rules, the projective/metric geometry of circle systems (Malfatti’s problem), and algebraic…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Summary — Appendix: Additions (pp. 95–108)",
+      "labels": [
+        "petersen-appendix-summary"
+      ]
+    },
     "methods_and_theories/bibliography": {
       "id": "methods_and_theories/bibliography",
       "docname": "methods_and_theories/bibliography",
@@ -280,10 +361,25 @@
       "description_source": "empty",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
       "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_01_loci_of_points/0023.g1_300w_61f6a92b.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 7 showing the Circle of Apollonius on harmonic segment A, C, B, C1",
+      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0023, S. 7)",
       "labels": [
         "petersen-ch_01_loci",
         "petersen-ch_01_loci-en"
+      ]
+    },
+    "methods_and_theories/ch_01_loci/sec_01_loci_of_points/de": {
+      "id": "methods_and_theories/ch_01_loci/sec_01_loci_of_points/de",
+      "docname": "methods_and_theories/ch_01_loci/sec_01_loci_of_points/de",
+      "type": "de",
+      "title": "Section 1: A. Geometrical Loci for Points (Loci a–k) (Deutsch, 1879)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_01_loci_of_points/de.html",
+      "description": "a. Der geometrische Ort für alle Punkte, welche von einem gegebenen Punkte eine gegebene Entfernung haben, ist ein Kreis um den gegebenen Punkt als Mittelpunkt und mit der gegebenen Entfernung als Radius.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_01_loci_of_points/0023.g1_300w_61f6a92b.webp",
+      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0023, S. 7)",
+      "labels": [
+        "petersen-ch_01_loci-sec_01_loci_of_points-de"
       ]
     },
     "methods_and_theories/ch_01_loci/sec_01_loci_of_points/index": {
@@ -330,11 +426,26 @@
       "description": "Architectural Overview (pp. 5–21)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_01_loci_of_points/0023.g1_300w_61f6a92b.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 7 showing the Circle of Apollonius on harmonic segment A, C, B, C1",
+      "image": "https://geometor.github.io/petersen/_static/figures/unit02-apollonius-two-loci.svg",
+      "image_alt": "Section 1: A. Geometrical Loci for Points (Loci a–k) — Summary",
       "labels": [
         "petersen-ch_01_loci-sec_01_loci_of_points-summary",
         "petersen-unit-02-loci-of-points-summary"
+      ]
+    },
+    "methods_and_theories/ch_01_loci/sec_02_multiplication/de": {
+      "id": "methods_and_theories/ch_01_loci/sec_02_multiplication/de",
+      "docname": "methods_and_theories/ch_01_loci/sec_02_multiplication/de",
+      "type": "de",
+      "title": "Section 2: Multiplication of Curves (Deutsch, 1879)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_02_multiplication/de.html",
+      "description": "Zieht man von einem Punkt P eine Gerade nach einem beliebigen Punkt einer gegebenen Curve K und theilt man diese Gerade durch den Punkt a so, dass Pa : PA = m : n, dann ist der geometrische Ort für a eine Curve k, welche der gegebenen…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_02_multiplication/0038.g1_300w_e3242d8d.webp",
+      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0038, S. 22)",
+      "labels": [
+        "petersen-ch_01_loci-sec_02_multiplication-de"
       ]
     },
     "methods_and_theories/ch_01_loci/sec_02_multiplication/index": {
@@ -381,6 +492,21 @@
       "image_alt": "Archival woodcut plate from Petersen 1879 p. 22 showing multiplication of curve k from centre P into homothetic curve K",
       "labels": [
         "petersen-ch_01_loci-sec_02_multiplication-summary"
+      ]
+    },
+    "methods_and_theories/ch_01_loci/sec_03_similitude/de": {
+      "id": "methods_and_theories/ch_01_loci/sec_03_similitude/de",
+      "docname": "methods_and_theories/ch_01_loci/sec_03_similitude/de",
+      "type": "de",
+      "title": "Section 3: The Method of Similitude (Deutsch, 1879)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_03_similitude/de.html",
+      "description": "Die Methode, welche bei der Multiplication der Curven angewandt wurde, ist mit einbegriffen in eine allgemeinere, die sogenannte Aehnlichkeitsmethode. Man wendet dieselbe an, sobald man, nach Fortnahme einer der gestellten Bedingungen…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image": "https://geometor.github.io/petersen/_static/figures/unit06-homothety-inscribed-square.svg",
+      "image_alt": "Section 3: The Method of Similitude (Deutsch, 1879)",
+      "labels": [
+        "petersen-ch_01_loci-sec_03_similitude-de"
       ]
     },
     "methods_and_theories/ch_01_loci/sec_03_similitude/index": {
@@ -433,6 +559,21 @@
         "petersen-unit-06-method-of-similitude-summary"
       ]
     },
+    "methods_and_theories/ch_01_loci/sec_04_inversion/de": {
+      "id": "methods_and_theories/ch_01_loci/sec_04_inversion/de",
+      "docname": "methods_and_theories/ch_01_loci/sec_04_inversion/de",
+      "type": "de",
+      "title": "Section 4: Inverse Figures (Deutsch, 1879)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_04_inversion/de.html",
+      "description": "Eine Gerade drehe sich um einen festen Punkt P (das Inversionscentrum), während zugleich ein beweglicher Punkt A der Geraden einer gegebenen Curve K folgt. Auf der Geraden bestimme man einen Punkt A_1 derartig, dass PA \\cdot PA_1 = I, wo…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_04_inversion/0051.g1_300w_7591cbe8.webp",
+      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0051, S. 35)",
+      "labels": [
+        "petersen-ch_01_loci-sec_04_inversion-de"
+      ]
+    },
     "methods_and_theories/ch_01_loci/sec_04_inversion/index": {
       "id": "methods_and_theories/ch_01_loci/sec_04_inversion/index",
       "docname": "methods_and_theories/ch_01_loci/sec_04_inversion/index",
@@ -473,10 +614,24 @@
       "description": "Architectural Overview (pp. 34–38)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_04_inversion/0051.g1_300w_7591cbe8.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 35 showing inversion of a straight line AB through P into a circle",
+      "image": "https://geometor.github.io/petersen/_static/figures/unit07-inversion-tangent-circle.svg",
+      "image_alt": "Section 4: Inverse Figures — Summary",
       "labels": [
         "petersen-ch_01_loci-sec_04_inversion-summary"
+      ]
+    },
+    "methods_and_theories/ch_01_loci/sec_05_loci_in_general/de": {
+      "id": "methods_and_theories/ch_01_loci/sec_05_loci_in_general/de",
+      "docname": "methods_and_theories/ch_01_loci/sec_05_loci_in_general/de",
+      "type": "de",
+      "title": "Section 5: Geometrical Loci in General (Deutsch, 1879)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_05_loci_in_general/de.html",
+      "description": "Ausser den geometrischen Oertern, welche im Vorhergehenden Erwähnung fanden, giebt es viele, welche häufig angewandt werden, deren einzelne Aufführung aber zu weitläufig werden würde. Man muss deshalb bei jeder Aufgabe, bei welcher die…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Section 5: Geometrical Loci in General (Deutsch, 1879)",
+      "labels": [
+        "petersen-ch_01_loci-sec_05_loci_in_general-de"
       ]
     },
     "methods_and_theories/ch_01_loci/sec_05_loci_in_general/index": {
@@ -520,6 +675,21 @@
       "image_alt": "Section 5: Geometrical Loci in General — Summary",
       "labels": [
         "petersen-ch_01_loci-sec_05_loci_in_general-summary"
+      ]
+    },
+    "methods_and_theories/ch_01_loci/sec_06_loci_of_lines/de": {
+      "id": "methods_and_theories/ch_01_loci/sec_06_loci_of_lines/de",
+      "docname": "methods_and_theories/ch_01_loci/sec_06_loci_of_lines/de",
+      "type": "de",
+      "title": "Section 6: B. Geometrical Loci for Lines (Loci l–p) (Deutsch, 1879)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_06_loci_of_lines/de.html",
+      "description": "Die gerade Linie ist ebenso wie der Punkt dadurch bestimmt, dass sie zwei Bedingungen erfüllen soll, und ebenso wie dieser wird sie zum Theil durch eine Bedingung bestimmt, da es immer die eine oder andere Curve giebt, welche alle Linien…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image": "https://geometor.github.io/petersen/_static/figures/unit03-equal-chords-envelope.svg",
+      "image_alt": "Section 6: B. Geometrical Loci for Lines (Loci l–p) (Deutsch, 1879)",
+      "labels": [
+        "petersen-ch_01_loci-sec_06_loci_of_lines-de"
       ]
     },
     "methods_and_theories/ch_01_loci/sec_06_loci_of_lines/index": {
@@ -572,6 +742,20 @@
         "petersen-unit-03-loci-of-lines-summary"
       ]
     },
+    "methods_and_theories/ch_01_loci/summary": {
+      "id": "methods_and_theories/ch_01_loci/summary",
+      "docname": "methods_and_theories/ch_01_loci/summary",
+      "type": "summary",
+      "title": "Summary — Chapter I: Geometrical Loci (pp. 5–48)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/summary.html",
+      "description": "Chapter I (folios 0021–0064, pp. 5–48, Problems 1–245) develops the Method of Two Loci: relaxing one condition on an unknown point or line generates an elementary curve (straight line or circle), and intersecting two such loci determines…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Summary — Chapter I: Geometrical Loci (pp. 5–48)",
+      "labels": [
+        "petersen-ch_01_loci-summary"
+      ]
+    },
     "methods_and_theories/ch_02_transformation/index": {
       "id": "methods_and_theories/ch_02_transformation/index",
       "docname": "methods_and_theories/ch_02_transformation/index",
@@ -581,10 +765,25 @@
       "description_source": "empty",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
       "image": "https://geometor.github.io/petersen/methods_and_theories/ch_02_transformation/sec_01_parallel_translation/0066.g1_300w_8a036193.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 50 showing parallel translation of medians around triangle ABC",
+      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0066, S. 50)",
       "labels": [
         "petersen-ch_02_transformation",
         "petersen-ch_02_transformation-en"
+      ]
+    },
+    "methods_and_theories/ch_02_transformation/sec_01_parallel_translation/de": {
+      "id": "methods_and_theories/ch_02_transformation/sec_01_parallel_translation/de",
+      "docname": "methods_and_theories/ch_02_transformation/sec_01_parallel_translation/de",
+      "type": "de",
+      "title": "Section 1: A. Parallel Translation (Deutsch, 1879)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/ch_02_transformation/sec_01_parallel_translation/de.html",
+      "description": "Die Bedingung für die Anwendbarkeit der in dem vorhergehenden Abschnitt entwickelten Methoden ist, dass die gegebenen Stücke in der gezeichneten Figur in einigermassen einfachen Verbindungen mit einander vorkommen, und namentlich, dass…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_02_transformation/sec_01_parallel_translation/0066.g1_300w_8a036193.webp",
+      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0066, S. 50)",
+      "labels": [
+        "petersen-ch_02_transformation-sec_01_parallel_translation-de"
       ]
     },
     "methods_and_theories/ch_02_transformation/sec_01_parallel_translation/index": {
@@ -630,11 +829,25 @@
       "description": "Architectural Overview (pp. 49–59)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_02_transformation/sec_01_parallel_translation/0066.g1_300w_8a036193.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 50 showing parallel translation of medians around triangle ABC",
+      "image": "https://geometor.github.io/petersen/_static/figures/unit04-trapezoid-translation.svg",
+      "image_alt": "Section 1: A. Parallel Translation — Summary",
       "labels": [
         "petersen-ch_02_transformation-sec_01_parallel_translation-summary",
         "petersen-unit-04-parallel-translation-summary"
+      ]
+    },
+    "methods_and_theories/ch_02_transformation/sec_02_replacing/de": {
+      "id": "methods_and_theories/ch_02_transformation/sec_02_replacing/de",
+      "docname": "methods_and_theories/ch_02_transformation/sec_02_replacing/de",
+      "type": "de",
+      "title": "Section 2: B. Replacing (Umlegung) (Deutsch, 1879)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/ch_02_transformation/sec_02_replacing/de.html",
+      "description": "Man bedient sich dieser Methode wie der vorhergehenden um eine für die Ausführung der Construction bequemere Lage der gegebenen Stücke zu erhalten. Sie besteht darin, dass ein Theil der Figur in eine neue Lage gebracht wird, indem man…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Section 2: B. Replacing (Umlegung) (Deutsch, 1879)",
+      "labels": [
+        "petersen-ch_02_transformation-sec_02_replacing-de"
       ]
     },
     "methods_and_theories/ch_02_transformation/sec_02_replacing/index": {
@@ -678,6 +891,21 @@
       "image_alt": "Section 2: B. Replacing (Umlegung) — Summary",
       "labels": [
         "petersen-ch_02_transformation-sec_02_replacing-summary"
+      ]
+    },
+    "methods_and_theories/ch_02_transformation/sec_03_axial_reflection/de": {
+      "id": "methods_and_theories/ch_02_transformation/sec_03_axial_reflection/de",
+      "docname": "methods_and_theories/ch_02_transformation/sec_03_axial_reflection/de",
+      "type": "de",
+      "title": "Section 3: C. Revolution Around an Axis (Axial Reflection) (Deutsch, 1879)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/ch_02_transformation/sec_03_axial_reflection/de.html",
+      "description": "ist nur ein besonderer Fall der Umlegung, aber sie wird so oft angewandt, dass sie verdient besonders hervorgehoben zu werden. Man sucht durch diese dieselben Vortheile zu erreichen, indem man einen Theil der Figur sich um eine gerade…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image": "https://geometor.github.io/petersen/_static/figures/unit05b-hero-reflection.svg",
+      "image_alt": "Section 3: C. Revolution Around an Axis (Axial Reflection) (Deutsch, 1879)",
+      "labels": [
+        "petersen-ch_02_transformation-sec_03_axial_reflection-de"
       ]
     },
     "methods_and_theories/ch_02_transformation/sec_03_axial_reflection/index": {
@@ -726,6 +954,35 @@
         "petersen-ch_02_transformation-sec_03_axial_reflection-summary"
       ]
     },
+    "methods_and_theories/ch_02_transformation/summary": {
+      "id": "methods_and_theories/ch_02_transformation/summary",
+      "docname": "methods_and_theories/ch_02_transformation/summary",
+      "type": "summary",
+      "title": "Summary — Chapter II: Transformation of the Figure (pp. 49–69)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/ch_02_transformation/summary.html",
+      "description": "Chapter II (folios 0065–0085, pp. 49–69, Problems 246–348) addresses problems whose given segments, angles, or curves lie scattered across the plane—moving pieces rigidly into contact so elementary loci immediately apply.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Summary — Chapter II: Transformation of the Figure (pp. 49–69)",
+      "labels": [
+        "petersen-ch_02_transformation-summary"
+      ]
+    },
+    "methods_and_theories/ch_03_rotation/de": {
+      "id": "methods_and_theories/ch_03_rotation/de",
+      "docname": "methods_and_theories/ch_03_rotation/de",
+      "type": "de",
+      "title": "Chapter III — The Theory of Revolution (Deutsch, 1879)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/ch_03_rotation/de.html",
+      "description": "1. Wenn man von einem gegebenen Punkte O gerade Linien nach den Punkten einer gegebenen Curve k zieht und diese Linien um einen Winkel v um O dreht, während man sie gleichzeitig nach einem gegebenen Verhältniss f wachsen lässt, so erhält…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_03_rotation/0086.g1_300w_6fbea68e.webp",
+      "image_alt": "Archivalischer Holzschnitt (1879, Folio 0086, S. 70)",
+      "labels": [
+        "petersen-ch_03_rotation-de"
+      ]
+    },
     "methods_and_theories/ch_03_rotation/index": {
       "id": "methods_and_theories/ch_03_rotation/index",
       "docname": "methods_and_theories/ch_03_rotation/index",
@@ -769,8 +1026,8 @@
       "description": "Architectural Overview (pp. 70–94)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/methods_and_theories/ch_03_rotation/0086.g1_300w_6fbea68e.webp",
-      "image_alt": "Archival woodcut plate from Petersen 1879 p. 70 showing spiral revolution of curve k to curve K around pivot O",
+      "image": "https://geometor.github.io/petersen/_static/figures/unit05-rotation-three-parallels.svg",
+      "image_alt": "Chapter III — The Theory of Revolution — Summary",
       "labels": [
         "petersen-ch_03_rotation-summary",
         "petersen-unit-05-axial-reflection-and-rotation-summary"
@@ -840,6 +1097,7 @@
       "title": "Methods and Theories for Geometrical Constructions",
       "url": "https://geometor.github.io/petersen/methods_and_theories/",
       "subtitle": "Julius Petersen (1866 / tr. Sophus Haagensen, 1879)",
+      "hero_kicker": "1879",
       "description": "“Method is my principal object. It has been my endeavour to systematize these methods and display them in clear, elementary form so that the beginner may learn how to attack a proposed problem methodically rather than by blind trial.”…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
@@ -855,6 +1113,21 @@
         "methods-and-theories-index",
         "table-of-contents",
         "scholarly-apparatus"
+      ]
+    },
+    "methods_and_theories/intro/de": {
+      "id": "methods_and_theories/intro/de",
+      "docname": "methods_and_theories/intro/de",
+      "type": "de",
+      "title": "Preface & Introduction — The Four-Stage Anatomy of Construction (Deutsch, 1879)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/intro/de.html",
+      "description": "Die Sätze der Geometrie treten in zweifacher Form auf, indem sie entweder ausdrücken, dass eine Figur, welche auf eine gewisse vorgeschriebene Art gezeichnet ist, gewissen Bedingungen genügt, oder indem sie fordern, dass eine Figur in…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image": "https://geometor.github.io/petersen/_static/figures/unit01-discussion-schema.svg",
+      "image_alt": "Preface & Introduction — The Four-Stage Anatomy of Construction (Deutsch, 1879)",
+      "labels": [
+        "petersen-intro-de"
       ]
     },
     "methods_and_theories/intro/index": {
@@ -874,7 +1147,6 @@
         "petersen-unit-01-anatomy-of-construction-en",
         "petersen-en-preface",
         "petersen-en-intro",
-        "figure-petersen-unit1",
         "petersen-en-notation"
       ]
     },
@@ -907,7 +1179,8 @@
       "image_alt": "Preface & Introduction — The Four-Stage Anatomy of Construction — Summary",
       "labels": [
         "petersen-intro-summary",
-        "petersen-unit-01-anatomy-of-construction-summary"
+        "petersen-unit-01-anatomy-of-construction-summary",
+        "figure-petersen-unit1"
       ]
     },
     "methods_and_theories/people/altshiller-court": {
@@ -1339,6 +1612,38 @@
         "person-wantzel"
       ]
     },
+    "methods_and_theories/summary": {
+      "id": "methods_and_theories/summary",
+      "docname": "methods_and_theories/summary",
+      "type": "summary",
+      "title": "Summary — Methods and Theories for Geometrical Constructions (Petersen, 1866 / 1879)",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/summary.html",
+      "description": "Julius Petersen’s Methoder og Theorier til Løsning af geometriske Konstruktionsopgaver (Copenhagen, 1866; simultaneous 1879 authorized editions in German by R. von Fischer-Benzon and English by Sophus Haagensen) systematizes the heuristic…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Summary — Methods and Theories for Geometrical Constructions (Petersen, 1866 / 1879)",
+      "labels": [
+        "methods-and-theories-summary"
+      ]
+    },
+    "methods_and_theories/title-de": {
+      "id": "methods_and_theories/title-de",
+      "docname": "methods_and_theories/title-de",
+      "type": "book_title",
+      "title": "Methoden und Theorien zur Auflösung geometrischer Constructionsaufgaben",
+      "url": "https://geometor.github.io/petersen/methods_and_theories/title-de.html",
+      "subtitle": "Angewandt auf etwa 400 Aufgaben — Dr. Jul. Petersen (Kopenhagen, 1879)",
+      "description": "Methoden und Theorien.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Methoden und Theorien zur Auflösung geometrischer Constructionsaufgaben",
+      "facets": {
+        "author": "Julius Petersen"
+      },
+      "labels": [
+        "methods-and-theories-title-de"
+      ]
+    },
     "modules/api/geometor/petersen/__main__/index": {
       "id": "modules/api/geometor/petersen/__main__/index",
       "docname": "modules/api/geometor/petersen/__main__/index",
@@ -1349,6 +1654,17 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
       "image_alt": "geometor.petersen.__main__"
+    },
+    "modules/api/geometor/petersen/assemble/index": {
+      "id": "modules/api/geometor/petersen/assemble/index",
+      "docname": "modules/api/geometor/petersen/assemble/index",
+      "type": "article",
+      "title": "geometor.petersen.assemble",
+      "url": "https://geometor.github.io/petersen/modules/api/geometor/petersen/assemble/",
+      "description": "Auditable folio-to-codex assembly pipeline for GEOMETOR Petersen.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "geometor.petersen.assemble"
     },
     "modules/api/geometor/petersen/compile_codex/index": {
       "id": "modules/api/geometor/petersen/compile_codex/index",
@@ -1486,14 +1802,17 @@
     "demos-index": "demos/index",
     "petersen-appendix": "methods_and_theories/appendix/index",
     "petersen-appendix-en": "methods_and_theories/appendix/index",
+    "petersen-appendix-sec_01_circle_arcs-de": "methods_and_theories/appendix/sec_01_circle_arcs/de",
     "petersen-appendix-sec_01_circle_arcs": "methods_and_theories/appendix/sec_01_circle_arcs/index",
     "petersen-appendix-sec_01_circle_arcs-en": "methods_and_theories/appendix/sec_01_circle_arcs/index",
     "petersen-appendix-sec_01_circle_arcs-notes": "methods_and_theories/appendix/sec_01_circle_arcs/notes",
     "petersen-appendix-sec_01_circle_arcs-summary": "methods_and_theories/appendix/sec_01_circle_arcs/summary",
+    "petersen-appendix-sec_02_circle_systems-de": "methods_and_theories/appendix/sec_02_circle_systems/de",
     "petersen-appendix-sec_02_circle_systems": "methods_and_theories/appendix/sec_02_circle_systems/index",
     "petersen-appendix-sec_02_circle_systems-en": "methods_and_theories/appendix/sec_02_circle_systems/index",
     "petersen-appendix-sec_02_circle_systems-notes": "methods_and_theories/appendix/sec_02_circle_systems/notes",
     "petersen-appendix-sec_02_circle_systems-summary": "methods_and_theories/appendix/sec_02_circle_systems/summary",
+    "petersen-appendix-sec_03_constructibility-de": "methods_and_theories/appendix/sec_03_constructibility/de",
     "petersen-appendix-sec_03_constructibility": "methods_and_theories/appendix/sec_03_constructibility/index",
     "petersen-appendix-sec_03_constructibility-en": "methods_and_theories/appendix/sec_03_constructibility/index",
     "petersen-unit-07-inversion-and-constructibility-en": "methods_and_theories/appendix/sec_03_constructibility/index",
@@ -1502,6 +1821,7 @@
     "petersen-unit-07-inversion-and-constructibility-notes": "methods_and_theories/appendix/sec_03_constructibility/notes",
     "petersen-appendix-sec_03_constructibility-summary": "methods_and_theories/appendix/sec_03_constructibility/summary",
     "petersen-unit-07-inversion-and-constructibility-summary": "methods_and_theories/appendix/sec_03_constructibility/summary",
+    "petersen-appendix-summary": "methods_and_theories/appendix/summary",
     "bibliography": "methods_and_theories/bibliography",
     "cite-hilbert-1899": "methods_and_theories/bibliography",
     "cite-euclid-elements": "methods_and_theories/bibliography",
@@ -1521,6 +1841,7 @@
     "cite-lemoine-1902": "methods_and_theories/bibliography",
     "petersen-ch_01_loci": "methods_and_theories/ch_01_loci/index",
     "petersen-ch_01_loci-en": "methods_and_theories/ch_01_loci/index",
+    "petersen-ch_01_loci-sec_01_loci_of_points-de": "methods_and_theories/ch_01_loci/sec_01_loci_of_points/de",
     "petersen-ch_01_loci-sec_01_loci_of_points": "methods_and_theories/ch_01_loci/sec_01_loci_of_points/index",
     "petersen-ch_01_loci-sec_01_loci_of_points-en": "methods_and_theories/ch_01_loci/sec_01_loci_of_points/index",
     "petersen-unit-02-loci-of-points-en": "methods_and_theories/ch_01_loci/sec_01_loci_of_points/index",
@@ -1530,10 +1851,12 @@
     "petersen-unit-02-loci-of-points-notes": "methods_and_theories/ch_01_loci/sec_01_loci_of_points/notes",
     "petersen-ch_01_loci-sec_01_loci_of_points-summary": "methods_and_theories/ch_01_loci/sec_01_loci_of_points/summary",
     "petersen-unit-02-loci-of-points-summary": "methods_and_theories/ch_01_loci/sec_01_loci_of_points/summary",
+    "petersen-ch_01_loci-sec_02_multiplication-de": "methods_and_theories/ch_01_loci/sec_02_multiplication/de",
     "petersen-ch_01_loci-sec_02_multiplication": "methods_and_theories/ch_01_loci/sec_02_multiplication/index",
     "petersen-ch_01_loci-sec_02_multiplication-en": "methods_and_theories/ch_01_loci/sec_02_multiplication/index",
     "petersen-ch_01_loci-sec_02_multiplication-notes": "methods_and_theories/ch_01_loci/sec_02_multiplication/notes",
     "petersen-ch_01_loci-sec_02_multiplication-summary": "methods_and_theories/ch_01_loci/sec_02_multiplication/summary",
+    "petersen-ch_01_loci-sec_03_similitude-de": "methods_and_theories/ch_01_loci/sec_03_similitude/de",
     "petersen-ch_01_loci-sec_03_similitude": "methods_and_theories/ch_01_loci/sec_03_similitude/index",
     "petersen-ch_01_loci-sec_03_similitude-en": "methods_and_theories/ch_01_loci/sec_03_similitude/index",
     "petersen-unit-06-method-of-similitude-en": "methods_and_theories/ch_01_loci/sec_03_similitude/index",
@@ -1542,14 +1865,17 @@
     "petersen-unit-06-method-of-similitude-notes": "methods_and_theories/ch_01_loci/sec_03_similitude/notes",
     "petersen-ch_01_loci-sec_03_similitude-summary": "methods_and_theories/ch_01_loci/sec_03_similitude/summary",
     "petersen-unit-06-method-of-similitude-summary": "methods_and_theories/ch_01_loci/sec_03_similitude/summary",
+    "petersen-ch_01_loci-sec_04_inversion-de": "methods_and_theories/ch_01_loci/sec_04_inversion/de",
     "petersen-ch_01_loci-sec_04_inversion": "methods_and_theories/ch_01_loci/sec_04_inversion/index",
     "petersen-ch_01_loci-sec_04_inversion-en": "methods_and_theories/ch_01_loci/sec_04_inversion/index",
     "petersen-ch_01_loci-sec_04_inversion-notes": "methods_and_theories/ch_01_loci/sec_04_inversion/notes",
     "petersen-ch_01_loci-sec_04_inversion-summary": "methods_and_theories/ch_01_loci/sec_04_inversion/summary",
+    "petersen-ch_01_loci-sec_05_loci_in_general-de": "methods_and_theories/ch_01_loci/sec_05_loci_in_general/de",
     "petersen-ch_01_loci-sec_05_loci_in_general": "methods_and_theories/ch_01_loci/sec_05_loci_in_general/index",
     "petersen-ch_01_loci-sec_05_loci_in_general-en": "methods_and_theories/ch_01_loci/sec_05_loci_in_general/index",
     "petersen-ch_01_loci-sec_05_loci_in_general-notes": "methods_and_theories/ch_01_loci/sec_05_loci_in_general/notes",
     "petersen-ch_01_loci-sec_05_loci_in_general-summary": "methods_and_theories/ch_01_loci/sec_05_loci_in_general/summary",
+    "petersen-ch_01_loci-sec_06_loci_of_lines-de": "methods_and_theories/ch_01_loci/sec_06_loci_of_lines/de",
     "petersen-ch_01_loci-sec_06_loci_of_lines": "methods_and_theories/ch_01_loci/sec_06_loci_of_lines/index",
     "petersen-ch_01_loci-sec_06_loci_of_lines-en": "methods_and_theories/ch_01_loci/sec_06_loci_of_lines/index",
     "petersen-unit-03-loci-of-lines-en": "methods_and_theories/ch_01_loci/sec_06_loci_of_lines/index",
@@ -1558,8 +1884,10 @@
     "petersen-unit-03-loci-of-lines-notes": "methods_and_theories/ch_01_loci/sec_06_loci_of_lines/notes",
     "petersen-ch_01_loci-sec_06_loci_of_lines-summary": "methods_and_theories/ch_01_loci/sec_06_loci_of_lines/summary",
     "petersen-unit-03-loci-of-lines-summary": "methods_and_theories/ch_01_loci/sec_06_loci_of_lines/summary",
+    "petersen-ch_01_loci-summary": "methods_and_theories/ch_01_loci/summary",
     "petersen-ch_02_transformation": "methods_and_theories/ch_02_transformation/index",
     "petersen-ch_02_transformation-en": "methods_and_theories/ch_02_transformation/index",
+    "petersen-ch_02_transformation-sec_01_parallel_translation-de": "methods_and_theories/ch_02_transformation/sec_01_parallel_translation/de",
     "petersen-ch_02_transformation-sec_01_parallel_translation": "methods_and_theories/ch_02_transformation/sec_01_parallel_translation/index",
     "petersen-ch_02_transformation-sec_01_parallel_translation-en": "methods_and_theories/ch_02_transformation/sec_01_parallel_translation/index",
     "petersen-unit-04-parallel-translation-en": "methods_and_theories/ch_02_transformation/sec_01_parallel_translation/index",
@@ -1568,14 +1896,18 @@
     "petersen-unit-04-parallel-translation-notes": "methods_and_theories/ch_02_transformation/sec_01_parallel_translation/notes",
     "petersen-ch_02_transformation-sec_01_parallel_translation-summary": "methods_and_theories/ch_02_transformation/sec_01_parallel_translation/summary",
     "petersen-unit-04-parallel-translation-summary": "methods_and_theories/ch_02_transformation/sec_01_parallel_translation/summary",
+    "petersen-ch_02_transformation-sec_02_replacing-de": "methods_and_theories/ch_02_transformation/sec_02_replacing/de",
     "petersen-ch_02_transformation-sec_02_replacing": "methods_and_theories/ch_02_transformation/sec_02_replacing/index",
     "petersen-ch_02_transformation-sec_02_replacing-en": "methods_and_theories/ch_02_transformation/sec_02_replacing/index",
     "petersen-ch_02_transformation-sec_02_replacing-notes": "methods_and_theories/ch_02_transformation/sec_02_replacing/notes",
     "petersen-ch_02_transformation-sec_02_replacing-summary": "methods_and_theories/ch_02_transformation/sec_02_replacing/summary",
+    "petersen-ch_02_transformation-sec_03_axial_reflection-de": "methods_and_theories/ch_02_transformation/sec_03_axial_reflection/de",
     "petersen-ch_02_transformation-sec_03_axial_reflection": "methods_and_theories/ch_02_transformation/sec_03_axial_reflection/index",
     "petersen-ch_02_transformation-sec_03_axial_reflection-en": "methods_and_theories/ch_02_transformation/sec_03_axial_reflection/index",
     "petersen-ch_02_transformation-sec_03_axial_reflection-notes": "methods_and_theories/ch_02_transformation/sec_03_axial_reflection/notes",
     "petersen-ch_02_transformation-sec_03_axial_reflection-summary": "methods_and_theories/ch_02_transformation/sec_03_axial_reflection/summary",
+    "petersen-ch_02_transformation-summary": "methods_and_theories/ch_02_transformation/summary",
+    "petersen-ch_03_rotation-de": "methods_and_theories/ch_03_rotation/de",
     "petersen-ch_03_rotation": "methods_and_theories/ch_03_rotation/index",
     "petersen-ch_03_rotation-en": "methods_and_theories/ch_03_rotation/index",
     "petersen-unit-05-axial-reflection-and-rotation-en": "methods_and_theories/ch_03_rotation/index",
@@ -1618,17 +1950,18 @@
     "methods-and-theories-index": "methods_and_theories/index",
     "table-of-contents": "methods_and_theories/index",
     "scholarly-apparatus": "methods_and_theories/index",
+    "petersen-intro-de": "methods_and_theories/intro/de",
     "petersen-intro": "methods_and_theories/intro/index",
     "petersen-intro-en": "methods_and_theories/intro/index",
     "petersen-unit-01-anatomy-of-construction-en": "methods_and_theories/intro/index",
     "petersen-en-preface": "methods_and_theories/intro/index",
     "petersen-en-intro": "methods_and_theories/intro/index",
-    "figure-petersen-unit1": "methods_and_theories/intro/index",
     "petersen-en-notation": "methods_and_theories/intro/index",
     "petersen-intro-notes": "methods_and_theories/intro/notes",
     "petersen-unit-01-anatomy-of-construction-notes": "methods_and_theories/intro/notes",
     "petersen-intro-summary": "methods_and_theories/intro/summary",
     "petersen-unit-01-anatomy-of-construction-summary": "methods_and_theories/intro/summary",
+    "figure-petersen-unit1": "methods_and_theories/intro/summary",
     "person-altshiller-court": "methods_and_theories/people/altshiller-court",
     "person-altshiller_court": "methods_and_theories/people/altshiller-court",
     "person-apollonius": "methods_and_theories/people/apollonius",
@@ -1651,6 +1984,8 @@
     "person-schroeter": "methods_and_theories/people/schroeter",
     "person-steiner": "methods_and_theories/people/steiner",
     "person-wantzel": "methods_and_theories/people/wantzel",
+    "methods-and-theories-summary": "methods_and_theories/summary",
+    "methods-and-theories-title-de": "methods_and_theories/title-de",
     "sources": "sources/index",
     "source-petersen-1879-bsb": "sources/petersen-1879-bsb",
     "usage": "usage/index"
