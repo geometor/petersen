@@ -3,6 +3,7 @@
 :folio: 0055
 :folios: 0055, 0056, 0057, 0058
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Extends the locus method beyond the standard catalog a–k by relaxing positional constraints to generate movable rigid configurations whose reference points trace elementary curves (Problems 202–219).
 
 .. _petersen-ch_01_loci-sec_05_loci_in_general:
 .. _petersen-ch_01_loci-sec_05_loci_in_general-en:

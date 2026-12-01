@@ -3,6 +3,7 @@
 :folio: 0065
 :folios: 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Shifts segments and circles by fixed vectors to assemble auxiliary triangles, solve median and trapezoid constructions (Problem 259), bridge curves by given vectors, and shrink tangent circles to points (Problems 246–308).
 
 .. _petersen-ch_02_transformation-sec_01_parallel_translation:
 .. _petersen-ch_02_transformation-sec_01_parallel_translation-en:

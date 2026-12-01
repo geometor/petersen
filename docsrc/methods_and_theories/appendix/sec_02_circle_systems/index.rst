@@ -3,6 +3,7 @@
 :folio: 0114
 :folios: 0114, 0115, 0116, 0117, 0118, 0119, 0120
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Develops the geometry of circle systems—centers of similitude, Monge's collinearity theorem, radical axes, and the classical tangency problems of Apollonius and Malfatti (Problems 403–406).
 
 .. _petersen-appendix-sec_02_circle_systems:
 .. _petersen-appendix-sec_02_circle_systems-en:

@@ -3,6 +3,7 @@
 :folio: 0076
 :folios: 0076, 0077, 0078, 0079, 0080, 0081
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Reassembles sub-figures by chord reversal, reflection across bisectors, and proportional superposition (Umlegung) to bring separated angles, chords, and cyclic-quadrilateral diagonals together (Problems 309–335).
 
 .. _petersen-ch_02_transformation-sec_02_replacing:
 .. _petersen-ch_02_transformation-sec_02_replacing-en:

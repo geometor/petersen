@@ -3,6 +3,7 @@
 :folio: 0038
 :folios: 0038, 0039, 0040, 0041, 0042, 0043, 0044
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Applies homothetic multiplication of curves from external and internal centers of similitude to divide chords and position segments in prescribed ratios between given figures (Problems 117–145).
 
 .. _petersen-ch_01_loci-sec_02_multiplication:
 .. _petersen-ch_01_loci-sec_02_multiplication-en:

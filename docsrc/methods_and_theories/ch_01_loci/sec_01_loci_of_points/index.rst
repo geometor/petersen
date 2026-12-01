@@ -3,6 +3,7 @@
 :folio: 0021
 :folios: 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0038
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Catalogs the ten fundamental point loci (a–k), including the subtended-angle circular arc, the Circle of Apollonius and harmonic division, radical axes, and median square-sum loci (Problems 1–116).
 
 .. _petersen-ch_01_loci-sec_01_loci_of_points:
 .. _petersen-ch_01_loci-sec_01_loci_of_points-en:

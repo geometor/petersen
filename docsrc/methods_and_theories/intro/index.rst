@@ -3,6 +3,9 @@
 :folio: 0017
 :folios: 0017, 0018, 0019, 0020
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Introduces Petersen's four-stage construction schema—analysis, mode of proceeding, proof, and discussion—classifying determinate, indeterminate, and over-determinate problems under ruler-and-compass axioms.
+:card_image: _static/figures/unit01-discussion-schema.svg
+:media_style: vector
 
 .. _petersen-intro:
 .. _petersen-intro-en:
