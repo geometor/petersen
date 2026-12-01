@@ -11,9 +11,6 @@ Section 6: B. Geometrical Loci for Lines (Loci l–p) — Notes
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 42–48)
 
-.. folio:: 0058
-   :page: 42
-
 .. contents:: In These Notes
    :local:
    :depth: 2
@@ -35,7 +32,7 @@ In nineteenth-century projective geometry (Poncelet, Gergonne, Plücker), a curv
 2. Problem 238 (PPC Apollonius Problem) via Locus ``p``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Compare Petersen's **Problem 238** (*p. 44*: circle through two points :math:`A, B` tangent to circle :math:`\Gamma`) with lengthy coordinate derivations: drawing *any* auxiliary circle through :math:`A, B` cutting :math:`\Gamma` in :math:`C, D` invokes **Locus p** (:term:`radical axis <radical-axis>` theorem) to pinpoint the radical centre :math:`O = AB \cap CD` in three steps, reducing circle tangency to drawing tangents from :math:`O` to :math:`\Gamma` (*Euclid III.17 / III.36*)!
+Compare Petersen's **Problem 238** (*p. 44*: circle through two points :math:`A, B` tangent to circle :math:`\Gamma`) with lengthy coordinate derivations: drawing *any* auxiliary circle through :math:`A, B` cutting :math:`\Gamma` in :math:`C, D` invokes **Locus p** (:term:`radical axis <radical-axis>` theorem) to pinpoint the radical centre :math:`O = AB \cap CD` in three steps, reducing circle tangency to drawing tangents from :math:`O` to :math:`\Gamma` (:ref:`Euclid III.17 <euclid:iii.17>` / :ref:`III.36 <euclid:iii.36>`)!
 
 3. Exact ``geometor.model`` Realization: ``equal_chords_line_locus``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -43,7 +40,7 @@ Compare Petersen's **Problem 238** (*p. 44*: circle through two points :math:`A,
 In :func:`geometor.petersen.constructions.equal_chords_line_locus` (*Problem 220, p. 42*), we set outer circle :math:`(O, 17)` with desired chord length :math:`L = 16` (:math:`c = 8`) and external point :math:`P = (25, 0)`:
 
 * Concentric envelope radius :math:`r = \sqrt{17^2 - 8^2} = 15` (Pythagorean :math:`8\text{–}15\text{–}17` triple);
-* Euclid III.17 Thales semicircle on :math:`OP` yields rational contact points :math:`T_1 = (9, -12)` and :math:`T_2 = (9, 12)` (:math:`9\text{–}12\text{–}15\text{–}20\text{–}25` right-triangle cascade);
+* :ref:`Euclid III.17 <euclid:iii.17>` Thales semicircle on :math:`OP` yields rational contact points :math:`T_1 = (9, -12)` and :math:`T_2 = (9, 12)` (:math:`9\text{–}12\text{–}15\text{–}20\text{–}25` right-triangle cascade);
 * Tangent :math:`[P, T_1]` cuts :math:`(O, 17)` in :math:`X_1 = (\tfrac{13}{5}, -\tfrac{84}{5})` and :math:`Y_1 = (\tfrac{77}{5}, -\tfrac{36}{5})`, with exact chord quadrance :math:`(\tfrac{64}{5})^2 + (\tfrac{48}{5})^2 = \tfrac{6400}{25} = 256 = 16^2`.
 
 Cross-Repository Concordance Links

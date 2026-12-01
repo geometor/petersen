@@ -3,6 +3,9 @@
 :folio: 0050
 :folios: 0050, 0051, 0052, 0053, 0054, 0055
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Introduces conformal circle inversion mapping circles through the pole to straight lines, solving tangency problems such as constructing a circle tangent to three concurrent circles (Problems 192–201).
+:card_image: _static/figures/unit07-inversion-tangent-circle.svg
+:media_style: vector
 
 .. _petersen-ch_01_loci-sec_04_inversion:
 .. _petersen-ch_01_loci-sec_04_inversion-en:

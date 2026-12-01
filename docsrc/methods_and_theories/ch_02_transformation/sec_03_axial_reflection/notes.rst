@@ -10,9 +10,6 @@ Section 3: C. Revolution Around an Axis (Axial Reflection) — Notes
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 65–69)
 
-.. folio:: 0081
-   :page: 65
-
 .. contents:: In These Notes
    :local:
    :depth: 2

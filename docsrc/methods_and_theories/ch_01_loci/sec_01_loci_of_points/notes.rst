@@ -11,9 +11,6 @@ Section 1: A. Geometrical Loci for Points (Loci a–k) — Notes
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 5–21)
 
-.. folio:: 0021
-   :page: 5
-
 .. contents:: In These Notes
    :local:
    :depth: 2
@@ -53,7 +50,7 @@ Cross-Repository Concordance Links
 * **Chapter I.A, Loci a–e (pp. 7–11)** (*Problems 1, 3, 16, 18, 19*) (:ref:`concordance-fundamental-point-loci`): Systematizes the circle (a), parallel pair (b), perpendicular bisector (c), angle bisectors (d), and subtended-angle circular arcs (e), culminating in oriented inscribed angles and Pothenot's geodesic resection (Problem 19).
   - :external+euclid:doc:`geometor/euclid — Elements I.10, III.17, III.20–22, III.31 <heath/volume_II/book_iii/index>`: Provides the exact Euclidean propositions underlying Petersen's Loci c, e, and tangent Problem 16.
   - :external+elements:doc:`geometor/elements — Dependency DAG for Books I & III <elements2/G.1/index>`: Computable compass-and-straightedge primitives invoked inside Petersen's locus intersections.
-* **Chapter I.A, Loci f & g (pp. 11–12)** (*Problems 20, 21, 22, 45, 47, 48*) (:ref:`concordance-apollonius-circle-two-loci`): Proves via internal and external angle bisectors PC, PC1 (Euclid VI.3) that PA : PB = m : n traces the circle on harmonic diameter CC1 where (A, B; C, C1) = -1, dualized for two lines in Locus g (harmonical rays).
+* **Chapter I.A, Loci f & g (pp. 11–12)** (*Problems 20, 21, 22, 45, 47, 48*) (:ref:`concordance-apollonius-circle-two-loci`): Proves via internal and external angle bisectors PC, PC1 (:ref:`Euclid VI.3 <euclid:vi.3>`) that PA : PB = m : n traces the circle on harmonic diameter CC1 where (A, B; C, C1) = -1, dualized for two lines in Locus g (harmonical rays).
   - :external+altshiller_court:doc:`geometor/altshiller-court — Chapter VIII (Circles — The Circle of Apollonius & Isodynamic Points) <college_geometry/ch08-circles/index>`: Develops Petersen's Problem 22 (finding a point whose distances from the three vertices of a triangle have given ratios -> X(15), X(16)) into a full section.
   - :external+altshiller_court:doc:`geometor/altshiller-court — Chapter VII (Harmonic Division & Harmonic Pencils) <college_geometry/ch07-harmonic-division/index>`: Expands Petersen's harmonic diameter CC1 and Locus g (harmonical rays) into projective harmonic ranges and pencils.
   - :external+pappus:doc:`geometor/pappus — Complete Quadrangle & Harmonic Conjugates <demos/index>`: Projective invariance of the harmonic cross-ratio (A, B; C, C1) = -1.

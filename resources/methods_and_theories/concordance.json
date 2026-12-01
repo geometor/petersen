@@ -73,7 +73,7 @@
         "48"
       ],
       "title": "Circle of Apollonius (PA : PB = m : n) & Harmonical Rays",
-      "summary": "Proves via internal and external angle bisectors PC, PC1 (Euclid VI.3) that PA : PB = m : n traces the circle on harmonic diameter CC1 where (A, B; C, C1) = -1, dualized for two lines in Locus g (harmonical rays).",
+      "summary": "Proves via internal and external angle bisectors PC, PC1 (:ref:`Euclid VI.3 <euclid:vi.3>`) that PA : PB = m : n traces the circle on harmonic diameter CC1 where (A, B; C, C1) = -1, dualized for two lines in Locus g (harmonical rays).",
       "constructor": "apollonius_two_loci",
       "cross_refs": [
         {

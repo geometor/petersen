@@ -48,7 +48,7 @@ Suppressing the condition :math:`F \in BC` on Heronian :math:`(13, 14, 15)` tria
    :alt: Petersen Problem 349 — Equilateral Triangle Across Three Parallel Lines
    :align: center
 
-Taking :math:`P = (0, 0) \in L_1` (:math:`y = 0`) as **pivot point** with :math:`v = 60^\circ, f = 1`, revolving :math:`L_2` (:math:`y = 1`) by :math:`+60^\circ` via *Euclid I.1* produces :math:`L'_2: \sqrt{3}\,x - y + 2 = 0`, meeting :math:`L_3` (:math:`y = 3`) at :math:`R = \left(\frac{\sqrt{3}}{3}, 3\right)` and rotating back to :math:`Q = \left(\frac{5\sqrt{3}}{3}, 1\right)` over :math:`\mathbb{Q}(\sqrt{3})`, with exact side quadrance :math:`\frac{28}{3}` and interior spread :math:`\frac{3}{4}`.
+Taking :math:`P = (0, 0) \in L_1` (:math:`y = 0`) as **pivot point** with :math:`v = 60^\circ, f = 1`, revolving :math:`L_2` (:math:`y = 1`) by :math:`+60^\circ` via :ref:`Euclid I.1 <euclid:i.1>` produces :math:`L'_2: \sqrt{3}\,x - y + 2 = 0`, meeting :math:`L_3` (:math:`y = 3`) at :math:`R = \left(\frac{\sqrt{3}}{3}, 3\right)` and rotating back to :math:`Q = \left(\frac{5\sqrt{3}}{3}, 1\right)` over :math:`\mathbb{Q}(\sqrt{3})`, with exact side quadrance :math:`\frac{28}{3}` and interior spread :math:`\frac{3}{4}`.
 
 ----
 

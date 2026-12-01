@@ -10,9 +10,6 @@ Section 4: Inverse Figures — Notes
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 34–38)
 
-.. folio:: 0050
-   :page: 34
-
 .. contents:: In These Notes
    :local:
    :depth: 2

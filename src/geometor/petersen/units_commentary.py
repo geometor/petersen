@@ -389,7 +389,7 @@ CANONICAL_SUMMARY: dict[str, str] = {
 In his six-page Preface and Introduction, :person:`Julius Petersen <petersen>` transforms what had for two millennia been treated as an uncodified art of geometric ingenuity into an **explicit algorithmic methodology**:
 
 * **Why Theorems Alone Do Not Teach Construction (pp. 1–2)**: Knowing deductive theorems (:cite:`Euclid's *Elements* <euclid:elements>`) does not automatically reveal *which* auxiliary lines or circles unlock a construction problem. Petersen organizes 410 graded problems around **general heuristic operators**—giving brief hints rather than full solutions so students internalize the method itself.
-* **Instrument Restriction & Quadratic Algebra (p. 3)**: Restricting geometric constructions to the **straight edge** (*Postulate 1*) and **pair of compasses** (*Postulate 3*) is announced from the outset as equivalent to solving algebraic systems solely through rational operations and :term:`iterated square roots <quadratic-constructibility>` (*proved rigorously in Appendix III, pp. 97–102*).
+* **Instrument Restriction & Quadratic Algebra (p. 3)**: Restricting geometric constructions to the **straight edge** (:ref:`Postulate 1 <euclid:i.post.1>`) and **pair of compasses** (:ref:`Postulate 3 <euclid:i.post.3>`) is announced from the outset as equivalent to solving algebraic systems solely through rational operations and :term:`iterated square roots <quadratic-constructibility>` (*proved rigorously in Appendix III, pp. 97–102*).
 * **Taxonomy of Determinateness (p. 4)**:
   - **Over-determinate** (*more than determinate*): Excess independent conditions; solvable only under special compatibility relations (theorems).
   - **Determinate**: Exactly enough conditions to fix a finite number :math:`N \ge 0` of discrete solutions.
@@ -420,7 +420,7 @@ Symbolic Schema Matrix (Problem 42, p. 15)
      - Bisect :math:`BC` at :math:`M`, draw :math:`(M, B)`, erect perpendicular of height :math:`h`, draw parallel :math:`L_h`, intersect.
      - ``M = (5, 0)``, ``(M, B)`` radius ``5``, ``L_h: y = 4`` :math:`\implies A_1 = (2, 4), A_2 = (8, 4)`.
    * - **3. Proof**
-     - Thales (:math:`\angle B A_1 C = 90^\circ`) + Euclid VI.8 (:math:`A_1 D_1^2 = B D_1 \cdot D_1 C`).
+     - Thales (:math:`\angle B A_1 C = 90^\circ`) + :ref:`Euclid VI.8 <euclid:vi.8>` (:math:`A_1 D_1^2 = B D_1 \cdot D_1 C`).
      - ``Q(A1, D1) = 16 = 4 * 4 = dist(B, D1) * dist(D1, C)``; ``line_spread([B, A1], [C, A1]) = 1``.
    * - **4. Discussion**
      - Discriminant :math:`\Delta = (a/2)^2 - h^2`: two solutions (:math:`h < a/2`), one at apex :math:`K = (5, 5)` (:math:`h = a/2`), zero (:math:`h > a/2`).
@@ -783,7 +783,7 @@ In nineteenth-century projective geometry (Poncelet, Gergonne, Plücker), a curv
 2. Problem 238 (PPC Apollonius Problem) via Locus ``p``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Compare Petersen's **Problem 238** (*p. 44*: circle through two points :math:`A, B` tangent to circle :math:`\Gamma`) with lengthy coordinate derivations: drawing *any* auxiliary circle through :math:`A, B` cutting :math:`\Gamma` in :math:`C, D` invokes **Locus p** (:term:`radical axis <radical-axis>` theorem) to pinpoint the radical centre :math:`O = AB \cap CD` in three steps, reducing circle tangency to drawing tangents from :math:`O` to :math:`\Gamma` (*Euclid III.17 / III.36*)!
+Compare Petersen's **Problem 238** (*p. 44*: circle through two points :math:`A, B` tangent to circle :math:`\Gamma`) with lengthy coordinate derivations: drawing *any* auxiliary circle through :math:`A, B` cutting :math:`\Gamma` in :math:`C, D` invokes **Locus p** (:term:`radical axis <radical-axis>` theorem) to pinpoint the radical centre :math:`O = AB \cap CD` in three steps, reducing circle tangency to drawing tangents from :math:`O` to :math:`\Gamma` (:ref:`Euclid III.17 <euclid:iii.17>` / :ref:`III.36 <euclid:iii.36>`)!
 
 3. Exact ``geometor.model`` Realization: ``equal_chords_line_locus``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -791,7 +791,7 @@ Compare Petersen's **Problem 238** (*p. 44*: circle through two points :math:`A,
 In :func:`geometor.petersen.constructions.equal_chords_line_locus` (*Problem 220, p. 42*), we set outer circle :math:`(O, 17)` with desired chord length :math:`L = 16` (:math:`c = 8`) and external point :math:`P = (25, 0)`:
 
 * Concentric envelope radius :math:`r = \sqrt{17^2 - 8^2} = 15` (Pythagorean :math:`8\text{–}15\text{–}17` triple);
-* Euclid III.17 Thales semicircle on :math:`OP` yields rational contact points :math:`T_1 = (9, -12)` and :math:`T_2 = (9, 12)` (:math:`9\text{–}12\text{–}15\text{–}20\text{–}25` right-triangle cascade);
+* :ref:`Euclid III.17 <euclid:iii.17>` Thales semicircle on :math:`OP` yields rational contact points :math:`T_1 = (9, -12)` and :math:`T_2 = (9, 12)` (:math:`9\text{–}12\text{–}15\text{–}20\text{–}25` right-triangle cascade);
 * Tangent :math:`[P, T_1]` cuts :math:`(O, 17)` in :math:`X_1 = (\tfrac{13}{5}, -\tfrac{84}{5})` and :math:`Y_1 = (\tfrac{77}{5}, -\tfrac{36}{5})`, with exact chord quadrance :math:`(\tfrac{64}{5})^2 + (\tfrac{48}{5})^2 = \tfrac{6400}{25} = 256 = 16^2`.
 """,
     "ch_02_transformation/sec_01_parallel_translation": r"""Historical, Mathematical & GEOMETOR Commentary
@@ -865,7 +865,7 @@ Look at how transparently this explains **§ 5 (Miquel's Pivot Point, p. 68)** a
 2. Exact ``geometor.model`` Realization: ``equilateral_on_three_parallels``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-In :func:`~geometor.petersen.constructions.equilateral_on_three_parallels` (*Problem 349, p. 67*): On :math:`y_1 = 0, y_2 = 1, y_3 = 3` with pivot :math:`P = (0, 0)`, rotating :math:`L_2` by :math:`+60^\circ` via *Euclid I.1* circles produces :math:`L'_2: \sqrt{3}\,x - y + 2 = 0`, meeting :math:`L_3` at :math:`R = (\frac{\sqrt{3}}{3}, 3)` and rotating back to :math:`Q = (\frac{5\sqrt{3}}{3}, 1)` in :math:`\mathbb{Q}(\sqrt{3})`. All three side quadrances equal :math:`\frac{28}{3}`, and all interior spreads equal :math:`\frac{3}{4}` (:math:`\sin^2 60^\circ`).
+In :func:`~geometor.petersen.constructions.equilateral_on_three_parallels` (*Problem 349, p. 67*): On :math:`y_1 = 0, y_2 = 1, y_3 = 3` with pivot :math:`P = (0, 0)`, rotating :math:`L_2` by :math:`+60^\circ` via :ref:`Euclid I.1 <euclid:i.1>` circles produces :math:`L'_2: \sqrt{3}\,x - y + 2 = 0`, meeting :math:`L_3` at :math:`R = (\frac{\sqrt{3}}{3}, 3)` and rotating back to :math:`Q = (\frac{5\sqrt{3}}{3}, 1)` in :math:`\mathbb{Q}(\sqrt{3})`. All three side quadrances equal :math:`\frac{28}{3}`, and all interior spreads equal :math:`\frac{3}{4}` (:math:`\sin^2 60^\circ`).
 """,
     "appendix/sec_01_circle_arcs": r"""Historical, Mathematical & GEOMETOR Commentary
 ----------------------------------------------
