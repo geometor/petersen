@@ -3,6 +3,9 @@
 :folio: 0081
 :folios: 0081, 0082, 0083, 0084, 0085
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Reflects points and figures across mirror axes to straighten broken equal-angle paths, solving Hero's shortest optical path (Problem 338), polygonal billiards, and minimum-perimeter polygons (Problems 336–348).
+:card_image: _static/figures/unit05b-hero-reflection.svg
+:media_style: vector
 
 .. _petersen-ch_02_transformation-sec_03_axial_reflection:
 .. _petersen-ch_02_transformation-sec_03_axial_reflection-en:

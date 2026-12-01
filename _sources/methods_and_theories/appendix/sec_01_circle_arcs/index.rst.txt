@@ -3,6 +3,7 @@
 :folio: 0111
 :folios: 0111, 0112, 0113, 0114
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Establishes angle-sum theorems for curvilinear polygons bounded by circular arcs by rolling a tangent line around the perimeter, analyzing multi-arc intersection counts.
 
 .. _petersen-appendix-sec_01_circle_arcs:
 .. _petersen-appendix-sec_01_circle_arcs-en:

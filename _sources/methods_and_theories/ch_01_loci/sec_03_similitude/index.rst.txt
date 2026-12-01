@@ -3,6 +3,9 @@
 :folio: 0044
 :folios: 0044, 0045, 0046, 0047, 0048, 0049, 0050
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Resolves problems defined by angles, ratios, and a single linear magnitude—first by constructing a similar prototype and scaling, then by positional homothety as in inscribing a square in a triangle (Problems 146–191).
+:card_image: _static/figures/unit06-homothety-inscribed-square.svg
+:media_style: vector
 
 .. _petersen-ch_01_loci-sec_03_similitude:
 .. _petersen-ch_01_loci-sec_03_similitude-en:

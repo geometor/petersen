@@ -3,6 +3,9 @@
 :folio: 0086
 :folios: 0086, 0087, 0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100, 0101, 0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Presents Petersen's Theory of Revolution (planar spiral similarity around a pivot point), solving the equilateral triangle on three parallel lines (Problem 349) and proving the Miquel pivot theorem (Problems 349–402).
+:card_image: _static/figures/unit05-rotation-three-parallels.svg
+:media_style: vector
 
 .. _petersen-ch_03_rotation:
 .. _petersen-ch_03_rotation-en:

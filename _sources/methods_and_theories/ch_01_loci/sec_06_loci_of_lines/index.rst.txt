@@ -3,6 +3,9 @@
 :folio: 0058
 :folios: 0058, 0059, 0060, 0061, 0062, 0063, 0064
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Dualizes the Method of Two Loci from points to straight-line envelopes (loci l–p), reducing chord-length, ratio, distance-sum, and radical-axis line problems to drawing common tangents to circles (Problems 220–245).
+:card_image: _static/figures/unit03-equal-chords-envelope.svg
+:media_style: vector
 
 .. _petersen-ch_01_loci-sec_06_loci_of_lines:
 .. _petersen-ch_01_loci-sec_06_loci_of_lines-en:
@@ -27,7 +30,7 @@ Chapter I — B. Loci of Lines (Envelopes & Tangential Conditions)
 
 When a straight line is subject to **two** independent conditions, and each condition separately restricts the line to touch a known circle (or pass through a known point, which may be regarded as a circle of radius zero), the determination of the line reduces immediately to one of **three fundamental tangential problems**:
 
-1. To draw a straight line through two given points (*Postulate 1*);
+1. To draw a straight line through two given points (:ref:`Postulate 1 <euclid:i.post.1>`);
 2. Through a given point to draw a straight line touching a given circle (*Problem 16*, :cite:`Euclid III.17 <euclid:elements>`);
 3. To draw the common internal and external tangents to two given circles (*Problem 137 / Problem 275*).
 

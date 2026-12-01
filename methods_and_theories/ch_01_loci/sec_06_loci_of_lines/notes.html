@@ -122,7 +122,7 @@
         <section class="level-1" id="section-6-b-geometrical-loci-for-lines-loci-lp-notes">
         <span id="petersen-unit-03-loci-of-lines-notes"></span><span id="petersen-ch-01-loci-sec-06-loci-of-lines-notes"></span><h1>Section 6: B. Geometrical Loci for Lines (Loci l–p) — Notes<a class="headerlink" href="#section-6-b-geometrical-loci-for-lines-loci-lp-notes" title="Link to this heading">¶</a></h1>
         <p class="rubric">Historical, Mathematical &amp; Cross-Repository Commentary (pp. 42–48)</p>
-        <span class="folio-anchor" id="folio-0058" data-folio="0058" data-page="42"></span><nav class="contents local" id="in-these-notes">
+        <nav class="contents local" id="in-these-notes">
         <p class="topic-title">In These Notes</p>
         <ul class="simple">
         <li><p><a class="reference internal" href="#historical-mathematical-geometor-commentary" id="id20">Historical, Mathematical &amp; GEOMETOR Commentary</a></p>
@@ -150,14 +150,14 @@
         </section>
         <section class="level-3" id="problem-238-ppc-apollonius-problem-via-locus-p">
         <h3>2. Problem 238 (PPC Apollonius Problem) via Locus <code class="docutils literal notranslate"><span class="pre">p</span></code><a class="headerlink" href="#problem-238-ppc-apollonius-problem-via-locus-p" title="Link to this heading">¶</a></h3>
-        <p>Compare Petersen’s <strong>Problem 238</strong> (<em>p. 44</em>: circle through two points <span class="math notranslate nohighlight">\(A, B\)</span> tangent to circle <span class="math notranslate nohighlight">\(\Gamma\)</span>) with lengthy coordinate derivations: drawing <em>any</em> auxiliary circle through <span class="math notranslate nohighlight">\(A, B\)</span> cutting <span class="math notranslate nohighlight">\(\Gamma\)</span> in <span class="math notranslate nohighlight">\(C, D\)</span> invokes <strong>Locus p</strong> (<a class="term-ref glossary-term" id="occ-term-radical-axis-1" href="../../glossary.html#term-radical-axis" data-term="radical-axis" title="Glossary: Petersen’s heuristic starting rule (p. 4): assume the construction problem already solved, draw a figure representing the solved…">radical axis</a> theorem) to pinpoint the radical centre <span class="math notranslate nohighlight">\(O = AB \cap CD\)</span> in three steps, reducing circle tangency to drawing tangents from <span class="math notranslate nohighlight">\(O\)</span> to <span class="math notranslate nohighlight">\(\Gamma\)</span> (<em>Euclid III.17 / III.36</em>)!</p>
+        <p>Compare Petersen’s <strong>Problem 238</strong> (<em>p. 44</em>: circle through two points <span class="math notranslate nohighlight">\(A, B\)</span> tangent to circle <span class="math notranslate nohighlight">\(\Gamma\)</span>) with lengthy coordinate derivations: drawing <em>any</em> auxiliary circle through <span class="math notranslate nohighlight">\(A, B\)</span> cutting <span class="math notranslate nohighlight">\(\Gamma\)</span> in <span class="math notranslate nohighlight">\(C, D\)</span> invokes <strong>Locus p</strong> (<a class="term-ref glossary-term" id="occ-term-radical-axis-1" href="../../glossary.html#term-radical-axis" data-term="radical-axis" title="Glossary: Petersen’s heuristic starting rule (p. 4): assume the construction problem already solved, draw a figure representing the solved…">radical axis</a> theorem) to pinpoint the radical centre <span class="math notranslate nohighlight">\(O = AB \cap CD\)</span> in three steps, reducing circle tangency to drawing tangents from <span class="math notranslate nohighlight">\(O\)</span> to <span class="math notranslate nohighlight">\(\Gamma\)</span> (<span class="xref std std-ref">Euclid III.17</span> / <span class="xref std std-ref">III.36</span>)!</p>
         </section>
         <section class="level-3" id="exact-geometor-model-realization-equal-chords-line-locus">
         <h3>3. Exact <code class="docutils literal notranslate"><span class="pre">geometor.model</span></code> Realization: <code class="docutils literal notranslate"><span class="pre">equal_chords_line_locus</span></code><a class="headerlink" href="#exact-geometor-model-realization-equal-chords-line-locus" title="Link to this heading">¶</a></h3>
         <p>In <a class="reference internal" href="../../../modules/api/geometor/petersen/constructions/index.html#geometor.petersen.constructions.equal_chords_line_locus" title="geometor.petersen.constructions.equal_chords_line_locus"><code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.petersen.constructions.equal_chords_line_locus()</span></code></a> (<em>Problem 220, p. 42</em>), we set outer circle <span class="math notranslate nohighlight">\((O, 17)\)</span> with desired chord length <span class="math notranslate nohighlight">\(L = 16\)</span> (<span class="math notranslate nohighlight">\(c = 8\)</span>) and external point <span class="math notranslate nohighlight">\(P = (25, 0)\)</span>:</p>
         <ul class="simple">
         <li><p>Concentric envelope radius <span class="math notranslate nohighlight">\(r = \sqrt{17^2 - 8^2} = 15\)</span> (Pythagorean <span class="math notranslate nohighlight">\(8\text{–}15\text{–}17\)</span> triple);</p></li>
-        <li><p>Euclid III.17 Thales semicircle on <span class="math notranslate nohighlight">\(OP\)</span> yields rational contact points <span class="math notranslate nohighlight">\(T_1 = (9, -12)\)</span> and <span class="math notranslate nohighlight">\(T_2 = (9, 12)\)</span> (<span class="math notranslate nohighlight">\(9\text{–}12\text{–}15\text{–}20\text{–}25\)</span> right-triangle cascade);</p></li>
+        <li><p><span class="xref std std-ref">Euclid III.17</span> Thales semicircle on <span class="math notranslate nohighlight">\(OP\)</span> yields rational contact points <span class="math notranslate nohighlight">\(T_1 = (9, -12)\)</span> and <span class="math notranslate nohighlight">\(T_2 = (9, 12)\)</span> (<span class="math notranslate nohighlight">\(9\text{–}12\text{–}15\text{–}20\text{–}25\)</span> right-triangle cascade);</p></li>
         <li><p>Tangent <span class="math notranslate nohighlight">\([P, T_1]\)</span> cuts <span class="math notranslate nohighlight">\((O, 17)\)</span> in <span class="math notranslate nohighlight">\(X_1 = (\tfrac{13}{5}, -\tfrac{84}{5})\)</span> and <span class="math notranslate nohighlight">\(Y_1 = (\tfrac{77}{5}, -\tfrac{36}{5})\)</span>, with exact chord quadrance <span class="math notranslate nohighlight">\((\tfrac{64}{5})^2 + (\tfrac{48}{5})^2 = \tfrac{6400}{25} = 256 = 16^2\)</span>.</p></li>
         </ul>
         </section>
@@ -252,8 +252,14 @@
             <a class="book-nav-btn" href="../../ch_02_transformation/index.html" title="Chapter II — Transformation of the Figure"><span class="nav-label">Next</span> &rarr;</a>
           </div>
           <nav class="book-footer-folios" aria-label="Source Folios">
-            <span class="book-footer-folios-label">Folio</span>
+            <span class="book-footer-folios-label">Folios</span>
             <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0058.png" target="_blank" rel="noopener" title="View Folio 0058 (p. 42) PNG" data-folio="0058">0058</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0059.png" target="_blank" rel="noopener" title="View Folio 0059 (p. 43) PNG" data-folio="0059">0059</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0060.png" target="_blank" rel="noopener" title="View Folio 0060 (p. 44) PNG" data-folio="0060">0060</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0061.png" target="_blank" rel="noopener" title="View Folio 0061 (p. 45) PNG" data-folio="0061">0061</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0062.png" target="_blank" rel="noopener" title="View Folio 0062 (p. 46) PNG" data-folio="0062">0062</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0063.png" target="_blank" rel="noopener" title="View Folio 0063 (p. 47) PNG" data-folio="0063">0063</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0064.png" target="_blank" rel="noopener" title="View Folio 0064 (p. 48) PNG" data-folio="0064">0064</a>
           </nav>
         </div>
       </footer>
@@ -360,7 +366,7 @@
 
   <script src="../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../_static/documentation_options.js?v=37f418d5"></script>
+  <script src="../../../_static/documentation_options.js?v=000c92bf"></script>
   <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../_static/js/collection_controls.js?v=aec22690"></script>

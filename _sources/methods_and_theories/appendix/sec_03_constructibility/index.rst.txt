@@ -3,6 +3,7 @@
 :folio: 0120
 :folios: 0120, 0121, 0122, 0123, 0124
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Proves that straightedge-and-compass solvability is equivalent to iterated quadratic radical towers, demonstrating the impossibility of angle trisection, cube duplication, and non-quadratic problems (Problems 407–410).
 
 .. _petersen-appendix-sec_03_constructibility:
 .. _petersen-appendix-sec_03_constructibility-en:

@@ -105,7 +105,7 @@ Chapter I.A, Loci f & g (pp. 11–12) — Circle of Apollonius (PA : PB = m : n)
 * **Section Track**: :ref:`English <petersen-ch_01_loci-sec_01_loci_of_points-en>` · :ref:`Summary <petersen-ch_01_loci-sec_01_loci_of_points-summary>` · :ref:`Notes <petersen-ch_01_loci-sec_01_loci_of_points-notes>`
 * **Petersen 1879 Problems**: 20, 21, 22, 45, 47, 48
 * **Executable SymPy Constructor**: :func:`~geometor.petersen.constructions.apollonius_two_loci`
-* **Theoretical Essence**: Proves via internal and external angle bisectors PC, PC1 (Euclid VI.3) that PA : PB = m : n traces the circle on harmonic diameter CC1 where (A, B; C, C1) = -1, dualized for two lines in Locus g (harmonical rays).
+* **Theoretical Essence**: Proves via internal and external angle bisectors PC, PC1 (:ref:`Euclid VI.3 <euclid:vi.3>`) that PA : PB = m : n traces the circle on harmonic diameter CC1 where (A, B; C, C1) = -1, dualized for two lines in Locus g (harmonical rays).
 
 **Cross-Repository Canon Realizations**:
 
