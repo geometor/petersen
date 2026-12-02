@@ -1,9 +1,10 @@
+:layout: book
+:type: book
 :navigation: header
 :order: 1
-:type: book
 :nav_title: Methods and Theories
 :breadcrumb_title: Methods and Theories
-:layout: book
+:title: Methods and Theories for Geometrical Constructions
 :book_title: Methods and Theories for Geometrical Constructions
 :book_subtitle: Julius Petersen (1866 / tr. Sophus Haagensen, 1879)
 :author: Julius Petersen
