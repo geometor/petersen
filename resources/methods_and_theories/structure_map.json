@@ -658,5 +658,114 @@
       "kind": "archive_boilerplate",
       "note": "BSB MDZ digitization colophon (urn:nbn:de:bvb:12-bsb11390623-8)"
     }
-  }
+  },
+  "collections": [
+    {
+      "path": "appendix",
+      "meta": {
+        "layout": "book",
+        "order": "5",
+        "title": "Appendix — Additions",
+        "folio": "0111",
+        "excerpt": "Extends Petersen's constructive framework in three appendices: curvilinear arc-polygon angle sums, systems of circles with Monge's theorem and Apollonius's problem, and algebraic quadratic constructibility.",
+        "card_image": "methods_and_theories/appendix/sec_02_circle_systems/0115.g1.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "petersen-appendix",
+        "petersen-appendix-en"
+      ],
+      "title": "Appendix — Additions",
+      "rubric": "Zusätze (pp. 95–112)",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "ch_01_loci",
+      "meta": {
+        "layout": "book",
+        "order": "2",
+        "title": "Chapter I — Geometrical Loci",
+        "folio": "0021",
+        "excerpt": "Develops the Method of Two Loci across Problems 1–245, covering elementary point loci (a–k), curve multiplication, similitude, circle inversion, general loci, and tangential line envelopes (l–p).",
+        "card_image": "_static/figures/unit02-apollonius-two-loci.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "petersen-ch_01_loci",
+        "petersen-ch_01_loci-en"
+      ],
+      "title": "Chapter I — Geometrical Loci",
+      "rubric": "Erstes Kapitel: Geometrische Oerter (pp. 5–48)",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "ch_02_transformation",
+      "meta": {
+        "layout": "book",
+        "order": "3",
+        "title": "Chapter II — Transformation of the Figure",
+        "folio": "0065",
+        "excerpt": "Gathers separated geometric data into solvable triangles via rigid figure transformations across Problems 246–348: parallel translation, replacing (Umlegung), and axial reflection.",
+        "card_image": "_static/figures/unit04-trapezoid-translation.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "petersen-ch_02_transformation",
+        "petersen-ch_02_transformation-en"
+      ],
+      "title": "Chapter II — Transformation of the Figure",
+      "rubric": "Zweites Kapitel: Umformung der Figur (pp. 49–69)",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "",
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "navigation": "header",
+        "order": "1",
+        "nav_title": "Methods and Theories",
+        "breadcrumb_title": "Methods and Theories",
+        "title": "Methods and Theories for Geometrical Constructions",
+        "book_title": "Methods and Theories for Geometrical Constructions",
+        "book_subtitle": "Julius Petersen (1866 / tr. Sophus Haagensen, 1879)",
+        "author": "Julius Petersen",
+        "year": "1879",
+        "tracks": "English: index | German: title-de",
+        "kicker": "Authorized English Edition · 1879 · 3 Chapters + Appendix · 410 Problems",
+        "description": "Petersen's systematic manual of ruler-and-compass problem solving, uniting geometric loci, transformations, rotational symmetry, and inversion across 410 problems.",
+        "card_image": "_static/figures/unit02-apollonius-two-loci.svg"
+      },
+      "anchors": [
+        "methods-and-theories-index"
+      ],
+      "title": "Methods and Theories for Geometrical Constructions",
+      "rubric": "Applied to 410 Problems — Julius Petersen (1866 / 1879)",
+      "title_page_lines": [
+        "| **Author:** :person:`Julius Petersen <petersen>` (1839–1910)",
+        "| **Translator:** :person:`Sophus Haagensen <haagensen>` (Cand. Polyt. C.E., 1879)",
+        "| **First Danish Edition (1866):** *Methoder og Theorier til Løsning af geometriske Konstruktionsopgaver*, Karl Schønbergs Forlag, Kjøbenhavn, 1866 (2nd rev. ed., Andr. Fred. Høst & Søns Forlag, 1879)",
+        "| **Authorized English Edition (1879):** Andr. Fred. Høst & Son, Copenhagen / Sampson Low, Marston, Searle & Rivington, London, 1879 (Public Domain)",
+        "| **GEOMETOR Digital Edition:** Synchronized 4-track edition (*English 1879 · German 1879 · Summary · Notes*) curated within the GEOMETOR canon"
+      ],
+      "intro": ".. epigraph::\n\n   “Method is my principal object. It has been my endeavour to systematize these methods and display them in clear, elementary form so that the beginner may learn how to attack a proposed problem methodically rather than by blind trial.”\n\n   — :person:`Julius Petersen <petersen>`, :cite:`*Methods and Theories*, Preface (1879) <petersen:1879>`, pp. 1–2\n\n----\n\n.. _table-of-contents:",
+      "separator_before_collection": false,
+      "collection_heading": "Table of Contents",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\n.. _scholarly-apparatus:\n\nScholarly Apparatus\n-------------------\n\n* :ref:`Petersen Master Cross-Repository Concordance <concordance>` — Mapping Petersen's heuristic loci, transformations, circle systems, and constructibility criteria across ``geometor/altshiller-court``, ``geometor/euclid``, ``geometor/elements``, ``geometor/hilbert``, ``geometor/pappus``, ``geometor/lemoine``, and ``geometor/etc``.\n* :ref:`Systematic Bibliography <bibliography>` — Primary Danish/English/French/German editions, classical treatises, and modern heuristic descendants.\n* :ref:`People <persons>` — Ancient and modern geometers cited across the 410 problems and commentary.\n* :ref:`Technical Glossary of Constructive Geometry <glossary>` — Bilingual Danish/English/Greek analytical and transformational vocabulary.\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Scholarly Apparatus\n\n   concordance\n   people/index\n   glossary\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title Pages\n\n   title-de"
+      ]
+    }
+  ]
 }

@@ -1,5 +1,6 @@
 :layout: book
 :order: 2
+:title: Chapter I — Geometrical Loci
 :folio: 0021
 :excerpt: Develops the Method of Two Loci across Problems 1–245, covering elementary point loci (a–k), curve multiplication, similitude, circle inversion, general loci, and tangential line envelopes (l–p).
 :card_image: _static/figures/unit02-apollonius-two-loci.svg
