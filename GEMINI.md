@@ -33,9 +33,9 @@ Scholarly 3-Track Digital Scriptorium Book Codex, calibrated `.euclid-graphic` S
 - `src/geometor/petersen/concordance.py`: Structured apparatus loader (`ConcordanceEntry`, `PetersenApparatus`, `load_apparatus`).
 - `src/geometor/petersen/units_en.py` & `units_commentary.py`: Optically verified 1879 English edition tracks plus structured Summary & Notes commentary across all 7 units.
 - `src/geometor/petersen/compile_codex.py` & `__main__.py`: Deterministic compiler for the 4-track Book Codex (`index.rst`, `de.rst`, `summary.rst`, `notes.rst`), apparatus RSTs, and `.euclid-graphic` SVGs (`python -m geometor.petersen build`).
-- `src/geometor/petersen/assemble.py`: Auditable folio-to-codex compiler assembling all 117 visually verified 1879 German Fischer-Benzon folio transcriptions (`resources/methods_and_theories/folios/<NNNN>.{rst,notes.rst,json}`, `structure_map.json`, `resources/folio_reviews.json`) into `title-de.rst`, all 14 `de.rst` sections, synchronized folio milestones, and GitHub provenance tables.
+- `src/geometor/petersen/assemble.py`: 100% source-first auditable folio-to-codex compiler compiling every file in `docsrc/methods_and_theories/` (101 files total) directly from `resources/methods_and_theories/` (`structure_map.json`, untouched `folios/` with 117 visually verified 1879 German Fischer-Benzon transcriptions + 13 calibrated `.g*.svg` plates, `en/`, `summaries/`, provenance-free `notes/`, `glossary.json`, and `apparatus/`).
 - `demos/`: Five standalone Rich CLI scripts showcasing exact coordinates, Rational Trigonometry invariants, and `.euclid-graphic` SVG export.
-- `resources/methods_and_theories/`: Canonical JSON apparatus (`concordance.json`, `persons.json`, `citations.json`, `glossary.json`, `sources_manifest.json`).
+- `resources/methods_and_theories/`: Canonical source-first edition tree (`folios/`, `en/`, `summaries/`, `notes/`, `apparatus/`, `structure_map.json`, `concordance.json`, `persons.json`, `citations.json`, `glossary.json`, `sources_manifest.json`).
 
 ---
 

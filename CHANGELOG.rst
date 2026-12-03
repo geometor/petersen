@@ -2,6 +2,12 @@
 changelog
 =========
 
+0.2.4 (2026-12-03)
+------------------
+
+- **100% Canonical Source-First Digital Scriptorium Architecture**: Migrated all non-folio Book Codex tracks and apparatus sources into canonical sibling directories under ``resources/methods_and_theories/`` (``en/`` for all 14 English tracks, ``summaries/`` for all 4 container + 14 unit summaries, ``notes/`` for all 14 provenance-free editorial notes files, and ``apparatus/`` for ``concordance.rst`` and ``people/*.rst``, alongside ``glossary.json``, ``structure_map.json``, and untouched ``folios/``).
+- **Full Deterministic Assembly & Idempotence Verification**: Upgraded ``src/geometor/petersen/assemble.py`` so ``publish assemble`` deterministically rebuilds 100% of ``docsrc/methods_and_theories/`` (all 101 files: 4 ``.. collection::`` containers, 4 container summaries, ``title-de.rst``, 14 units × 4 tracks, 13 calibrated ``.g*.svg`` plates, ``glossary.rst``, ``concordance.rst``, and 21 ``people/*.rst`` pages) with exact ``--check`` diff & orphan detection, verified by full scratch-rebuild and idempotence tests in ``tests/test_assemble.py``.
+
 0.2.3 (2026-12-01)
 ------------------
 
