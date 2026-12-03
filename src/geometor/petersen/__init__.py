@@ -9,7 +9,7 @@ Authorized German Edition translated by R. von Fischer-Benzon, 1879).
 
 from __future__ import annotations
 
-__version__ = "0.2.3"
+__version__ = "0.2.4"
 
 from geometor.petersen.compile_codex import build_codex, export_all_figures
 from geometor.petersen.concordance import (
