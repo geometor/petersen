@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/petersen/modules/api/geometor/petersen/assemble/" />
-  <meta name="description" content="Auditable folio-to-codex assembly pipeline for GEOMETOR Petersen." />
+  <meta name="description" content="Auditable source-first folio-to-codex assembly pipeline for GEOMETOR Petersen." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="geometor.petersen.assemble — Julius Petersen • GEOMETOR" />
-  <meta property="og:description" content="Auditable folio-to-codex assembly pipeline for GEOMETOR Petersen." />
+  <meta property="og:description" content="Auditable source-first folio-to-codex assembly pipeline for GEOMETOR Petersen." />
   <meta property="og:url" content="https://geometor.github.io/petersen/modules/api/geometor/petersen/assemble/" />
   <meta property="og:image" content="https://geometor.github.io/petersen/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="Julius Petersen — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="geometor.petersen.assemble — Julius Petersen • GEOMETOR" />
-  <meta name="twitter:description" content="Auditable folio-to-codex assembly pipeline for GEOMETOR Petersen." />
+  <meta name="twitter:description" content="Auditable source-first folio-to-codex assembly pipeline for GEOMETOR Petersen." />
   <meta name="twitter:image" content="https://geometor.github.io/petersen/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="Julius Petersen — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -106,16 +106,23 @@
       <div class="content body book-content" role="main">
         <section class="level-1" id="module-geometor.petersen.assemble">
         <span id="geometor-petersen-assemble"></span><h1>geometor.petersen.assemble<a class="headerlink" href="#module-geometor.petersen.assemble" title="Link to this heading">¶</a></h1>
-        <p>Auditable folio-to-codex assembly pipeline for GEOMETOR Petersen.</p>
-        <p>Compiles the 117 visually verified 1879 German Fischer-Benzon folio
-        transcriptions under <code class="docutils literal notranslate"><span class="pre">resources/methods_and_theories/folios/</span></code> into
-        <code class="docutils literal notranslate"><span class="pre">title-de.rst</span></code> and all 14 canonical Book Codex <code class="docutils literal notranslate"><span class="pre">de.rst</span></code> sections under
-        <code class="docutils literal notranslate"><span class="pre">docsrc/methods_and_theories/</span></code>, synchronizes all 13 paired archival plates
-        (<code class="docutils literal notranslate"><span class="pre">.g*.png</span></code> + <code class="docutils literal notranslate"><span class="pre">.g*.svg</span></code>), synchronizes English/German folio milestones, and
-        injects live GitHub scholar-audit provenance tables into every section’s
-        <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code>.</p>
+        <p>Auditable source-first folio-to-codex assembly pipeline for GEOMETOR Petersen.</p>
+        <p>Deterministically compiles 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/methods_and_theories/</span></code> directly from
+        canonical sources under <code class="docutils literal notranslate"><span class="pre">resources/methods_and_theories/</span></code>:</p>
+        <ul class="simple">
+        <li><p><code class="docutils literal notranslate"><span class="pre">structure_map.json[&quot;collections&quot;]</span></code> -&gt; all 4 <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> container <code class="docutils literal notranslate"><span class="pre">index.rst</span></code> pages</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">folios/</span></code> (129 scans, 117 visually verified 1879 German Fischer-Benzon transcriptions,
+        11 graphic manifests, 13 calibrated <code class="docutils literal notranslate"><span class="pre">.g*.svg</span></code> plates) -&gt; <code class="docutils literal notranslate"><span class="pre">title-de.rst</span></code>, all 14 <code class="docutils literal notranslate"><span class="pre">de.rst</span></code>
+        tracks, all 13 co-located vector graphics, and GitHub scholar-audit provenance tables</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">en/</span></code> -&gt; all 14 English <code class="docutils literal notranslate"><span class="pre">index.rst</span></code> tracks (with synchronized <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> frontmatter)</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">summaries/</span></code> -&gt; all 18 <code class="docutils literal notranslate"><span class="pre">summary.rst</span></code> tracks (4 containers + 14 leaf units)</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">notes/</span></code> -&gt; all 14 editorial <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> tracks combined with freshly rendered provenance tables</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">glossary.json</span></code> + <code class="docutils literal notranslate"><span class="pre">apparatus/</span></code> -&gt; <code class="docutils literal notranslate"><span class="pre">glossary.rst</span></code>, <code class="docutils literal notranslate"><span class="pre">concordance.rst</span></code>, and <code class="docutils literal notranslate"><span class="pre">people/*.rst</span></code></p></li>
+        </ul>
         <p>Usage:</p>
-        <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">geometor</span><span class="o">.</span><span class="n">petersen</span><span class="o">.</span><span class="n">assemble</span> <span class="o">--</span><span class="n">check</span>
+        <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">publish</span> <span class="n">assemble</span> <span class="o">--</span><span class="n">repo</span> <span class="o">/</span><span class="n">home</span><span class="o">/</span><span class="n">phi</span><span class="o">/</span><span class="n">PROJECTS</span><span class="o">/</span><span class="n">geometor</span><span class="o">/</span><span class="n">petersen</span> <span class="o">--</span><span class="n">check</span>
+        <span class="n">publish</span> <span class="n">assemble</span> <span class="o">--</span><span class="n">repo</span> <span class="o">/</span><span class="n">home</span><span class="o">/</span><span class="n">phi</span><span class="o">/</span><span class="n">PROJECTS</span><span class="o">/</span><span class="n">geometor</span><span class="o">/</span><span class="n">petersen</span>
+        <span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">geometor</span><span class="o">.</span><span class="n">petersen</span><span class="o">.</span><span class="n">assemble</span> <span class="o">--</span><span class="n">check</span>
         <span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">geometor</span><span class="o">.</span><span class="n">petersen</span><span class="o">.</span><span class="n">assemble</span>
         </pre></div>
         </div>
@@ -136,11 +143,17 @@
         <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.petersen.assemble.collect_edition_folios" title="geometor.petersen.assemble.collect_edition_folios"><code class="xref py py-obj docutils literal notranslate"><span class="pre">collect_edition_folios</span></code></a>(repo_root) → dict[str, list[photon_platform.publish.folio_assemble.FolioRecord]]</p></td>
         <td><p>Load all transcribed content folios and group them by canonical relative unit ID.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.petersen.assemble.inject_provenance_into_notes" title="geometor.petersen.assemble.inject_provenance_into_notes"><code class="xref py py-obj docutils literal notranslate"><span class="pre">inject_provenance_into_notes</span></code></a>(notes_path, folios, *, ...) → str</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.petersen.assemble.compose_notes_rst" title="geometor.petersen.assemble.compose_notes_rst"><code class="xref py py-obj docutils literal notranslate"><span class="pre">compose_notes_rst</span></code></a>(notes_prose, folios, *, repo_root, ...) → str</p></td>
+        <td><p>Combine editorial notes prose with a freshly rendered GitHub scholar-audit provenance table.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.petersen.assemble.inject_provenance_into_notes" title="geometor.petersen.assemble.inject_provenance_into_notes"><code class="xref py py-obj docutils literal notranslate"><span class="pre">inject_provenance_into_notes</span></code></a>(notes_path, folios, *, ...) → str</p></td>
         <td><p>Insert or refresh the GitHub scholar-audit provenance table in <code class="docutils literal notranslate"><span class="pre">notes_path</span></code>.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.petersen.assemble.assemble_edition" title="geometor.petersen.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, write]) → dict[str, Any]</p></td>
-        <td><p>Audit and compile <code class="docutils literal notranslate"><span class="pre">title-de.rst</span></code> and all 14 German leaves of Petersen (1879).</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.petersen.assemble.render_glossary_rst" title="geometor.petersen.assemble.render_glossary_rst"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_glossary_rst</span></code></a>(glossary_json_path) → str</p></td>
+        <td><p>Deterministically compile <code class="docutils literal notranslate"><span class="pre">docsrc/methods_and_theories/glossary.rst</span></code> from <code class="docutils literal notranslate"><span class="pre">glossary.json</span></code>.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.petersen.assemble.assemble_edition" title="geometor.petersen.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, write, notes_only]) → dict[str, Any]</p></td>
+        <td><p>Audit and deterministically compile 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/methods_and_theories/</span></code> from source.</p></td>
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.petersen.assemble.main" title="geometor.petersen.assemble.main"><code class="xref py py-obj docutils literal notranslate"><span class="pre">main</span></code></a>([argv]) → int</p></td>
         <td><p>CLI entry point for the GEOMETOR Petersen auditable folio assembler.</p></td>
@@ -162,15 +175,27 @@
         </dd></dl>
 
         <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.petersen.assemble.compose_notes_rst">
+        <span class="sig-prename descclassname"><span class="pre">geometor.petersen.assemble.</span></span><span class="sig-name descname"><span class="pre">compose_notes_rst</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">notes_prose</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">folios</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">photon_platform.publish.folio_assemble.FolioRecord</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit_rel_docsrc</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#geometor.petersen.assemble.compose_notes_rst" title="Link to this definition">¶</a></dt>
+        <dd><p>Combine editorial notes prose with a freshly rendered GitHub scholar-audit provenance table.</p>
+        </dd></dl>
+
+        <dl class="py function">
         <dt class="sig sig-object py" id="geometor.petersen.assemble.inject_provenance_into_notes">
         <span class="sig-prename descclassname"><span class="pre">geometor.petersen.assemble.</span></span><span class="sig-name descname"><span class="pre">inject_provenance_into_notes</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">notes_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">folios</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">photon_platform.publish.folio_assemble.FolioRecord</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit_rel_docsrc</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#geometor.petersen.assemble.inject_provenance_into_notes" title="Link to this definition">¶</a></dt>
         <dd><p>Insert or refresh the GitHub scholar-audit provenance table in <code class="docutils literal notranslate"><span class="pre">notes_path</span></code>.</p>
         </dd></dl>
 
         <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.petersen.assemble.render_glossary_rst">
+        <span class="sig-prename descclassname"><span class="pre">geometor.petersen.assemble.</span></span><span class="sig-name descname"><span class="pre">render_glossary_rst</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">glossary_json_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#geometor.petersen.assemble.render_glossary_rst" title="Link to this definition">¶</a></dt>
+        <dd><p>Deterministically compile <code class="docutils literal notranslate"><span class="pre">docsrc/methods_and_theories/glossary.rst</span></code> from <code class="docutils literal notranslate"><span class="pre">glossary.json</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
         <dt class="sig sig-object py" id="geometor.petersen.assemble.assemble_edition">
-        <span class="sig-prename descclassname"><span class="pre">geometor.petersen.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.petersen.assemble.assemble_edition" title="Link to this definition">¶</a></dt>
-        <dd><p>Audit and compile <code class="docutils literal notranslate"><span class="pre">title-de.rst</span></code> and all 14 German leaves of Petersen (1879).</p>
+        <span class="sig-prename descclassname"><span class="pre">geometor.petersen.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">notes_only</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.petersen.assemble.assemble_edition" title="Link to this definition">¶</a></dt>
+        <dd><p>Audit and deterministically compile 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/methods_and_theories/</span></code> from source.</p>
         </dd></dl>
 
         <dl class="py function">
@@ -279,7 +304,7 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=a47416a6"></script>
+  <script src="../../../../../_static/documentation_options.js?v=6ffd866b"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>

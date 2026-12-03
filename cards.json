@@ -2503,7 +2503,7 @@
       "title": "geometor.petersen.assemble",
       "url": "https://geometor.github.io/petersen/modules/api/geometor/petersen/assemble/",
       "kicker": "GEOMETOR • petersen",
-      "description": "Auditable folio-to-codex assembly pipeline for GEOMETOR Petersen.",
+      "description": "Auditable source-first folio-to-codex assembly pipeline for GEOMETOR Petersen.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
       "image_alt": "geometor.petersen.assemble"
