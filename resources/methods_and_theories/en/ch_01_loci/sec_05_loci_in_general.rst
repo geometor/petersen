@@ -1,5 +1,7 @@
 :layout: book
 :order: 5
+:title: Geometrical Loci in General
+:breadcrumb_title: Geometrical Loci in General
 :folio: 0055
 :folios: 0055, 0056, 0057, 0058
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -8,8 +10,8 @@
 .. _petersen-ch_01_loci-sec_05_loci_in_general:
 .. _petersen-ch_01_loci-sec_05_loci_in_general-en:
 
-Section 5: Geometrical Loci in General
-======================================
+Geometrical Loci in General
+===========================
 
 .. rubric:: Julius Petersen — *Methods and Theories* (Authorized Translation by Sophus Haagensen, 1879 · pp. 39–41)
 

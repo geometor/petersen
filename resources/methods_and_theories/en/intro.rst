@@ -1,5 +1,7 @@
 :layout: book
 :order: 1
+:title: Preface and Introduction
+:breadcrumb_title: Preface and Introduction
 :folio: 0017
 :folios: 0017, 0018, 0019, 0020
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -11,10 +13,10 @@
 .. _petersen-intro-en:
 .. _petersen-unit-01-anatomy-of-construction-en:
 
-Preface & Introduction — The Four-Stage Anatomy of Construction
-===============================================================
+Preface and Introduction
+========================
 
-.. rubric:: Julius Petersen — *Methods and Theories* (Authorized Translation by Sophus Haagensen, 1879 · pp. 1–6 (with Problem 42, p. 15))
+.. rubric:: Julius Petersen — *Methods and Theories* (Authorized Translation by Sophus Haagensen, 1879 · pp. 1–6)
 
 .. contents:: In This Section
    :local:
@@ -23,8 +25,8 @@ Preface & Introduction — The Four-Stage Anatomy of Construction
 
 .. _petersen-en-preface:
 
-Preface (1879)
---------------
+Preface
+-------
 
 *[p. 1]* Experience proves that it is difficult for the majority of pupils to trace the connection between geometrical theorems and their application to :term:`problems of construction <determinate-problem>`. Indeed there exists a great many *methods* for the solution of problems, which the intelligent student gradually discovers by working through a major collection of examples; by way of experiment however he makes progress only with great sacrifice of time and comes strictly speaking no further than throwing light upon certain groups of problems, while the domains which have not been illustrated by examples remain enveloped in complete darkness.
 
@@ -41,8 +43,8 @@ This inconvenience is not due to the nature of geometry itself. On the contrary,
 
 .. _petersen-en-intro:
 
-Introduction — The Four-Stage Anatomy of Construction
------------------------------------------------------
+Introduction
+------------
 
 *[p. 3]* Propositions in geometry present themselves under two distinct forms. Either they express that a figure, drawn in a certain manner, satisfies certain conditions, or they demand that a figure shall be drawn *so that* it may satisfy certain given conditions. In the former case we have **the theorem**; in the latter, **the problem of construction**.
 

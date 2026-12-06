@@ -1,12 +1,14 @@
 :layout: book
 :order: 2
+:title: Systems of Circles — Summary
+:breadcrumb_title: Systems of Circles — Summary
 :folio: 0114
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-appendix-sec_02_circle_systems-summary:
 
-Section 2: Systems of Circles — Summary
-=======================================
+Systems of Circles — Summary
+============================
 
 .. rubric:: Structural & Heuristic Overview — *Systeme von Kreisen / Cirkelsystemer* (pp. 98–103 · Problems 403–406)
 

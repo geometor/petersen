@@ -1,13 +1,15 @@
 :layout: book
 :order: 6
+:title: B. Geometrical Loci for Lines — Summary
+:breadcrumb_title: B. Geometrical Loci for Lines — Summary
 :folio: 0058
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_06_loci_of_lines-summary:
 .. _petersen-unit-03-loci-of-lines-summary:
 
-Section 6: B. Geometrical Loci for Lines (Loci l–p) — Summary
-=============================================================
+B. Geometrical Loci for Lines — Summary
+=======================================
 
 .. rubric:: Structural & Heuristic Overview — *Geometriske Steder for Linier (l–p)* (pp. 42–48 · Problems 220–245)
 

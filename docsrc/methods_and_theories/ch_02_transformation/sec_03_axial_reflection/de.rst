@@ -3,15 +3,14 @@
 :order: 3
 :folio: 0081
 :folios: 0081, 0082, 0083, 0084, 0085
+:title: Drehung um eine Axe
+:breadcrumb_title: Drehung um eine Axe
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_02_transformation-sec_03_axial_reflection-de:
 
-Section 3: C. Revolution Around an Axis (Axial Reflection) (Deutsch, 1879)
-==========================================================================
-
 Drehung um eine Axe
---------------------
+===================
 
 ist nur ein besonderer Fall der Umlegung, aber sie wird so oft angewandt, dass sie verdient besonders hervorgehoben zu werden. Man sucht durch diese dieselben Vortheile zu erreichen, indem man einen Theil der Figur sich um eine gerade Linie drehen lässt, so dass die beiden Lagen mit Beziehung auf diese symmetrisch werden. Hierdurch löst man zum Beispiel leicht die allgemeine Aufgabe:
 

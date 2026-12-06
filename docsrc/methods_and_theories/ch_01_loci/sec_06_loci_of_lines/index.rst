@@ -1,5 +1,7 @@
 :layout: book
 :order: 6
+:title: B. Geometrical Loci for Lines
+:breadcrumb_title: B. Geometrical Loci for Lines
 :folio: 0058
 :folios: 0058, 0059, 0060, 0061, 0062, 0063, 0064
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -11,8 +13,8 @@
 .. _petersen-ch_01_loci-sec_06_loci_of_lines-en:
 .. _petersen-unit-03-loci-of-lines-en:
 
-Section 6: B. Geometrical Loci for Lines (Loci l–p)
-===================================================
+B. Geometrical Loci for Lines
+=============================
 
 .. rubric:: Julius Petersen — *Methods and Theories* (Authorized Translation by Sophus Haagensen, 1879 · pp. 42–48)
 

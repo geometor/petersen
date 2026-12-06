@@ -3,15 +3,14 @@
 :order: 3
 :folio: 0044
 :folios: 0044, 0045, 0046, 0047, 0048, 0049, 0050
+:title: Die Aehnlichkeitsmethode
+:breadcrumb_title: Die Aehnlichkeitsmethode
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_03_similitude-de:
 
-Section 3: The Method of Similitude (Deutsch, 1879)
-===================================================
-
-Die Aehnlichkeitsmethode.
--------------------------
+Die Aehnlichkeitsmethode
+========================
 
 Die Methode, welche bei der Multiplication der Curven angewandt wurde, ist mit einbegriffen in eine allgemeinere, die sogenannte Aehnlichkeitsmethode. *Man wendet dieselbe an, sobald man, nach Fortnahme einer der gestellten Bedingungen, ein System von ähnlichen (und ähnlich liegenden) Figuren erhält.* Während bis hieher nach Theilen der Figur gesucht wurde, welche für sich vollständig bestimmt waren, *so hat man nun solche Theile der Figur zu suchen, deren Form bekannt ist.*
 

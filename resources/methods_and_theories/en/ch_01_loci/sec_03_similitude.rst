@@ -1,5 +1,7 @@
 :layout: book
 :order: 3
+:title: The Method of Similitude
+:breadcrumb_title: The Method of Similitude
 :folio: 0044
 :folios: 0044, 0045, 0046, 0047, 0048, 0049, 0050
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -11,8 +13,8 @@
 .. _petersen-ch_01_loci-sec_03_similitude-en:
 .. _petersen-unit-06-method-of-similitude-en:
 
-Section 3: The Method of Similitude
-===================================
+The Method of Similitude
+========================
 
 .. rubric:: Julius Petersen — *Methods and Theories* (Authorized Translation by Sophus Haagensen, 1879 · pp. 28–33)
 

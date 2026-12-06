@@ -1,13 +1,15 @@
 :layout: book
 :order: 3
+:title: On the Possibility of Solving a Given Problem by Straight Edge and Compasses — Notes
+:breadcrumb_title: On the Possibility of Solving a Given Problem by Straight Edge and Compasses — Notes
 :folio: 0120
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-appendix-sec_03_constructibility-notes:
 .. _petersen-unit-07-inversion-and-constructibility-notes:
 
-Section 3: On the Possibility of Solving Problems by Straight Edge and Compasses — Notes
-========================================================================================
+On the Possibility of Solving a Given Problem by Straight Edge and Compasses — Notes
+====================================================================================
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 104–112)
 

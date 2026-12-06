@@ -1,12 +1,14 @@
 :layout: book
 :order: 3
+:title: Revolution Around an Axis — Notes
+:breadcrumb_title: Revolution Around an Axis — Notes
 :folio: 0081
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_02_transformation-sec_03_axial_reflection-notes:
 
-Section 3: C. Revolution Around an Axis (Axial Reflection) — Notes
-==================================================================
+Revolution Around an Axis — Notes
+=================================
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 65–69)
 
@@ -44,40 +46,8 @@ Cross-Repository Concordance Links
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0081``
-     - 65
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0081.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0081.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0081.notes.rst>`_
-   * - ``0082``
-     - 66
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0082.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0082.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0082.notes.rst>`_
-   * - ``0083``
-     - 67
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0083.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0083.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0083.notes.rst>`_
-   * - ``0084``
-     - 68
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0084.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0084.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0084.notes.rst>`_
-   * - ``0085``
-     - 69
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0085.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0085.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0085.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `methods_and_theories/ch_02_transformation/sec_03_axial_reflection <https://github.com/geometor/petersen/blob/main/docsrc/methods_and_theories/ch_02_transformation/sec_03_axial_reflection>`_.
+   **Archival Provenance:** Folios ``0081``–``0085`` (pp. 65–69) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/petersen/tree/main/resources/methods_and_theories/folios>`_ · `Edit this unit <https://github.com/geometor/petersen/tree/main/docsrc/methods_and_theories/ch_02_transformation/sec_03_axial_reflection>`_.
 
 .. END_FOLIO_PROVENANCE

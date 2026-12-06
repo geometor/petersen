@@ -1,13 +1,15 @@
 :layout: book
 :order: 1
+:title: A. Geometrical Loci for Points — Summary
+:breadcrumb_title: A. Geometrical Loci for Points — Summary
 :folio: 0021
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_01_loci_of_points-summary:
 .. _petersen-unit-02-loci-of-points-summary:
 
-Section 1: A. Geometrical Loci for Points (Loci a–k) — Summary
-==============================================================
+A. Geometrical Loci for Points — Summary
+========================================
 
 .. rubric:: Structural & Heuristic Overview — *Geometriske Steder for Punkter (a–k)* (pp. 5–21 · Problems 1–116)
 

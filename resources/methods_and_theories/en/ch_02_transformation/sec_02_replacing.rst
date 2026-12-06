@@ -1,5 +1,7 @@
 :layout: book
 :order: 2
+:title: B. Replacing
+:breadcrumb_title: B. Replacing
 :folio: 0076
 :folios: 0076, 0077, 0078, 0079, 0080, 0081
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -8,8 +10,8 @@
 .. _petersen-ch_02_transformation-sec_02_replacing:
 .. _petersen-ch_02_transformation-sec_02_replacing-en:
 
-Section 2: B. Replacing (Umlegung)
-==================================
+B. Replacing
+============
 
 .. rubric:: Julius Petersen — *Methods and Theories* (Authorized Translation by Sophus Haagensen, 1879 · pp. 60–64)
 

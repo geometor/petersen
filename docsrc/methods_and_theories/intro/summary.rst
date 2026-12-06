@@ -1,13 +1,15 @@
 :layout: book
 :order: 1
+:title: Preface and Introduction — Summary
+:breadcrumb_title: Preface and Introduction — Summary
 :folio: 0017
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-intro-summary:
 .. _petersen-unit-01-anatomy-of-construction-summary:
 
-Preface & Introduction — The Four-Stage Anatomy of Construction — Summary
-=========================================================================
+Preface and Introduction — Summary
+==================================
 
 .. rubric:: Structural & Heuristic Overview — *Forord og Indledning — Analyse, Konstruktion, Bevis og Diskussion* (pp. 1–6 (with Problem 42, p. 15) · Foundations & Problem 42)
 

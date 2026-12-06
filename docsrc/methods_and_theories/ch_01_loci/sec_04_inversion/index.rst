@@ -1,5 +1,7 @@
 :layout: book
 :order: 4
+:title: Inverse Figures
+:breadcrumb_title: Inverse Figures
 :folio: 0050
 :folios: 0050, 0051, 0052, 0053, 0054, 0055
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,8 +12,8 @@
 .. _petersen-ch_01_loci-sec_04_inversion:
 .. _petersen-ch_01_loci-sec_04_inversion-en:
 
-Section 4: Inverse Figures
-==========================
+Inverse Figures
+===============
 
 .. rubric:: Julius Petersen — *Methods and Theories* (Authorized Translation by Sophus Haagensen, 1879 · pp. 34–38)
 

@@ -1,12 +1,14 @@
 :layout: book
 :order: 2
+:title: Multiplication of Curves — Notes
+:breadcrumb_title: Multiplication of Curves — Notes
 :folio: 0038
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_02_multiplication-notes:
 
-Section 2: Multiplication of Curves — Notes
-===========================================
+Multiplication of Curves — Notes
+================================
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 22–27)
 

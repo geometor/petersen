@@ -1,13 +1,15 @@
 :layout: book
 :order: 3
+:title: On the Possibility of Solving a Given Problem by Straight Edge and Compasses — Summary
+:breadcrumb_title: On the Possibility of Solving a Given Problem by Straight Edge and Compasses — Summary
 :folio: 0120
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-appendix-sec_03_constructibility-summary:
 .. _petersen-unit-07-inversion-and-constructibility-summary:
 
-Section 3: On the Possibility of Solving Problems by Straight Edge and Compasses — Summary
-==========================================================================================
+On the Possibility of Solving a Given Problem by Straight Edge and Compasses — Summary
+======================================================================================
 
 .. rubric:: Structural & Heuristic Overview — *Ueber die Möglichkeit von Konstruktionen mit Lineal und Zirkel* (pp. 104–112 · Problems 407–410)
 

@@ -1,12 +1,14 @@
 :layout: book
 :order: 1
+:title: On the Intersection of Circular Arcs — Notes
+:breadcrumb_title: On the Intersection of Circular Arcs — Notes
 :folio: 0111
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-appendix-sec_01_circle_arcs-notes:
 
-Section 1: On the Intersection of Circular Arcs — Notes
-=======================================================
+On the Intersection of Circular Arcs — Notes
+============================================
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 95–97)
 

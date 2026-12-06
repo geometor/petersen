@@ -3,15 +3,14 @@
 :order: 4
 :folio: 0050
 :folios: 0050, 0051, 0052, 0053, 0054, 0055
+:title: Inverse Figuren
+:breadcrumb_title: Inverse Figuren
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_04_inversion-de:
 
-Section 4: Inverse Figures (Deutsch, 1879)
-==========================================
-
-Inverse Figuren.
-----------------
+Inverse Figuren
+===============
 
 Eine Gerade drehe sich um einen festen Punkt :math:`P` (das Inversionscentrum), während zugleich ein beweglicher Punkt :math:`A` der Geraden einer gegebenen Curve :math:`K` folgt. Auf der Geraden bestimme man einen Punkt :math:`A_1` derartig, dass :math:`PA \cdot PA_1 = I`, wo :math:`I` (die Inversionspotenz) constant ist (positiv oder negativ). Der Punkt :math:`A_1` wird dann eine Curve :math:`K_1` beschreiben. Von den Curven :math:`K` und :math:`K_1` heisst die eine die *inverse* Curve der anderen (die transformirte durch reciproke Radien). :math:`A` und :math:`A_1` heissen *correspondirende* Punkte.
 

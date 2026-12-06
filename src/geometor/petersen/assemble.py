@@ -6,10 +6,10 @@ canonical sources under ``resources/methods_and_theories/``:
 * ``structure_map.json["collections"]`` -> all 4 ``.. collection::`` container ``index.rst`` pages
 * ``folios/`` (129 scans, 117 visually verified 1879 German Fischer-Benzon transcriptions,
   11 graphic manifests, 13 calibrated ``.g*.svg`` plates) -> ``title-de.rst``, all 14 ``de.rst``
-  tracks, all 13 co-located vector graphics, and GitHub scholar-audit provenance tables
+  tracks, all 13 co-located vector graphics, and compact GitHub archival provenance colophons
 * ``en/`` -> all 14 English ``index.rst`` tracks (with synchronized ``:folios:`` frontmatter)
 * ``summaries/`` -> all 18 ``summary.rst`` tracks (4 containers + 14 leaf units)
-* ``notes/`` -> all 14 editorial ``notes.rst`` tracks combined with freshly rendered provenance tables
+* ``notes/`` -> all 14 editorial ``notes.rst`` tracks combined with freshly rendered provenance colophons
 * ``glossary.json`` + ``apparatus/`` -> ``glossary.rst``, ``concordance.rst``, and ``people/*.rst``
 
 Usage::
@@ -38,7 +38,7 @@ try:
         load_structure_map,
         migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
         strip_superseded_png_pictures,
         sync_unit_graphics,
     )
@@ -54,7 +54,7 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         load_structure_map,
         migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
         strip_superseded_png_pictures,
         sync_unit_graphics,
     )
@@ -206,8 +206,8 @@ def compose_notes_rst(
     repo_root: Path,
     unit_rel_docsrc: str,
 ) -> str:
-    """Combine editorial notes prose with a freshly rendered GitHub scholar-audit provenance table."""
-    table_rst = render_provenance_table(
+    """Combine editorial notes prose with a freshly rendered GitHub archival provenance colophon."""
+    colophon_rst = render_provenance_colophon(
         folios,
         repo_root=repo_root,
         gh_org="geometor",
@@ -215,7 +215,7 @@ def compose_notes_rst(
         gh_branch="main",
         unit_rel_docsrc=unit_rel_docsrc,
     ).strip()
-    block = f"{PROVENANCE_BEGIN}\n\n{table_rst}\n\n{PROVENANCE_END}\n"
+    block = f"{PROVENANCE_BEGIN}\n\n{colophon_rst}\n\n{PROVENANCE_END}\n"
     if PROVENANCE_BEGIN in notes_prose and PROVENANCE_END in notes_prose:
         pattern = re.compile(
             re.escape(PROVENANCE_BEGIN) + r".*?" + re.escape(PROVENANCE_END) + r"\n?",
@@ -412,7 +412,7 @@ def assemble_edition(
             heading=heading,
             canonical_id="Titel",
             order=None,
-            track_type="de",
+            track_type="book_title",
             rst_class="",
             anchor="methods-and-theories-title-de",
             skip_leading_headings=False,
@@ -420,8 +420,9 @@ def assemble_edition(
         head_meta, rest = compiled_title.split("\n\n", 1)
         extra = "\n".join(
             [
-                ":type: book_title",
-                ":book_title: Methoden und Theorien zur Auflösung geometrischer Constructionsaufgaben",
+                f":title: {heading}",
+                ":breadcrumb_title: Methoden und Theorien",
+                f":book_title: {heading}",
                 ":book_subtitle: Angewandt auf etwa 400 Aufgaben — Dr. Jul. Petersen (Kopenhagen, 1879)",
                 ":author: Julius Petersen",
                 ":tracks: English: index | German: title-de",
@@ -439,6 +440,7 @@ def assemble_edition(
         )
 
     # 3. Compile all 14 canonical units (de.rst, index.rst, summary.rst, notes.rst, graphics)
+    unit_titles_map = smap.get("units") or {}
     units_report: list[dict[str, Any]] = []
     for spec in CANONICAL_SECTIONS:
         rel_unit = spec.rel_path
@@ -451,6 +453,7 @@ def assemble_edition(
         if not folios:
             raise ValueError(f"No transcribed folios found for unit {rel_unit}")
         folio_ids = [r.folio_id for r in folios]
+        unit_meta = unit_titles_map.get(rel_unit) or {}
 
         synced_en: list[str] = []
         synced_graphics: list[str] = []
@@ -458,7 +461,12 @@ def assemble_edition(
         if not notes_only:
             # 3a. German primary witness track from folios/
             slug_anchor = rel_unit.replace("/", "-")
-            heading = f"{spec.title} (Deutsch, 1879)"
+            heading = str(unit_meta.get("title_de") or spec.de_title).strip()
+            if not heading:
+                raise ValueError(f"Missing authentic German title for unit {rel_unit}")
+            breadcrumb_de = str(
+                unit_meta.get("breadcrumb_de") or spec.de_breadcrumb or heading
+            ).strip()
             compiled_de = assemble_unit_folios(
                 folios,
                 edition_slug="",
@@ -468,15 +476,17 @@ def assemble_edition(
                 track_type="de",
                 rst_class="",
                 anchor=f"petersen-{slug_anchor}-de",
-                skip_leading_headings=False,
+                skip_leading_headings=True,
             )
             head_meta, rest = compiled_de.split("\n\n", 1)
-            compiled_de = (
-                head_meta
-                + "\n:tracks: English: index | German: de | Summary: summary | Notes: notes"
-                + "\n\n"
-                + rest
+            de_extra = "\n".join(
+                [
+                    f":title: {heading}",
+                    f":breadcrumb_title: {breadcrumb_de}",
+                    ":tracks: English: index | German: de | Summary: summary | Notes: notes",
+                ]
             )
+            compiled_de = head_meta + "\n" + de_extra + "\n\n" + rest
             expected_paths.add(f"{rel_unit}/de.rst")
             _sync_text_file(
                 de_path,

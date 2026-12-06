@@ -1,12 +1,13 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Chapter I: Geometrical Loci (pp. 5–48)
+:title: Chapter I — Geometrical Loci — Summary
+:breadcrumb_title: Summary
 
 .. _petersen-ch_01_loci-summary:
 
-Summary — Chapter I: Geometrical Loci (pp. 5–48)
-================================================
+Chapter I — Geometrical Loci — Summary
+======================================
 
 .. summary::
 

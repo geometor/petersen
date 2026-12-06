@@ -1,12 +1,13 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Appendix: Additions (pp. 95–108)
+:title: Additions — Summary
+:breadcrumb_title: Summary
 
 .. _petersen-appendix-summary:
 
-Summary — Appendix: Additions (pp. 95–108)
-==========================================
+Additions — Summary
+===================
 
 .. summary::
 

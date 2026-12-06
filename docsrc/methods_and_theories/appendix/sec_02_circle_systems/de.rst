@@ -3,15 +3,14 @@
 :order: 2
 :folio: 0114
 :folios: 0114, 0115, 0116, 0117, 0118, 0119, 0120
+:title: Systeme von Kreisen
+:breadcrumb_title: Systeme von Kreisen
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-appendix-sec_02_circle_systems-de:
 
-Section 2: Systems of Circles (Deutsch, 1879)
-=============================================
-
-Systeme von Kreisen.
---------------------
+Systeme von Kreisen
+===================
 
 Von den Bedingungen, durch welche ein Kreis bestimmt werden
 kann, sind besonders zu bemerken, 1) dass der Kreis durch einen

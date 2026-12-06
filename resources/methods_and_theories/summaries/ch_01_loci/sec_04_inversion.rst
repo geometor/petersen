@@ -1,12 +1,14 @@
 :layout: book
 :order: 4
+:title: Inverse Figures — Summary
+:breadcrumb_title: Inverse Figures — Summary
 :folio: 0050
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_04_inversion-summary:
 
-Section 4: Inverse Figures — Summary
-====================================
+Inverse Figures — Summary
+=========================
 
 .. rubric:: Structural & Heuristic Overview — *Inverse Figuren / Inverse Figurer* (pp. 34–38 · Problems 192–201)
 

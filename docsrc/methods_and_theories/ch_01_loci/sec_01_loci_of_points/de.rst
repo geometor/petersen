@@ -3,21 +3,14 @@
 :order: 1
 :folio: 0021
 :folios: 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0038
+:title: Erstes Kapitel. Geometrische Oerter — A. Geometrische Oerter für Punkte
+:breadcrumb_title: A. Geometrische Oerter für Punkte
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_01_loci_of_points-de:
 
-Section 1: A. Geometrical Loci for Points (Loci a–k) (Deutsch, 1879)
-====================================================================
-
-Erstes Kapitel.
-===============
-
-Geometrische Oerter.
---------------------
-
-A. Geometrische Oerter für Punkte.
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Erstes Kapitel. Geometrische Oerter — A. Geometrische Oerter für Punkte
+=======================================================================
 
 **a.** *Der geometrische Ort für alle Punkte, welche von einem gegebenen Punkte eine gegebene Entfernung haben, ist ein Kreis um den gegebenen Punkt als Mittelpunkt und mit der gegebenen Entfernung als Radius.*
 

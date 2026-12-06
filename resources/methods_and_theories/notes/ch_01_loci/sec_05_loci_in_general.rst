@@ -1,12 +1,14 @@
 :layout: book
 :order: 5
+:title: Geometrical Loci in General — Notes
+:breadcrumb_title: Geometrical Loci in General — Notes
 :folio: 0055
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_05_loci_in_general-notes:
 
-Section 5: Geometrical Loci in General — Notes
-==============================================
+Geometrical Loci in General — Notes
+===================================
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 39–41)
 

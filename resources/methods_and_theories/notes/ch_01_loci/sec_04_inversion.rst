@@ -1,12 +1,14 @@
 :layout: book
 :order: 4
+:title: Inverse Figures — Notes
+:breadcrumb_title: Inverse Figures — Notes
 :folio: 0050
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_04_inversion-notes:
 
-Section 4: Inverse Figures — Notes
-==================================
+Inverse Figures — Notes
+=======================
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 34–38)
 

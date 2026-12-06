@@ -1,13 +1,15 @@
 :layout: book
 :order: 1
+:title: Preface and Introduction — Notes
+:breadcrumb_title: Preface and Introduction — Notes
 :folio: 0017
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-intro-notes:
 .. _petersen-unit-01-anatomy-of-construction-notes:
 
-Preface & Introduction — The Four-Stage Anatomy of Construction — Notes
-=======================================================================
+Preface and Introduction — Notes
+================================
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 1–6 (with Problem 42, p. 15))
 
@@ -53,36 +55,8 @@ Cross-Repository Concordance Links
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0017``
-     - 1
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0017.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0017.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0017.notes.rst>`_
-   * - ``0018``
-     - 2
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0018.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0018.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0018.notes.rst>`_
-   * - ``0019``
-     - 3
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0019.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0019.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0019.notes.rst>`_
-   * - ``0020``
-     - 4
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0020.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0020.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0020.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `methods_and_theories/intro <https://github.com/geometor/petersen/blob/main/docsrc/methods_and_theories/intro>`_.
+   **Archival Provenance:** Folios ``0017``–``0020`` (pp. 1–4) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/petersen/tree/main/resources/methods_and_theories/folios>`_ · `Edit this unit <https://github.com/geometor/petersen/tree/main/docsrc/methods_and_theories/intro>`_.
 
 .. END_FOLIO_PROVENANCE

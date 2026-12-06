@@ -1,9 +1,10 @@
-:type: de
+:type: book_title
 :layout: book
 :canonical_id: Titel
 :folio: 0005
 :folios: 0005, 0006, 0007, 0008, 0009, 0010, 0011, 0013, 0015
-:type: book_title
+:title: Methoden und Theorien zur Auflösung geometrischer Constructionsaufgaben
+:breadcrumb_title: Methoden und Theorien
 :book_title: Methoden und Theorien zur Auflösung geometrischer Constructionsaufgaben
 :book_subtitle: Angewandt auf etwa 400 Aufgaben — Dr. Jul. Petersen (Kopenhagen, 1879)
 :author: Julius Petersen
