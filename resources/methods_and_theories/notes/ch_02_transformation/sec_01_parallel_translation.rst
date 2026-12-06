@@ -1,13 +1,15 @@
 :layout: book
 :order: 1
+:title: A. Parallel Translation — Notes
+:breadcrumb_title: A. Parallel Translation — Notes
 :folio: 0065
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_02_transformation-sec_01_parallel_translation-notes:
 .. _petersen-unit-04-parallel-translation-notes:
 
-Section 1: A. Parallel Translation — Notes
-==========================================
+A. Parallel Translation — Notes
+===============================
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 49–59)
 

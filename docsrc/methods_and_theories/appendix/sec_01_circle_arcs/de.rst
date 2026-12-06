@@ -3,18 +3,14 @@
 :order: 1
 :folio: 0111
 :folios: 0111, 0112, 0113, 0114
+:title: Zusätze. Ueber den Durchschnitt von Kreisbogen
+:breadcrumb_title: Ueber den Durchschnitt von Kreisbogen
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-appendix-sec_01_circle_arcs-de:
 
-Section 1: On the Intersection of Circular Arcs (Deutsch, 1879)
-===============================================================
-
-Zusätze.
-========
-
-Ueber den Durchschnitt von Kreisbogen.
---------------------------------------
+Zusätze. Ueber den Durchschnitt von Kreisbogen
+==============================================
 
 Das Vorhergehende hat häufig gezeigt, wie wichtig es ist, eine
 Figur einer sorgfältigen Untersuchung zu unterwerfen, um die ein-

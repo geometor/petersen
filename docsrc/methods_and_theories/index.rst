@@ -10,7 +10,7 @@
 :author: Julius Petersen
 :year: 1879
 :tracks: English: index | German: title-de
-:kicker: Authorized English Edition · 1879 · 3 Chapters + Appendix · 410 Problems
+:kicker: Authorized English Edition · 1879 · 3 Chapters + Additions · 410 Problems
 :description: Petersen's systematic manual of ruler-and-compass problem solving, uniting geometric loci, transformations, rotational symmetry, and inversion across 410 problems.
 :card_image: _static/figures/unit02-apollonius-two-loci.svg
 

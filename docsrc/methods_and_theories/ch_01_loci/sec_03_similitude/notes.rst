@@ -1,13 +1,15 @@
 :layout: book
 :order: 3
+:title: The Method of Similitude — Notes
+:breadcrumb_title: The Method of Similitude — Notes
 :folio: 0044
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_03_similitude-notes:
 .. _petersen-unit-06-method-of-similitude-notes:
 
-Section 3: The Method of Similitude — Notes
-===========================================
+The Method of Similitude — Notes
+================================
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 28–33)
 
@@ -55,48 +57,8 @@ Cross-Repository Concordance Links
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0044``
-     - 28
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0044.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0044.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0044.notes.rst>`_
-   * - ``0045``
-     - 29
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0045.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0045.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0045.notes.rst>`_
-   * - ``0046``
-     - 30
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0046.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0046.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0046.notes.rst>`_
-   * - ``0047``
-     - 31
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0047.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0047.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0047.notes.rst>`_
-   * - ``0048``
-     - 32
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0048.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0048.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0048.notes.rst>`_
-   * - ``0049``
-     - 33
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0049.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0049.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0049.notes.rst>`_
-   * - ``0050``
-     - 34
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0050.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0050.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0050.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `methods_and_theories/ch_01_loci/sec_03_similitude <https://github.com/geometor/petersen/blob/main/docsrc/methods_and_theories/ch_01_loci/sec_03_similitude>`_.
+   **Archival Provenance:** Folios ``0044``–``0050`` (pp. 28–34) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/petersen/tree/main/resources/methods_and_theories/folios>`_ · `Edit this unit <https://github.com/geometor/petersen/tree/main/docsrc/methods_and_theories/ch_01_loci/sec_03_similitude>`_.
 
 .. END_FOLIO_PROVENANCE

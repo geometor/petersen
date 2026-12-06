@@ -1,5 +1,7 @@
 :layout: book
 :order: 3
+:title: Revolution Around an Axis
+:breadcrumb_title: Revolution Around an Axis
 :folio: 0081
 :folios: 0081, 0082, 0083, 0084, 0085
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,8 +12,8 @@
 .. _petersen-ch_02_transformation-sec_03_axial_reflection:
 .. _petersen-ch_02_transformation-sec_03_axial_reflection-en:
 
-Section 3: C. Revolution Around an Axis (Axial Reflection)
-==========================================================
+Revolution Around an Axis
+=========================
 
 .. rubric:: Julius Petersen — *Methods and Theories* (Authorized Translation by Sophus Haagensen, 1879 · pp. 65–69)
 

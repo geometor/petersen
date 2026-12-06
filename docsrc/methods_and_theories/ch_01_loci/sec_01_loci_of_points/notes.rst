@@ -1,13 +1,15 @@
 :layout: book
 :order: 1
+:title: A. Geometrical Loci for Points — Notes
+:breadcrumb_title: A. Geometrical Loci for Points — Notes
 :folio: 0021
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_01_loci_of_points-notes:
 .. _petersen-unit-02-loci-of-points-notes:
 
-Section 1: A. Geometrical Loci for Points (Loci a–k) — Notes
-============================================================
+A. Geometrical Loci for Points — Notes
+======================================
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 5–21)
 
@@ -63,92 +65,8 @@ Cross-Repository Concordance Links
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0021``
-     - 5
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0021.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0021.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0021.notes.rst>`_
-   * - ``0022``
-     - 6
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0022.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0022.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0022.notes.rst>`_
-   * - ``0023``
-     - 7
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0023.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0023.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0023.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0023.json>`_
-   * - ``0024``
-     - 8
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0024.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0024.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0024.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0024.json>`_
-   * - ``0025``
-     - 9
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0025.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0025.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0025.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0025.json>`_
-   * - ``0026``
-     - 10
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0026.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0026.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0026.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0026.json>`_
-   * - ``0027``
-     - 11
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0027.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0027.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0027.notes.rst>`_
-   * - ``0028``
-     - 12
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0028.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0028.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0028.notes.rst>`_
-   * - ``0029``
-     - 13
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0029.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0029.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0029.notes.rst>`_
-   * - ``0030``
-     - 14
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0030.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0030.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0030.notes.rst>`_
-   * - ``0031``
-     - 15
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0031.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0031.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0031.notes.rst>`_
-   * - ``0032``
-     - 16
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0032.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0032.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0032.notes.rst>`_
-   * - ``0033``
-     - 17
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0033.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0033.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0033.notes.rst>`_
-   * - ``0034``
-     - 18
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0034.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0034.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0034.notes.rst>`_
-   * - ``0035``
-     - 19
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0035.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0035.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0035.notes.rst>`_
-   * - ``0036``
-     - 20
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0036.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0036.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0036.notes.rst>`_
-   * - ``0037``
-     - 21
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0037.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0037.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0037.notes.rst>`_
-   * - ``0038``
-     - 22
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0038.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0038.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0038.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0038.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `methods_and_theories/ch_01_loci/sec_01_loci_of_points <https://github.com/geometor/petersen/blob/main/docsrc/methods_and_theories/ch_01_loci/sec_01_loci_of_points>`_.
+   **Archival Provenance:** Folios ``0021``–``0038`` (pp. 5–22) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/petersen/tree/main/resources/methods_and_theories/folios>`_ · `Edit this unit <https://github.com/geometor/petersen/tree/main/docsrc/methods_and_theories/ch_01_loci/sec_01_loci_of_points>`_.
 
 .. END_FOLIO_PROVENANCE

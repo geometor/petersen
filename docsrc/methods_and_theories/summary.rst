@@ -1,12 +1,13 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Methods and Theories for Geometrical Constructions (Petersen, 1866 / 1879)
+:title: Methods and Theories for Geometrical Constructions — Summary
+:breadcrumb_title: Summary
 
 .. _methods-and-theories-summary:
 
-Summary — *Methods and Theories* (Julius Petersen, 1866 / 1879)
-===============================================================
+Methods and Theories for Geometrical Constructions — Summary
+============================================================
 
 .. summary::
 

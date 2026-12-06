@@ -1,13 +1,15 @@
 :layout: book
 :order: 1
+:title: Preface and Introduction — Notes
+:breadcrumb_title: Preface and Introduction — Notes
 :folio: 0017
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-intro-notes:
 .. _petersen-unit-01-anatomy-of-construction-notes:
 
-Preface & Introduction — The Four-Stage Anatomy of Construction — Notes
-=======================================================================
+Preface and Introduction — Notes
+================================
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 1–6 (with Problem 42, p. 15))
 

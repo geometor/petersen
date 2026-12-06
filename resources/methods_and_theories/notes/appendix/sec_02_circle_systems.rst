@@ -1,12 +1,14 @@
 :layout: book
 :order: 2
+:title: Systems of Circles — Notes
+:breadcrumb_title: Systems of Circles — Notes
 :folio: 0114
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-appendix-sec_02_circle_systems-notes:
 
-Section 2: Systems of Circles — Notes
-=====================================
+Systems of Circles — Notes
+==========================
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 98–103)
 

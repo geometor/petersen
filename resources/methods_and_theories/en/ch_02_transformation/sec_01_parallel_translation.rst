@@ -1,5 +1,7 @@
 :layout: book
 :order: 1
+:title: A. Parallel Translation
+:breadcrumb_title: A. Parallel Translation
 :folio: 0065
 :folios: 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -9,8 +11,8 @@
 .. _petersen-ch_02_transformation-sec_01_parallel_translation-en:
 .. _petersen-unit-04-parallel-translation-en:
 
-Section 1: A. Parallel Translation
-==================================
+A. Parallel Translation
+=======================
 
 .. rubric:: Julius Petersen — *Methods and Theories* (Authorized Translation by Sophus Haagensen, 1879 · pp. 49–59)
 

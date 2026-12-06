@@ -1,12 +1,14 @@
 :layout: book
 :order: 3
+:title: Revolution Around an Axis — Summary
+:breadcrumb_title: Revolution Around an Axis — Summary
 :folio: 0081
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_02_transformation-sec_03_axial_reflection-summary:
 
-Section 3: C. Revolution Around an Axis (Axial Reflection) — Summary
-====================================================================
+Revolution Around an Axis — Summary
+===================================
 
 .. rubric:: Structural & Heuristic Overview — *Drehung um eine Axe / Drejning om en Axe* (pp. 65–69 · Problems 336–348)
 

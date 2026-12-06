@@ -1,12 +1,14 @@
 :layout: book
 :order: 2
+:title: B. Replacing — Summary
+:breadcrumb_title: B. Replacing — Summary
 :folio: 0076
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_02_transformation-sec_02_replacing-summary:
 
-Section 2: B. Replacing (Umlegung) — Summary
-============================================
+B. Replacing — Summary
+======================
 
 .. rubric:: Structural & Heuristic Overview — *Umlegung / Omlægning* (pp. 60–64 · Problems 309–335)
 

@@ -3,15 +3,14 @@
 :order: 2
 :folio: 0076
 :folios: 0076, 0077, 0078, 0079, 0080, 0081
+:title: B. Umlegung
+:breadcrumb_title: B. Umlegung
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_02_transformation-sec_02_replacing-de:
 
-Section 2: B. Replacing (Umlegung) (Deutsch, 1879)
-==================================================
-
-B. Umlegung.
-------------
+B. Umlegung
+===========
 
 Man bedient sich dieser Methode wie der vorhergehenden um eine für die Ausführung der Construction bequemere Lage der gegebenen Stücke zu erhalten. Sie besteht darin, dass ein Theil der Figur in eine neue Lage gebracht wird, indem man dadurch sucht:
 

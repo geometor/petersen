@@ -1,12 +1,14 @@
 :layout: book
 :order: 3
+:title: Revolution Around an Axis — Notes
+:breadcrumb_title: Revolution Around an Axis — Notes
 :folio: 0081
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_02_transformation-sec_03_axial_reflection-notes:
 
-Section 3: C. Revolution Around an Axis (Axial Reflection) — Notes
-==================================================================
+Revolution Around an Axis — Notes
+=================================
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 65–69)
 

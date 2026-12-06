@@ -1,12 +1,13 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Chapter II: Transformation of the Figure (pp. 49–69)
+:title: Chapter II — Transformation of the Figure — Summary
+:breadcrumb_title: Summary
 
 .. _petersen-ch_02_transformation-summary:
 
-Summary — Chapter II: Transformation of the Figure (pp. 49–69)
-==============================================================
+Chapter II — Transformation of the Figure — Summary
+===================================================
 
 .. summary::
 

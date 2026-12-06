@@ -1,5 +1,7 @@
 :layout: book
 :order: 2
+:title: Systems of Circles
+:breadcrumb_title: Systems of Circles
 :folio: 0114
 :folios: 0114, 0115, 0116, 0117, 0118, 0119, 0120
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -8,8 +10,8 @@
 .. _petersen-appendix-sec_02_circle_systems:
 .. _petersen-appendix-sec_02_circle_systems-en:
 
-Section 2: Systems of Circles
-=============================
+Systems of Circles
+==================
 
 .. rubric:: Julius Petersen — *Methods and Theories* (Authorized Translation by Sophus Haagensen, 1879 · pp. 98–103)
 

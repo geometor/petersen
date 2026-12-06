@@ -1,5 +1,7 @@
 :layout: book
 :order: 2
+:title: Multiplication of Curves
+:breadcrumb_title: Multiplication of Curves
 :folio: 0038
 :folios: 0038, 0039, 0040, 0041, 0042, 0043, 0044
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -8,8 +10,8 @@
 .. _petersen-ch_01_loci-sec_02_multiplication:
 .. _petersen-ch_01_loci-sec_02_multiplication-en:
 
-Section 2: Multiplication of Curves
-===================================
+Multiplication of Curves
+========================
 
 .. rubric:: Julius Petersen — *Methods and Theories* (Authorized Translation by Sophus Haagensen, 1879 · pp. 22–27)
 

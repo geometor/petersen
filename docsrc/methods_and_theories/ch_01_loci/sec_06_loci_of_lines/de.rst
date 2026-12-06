@@ -3,15 +3,14 @@
 :order: 6
 :folio: 0058
 :folios: 0058, 0059, 0060, 0061, 0062, 0063, 0064
+:title: B. Geometrische Oerter für Linien
+:breadcrumb_title: B. Geometrische Oerter für Linien
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_06_loci_of_lines-de:
 
-Section 6: B. Geometrical Loci for Lines (Loci l–p) (Deutsch, 1879)
-===================================================================
-
-B. Geometrische Oerter für Linien.
-----------------------------------
+B. Geometrische Oerter für Linien
+=================================
 
 Die gerade Linie ist ebenso wie der Punkt dadurch bestimmt, dass sie zwei Bedingungen erfüllen soll, und ebenso wie dieser wird sie zum Theil durch eine Bedingung bestimmt, da es immer die eine oder andere Curve giebt, welche alle Linien, die diese Bedingung erfüllen, berühren müssen. Nach Analogie kann man deshalb diese Curve den geometrischen Ort für die Linien nennen. In besonderen Fällen kann diese Curve ein Punkt werden, so dass also alle Linien von der verlangten Eigenschaft durch diesen Punkt gehen. Mit Ausnahme dieses Falles kommen hier nur solche Fälle in Betracht, in denen die Curve ein Kreis wird.
 

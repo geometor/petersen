@@ -1,5 +1,7 @@
 :layout: book
 :order: 1
+:title: On the Intersection of Circular Arcs
+:breadcrumb_title: On the Intersection of Circular Arcs
 :folio: 0111
 :folios: 0111, 0112, 0113, 0114
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -8,8 +10,8 @@
 .. _petersen-appendix-sec_01_circle_arcs:
 .. _petersen-appendix-sec_01_circle_arcs-en:
 
-Section 1: On the Intersection of Circular Arcs
-===============================================
+On the Intersection of Circular Arcs
+====================================
 
 .. rubric:: Julius Petersen — *Methods and Theories* (Authorized Translation by Sophus Haagensen, 1879 · pp. 95–97)
 

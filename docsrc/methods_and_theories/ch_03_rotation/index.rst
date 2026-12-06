@@ -1,5 +1,7 @@
 :layout: book
 :order: 4
+:title: Chapter III — The Theory of Revolution
+:breadcrumb_title: Chapter III — The Theory of Revolution
 :folio: 0086
 :folios: 0086, 0087, 0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100, 0101, 0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110
 :tracks: English: index | German: de | Summary: summary | Notes: notes

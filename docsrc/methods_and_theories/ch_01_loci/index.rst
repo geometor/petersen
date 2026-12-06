@@ -1,5 +1,6 @@
 :layout: book
 :order: 2
+:breadcrumb_title: Chapter I — Geometrical Loci
 :title: Chapter I — Geometrical Loci
 :folio: 0021
 :excerpt: Develops the Method of Two Loci across Problems 1–245, covering elementary point loci (a–k), curve multiplication, similitude, circle inversion, general loci, and tangential line envelopes (l–p).
@@ -12,7 +13,7 @@
 Chapter I — Geometrical Loci
 ============================
 
-.. rubric:: Erstes Kapitel: Geometrische Oerter (pp. 5–48)
+.. rubric:: Erstes Kapitel. Geometrische Oerter (pp. 5–48)
 
 .. collection::
    :sort: order

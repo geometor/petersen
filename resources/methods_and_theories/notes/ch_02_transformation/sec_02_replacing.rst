@@ -1,12 +1,14 @@
 :layout: book
 :order: 2
+:title: B. Replacing — Notes
+:breadcrumb_title: B. Replacing — Notes
 :folio: 0076
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_02_transformation-sec_02_replacing-notes:
 
-Section 2: B. Replacing (Umlegung) — Notes
-==========================================
+B. Replacing — Notes
+====================
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 60–64)
 

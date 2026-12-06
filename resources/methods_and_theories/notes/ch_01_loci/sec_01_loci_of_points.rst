@@ -1,13 +1,15 @@
 :layout: book
 :order: 1
+:title: A. Geometrical Loci for Points — Notes
+:breadcrumb_title: A. Geometrical Loci for Points — Notes
 :folio: 0021
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_01_loci_of_points-notes:
 .. _petersen-unit-02-loci-of-points-notes:
 
-Section 1: A. Geometrical Loci for Points (Loci a–k) — Notes
-============================================================
+A. Geometrical Loci for Points — Notes
+======================================
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 5–21)
 

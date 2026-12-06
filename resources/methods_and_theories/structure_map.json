@@ -665,7 +665,8 @@
       "meta": {
         "layout": "book",
         "order": "5",
-        "title": "Appendix — Additions",
+        "breadcrumb_title": "Additions",
+        "title": "Additions",
         "folio": "0111",
         "excerpt": "Extends Petersen's constructive framework in three appendices: curvilinear arc-polygon angle sums, systems of circles with Monge's theorem and Apollonius's problem, and algebraic quadratic constructibility.",
         "card_image": "methods_and_theories/appendix/sec_02_circle_systems/0115.g1.svg",
@@ -675,8 +676,8 @@
         "petersen-appendix",
         "petersen-appendix-en"
       ],
-      "title": "Appendix — Additions",
-      "rubric": "Zusätze (pp. 95–112)",
+      "title": "Additions",
+      "rubric": "Zusätze (pp. 95–108)",
       "separator_before_collection": false,
       "collection": {
         "sort": "order"
@@ -687,6 +688,7 @@
       "meta": {
         "layout": "book",
         "order": "2",
+        "breadcrumb_title": "Chapter I — Geometrical Loci",
         "title": "Chapter I — Geometrical Loci",
         "folio": "0021",
         "excerpt": "Develops the Method of Two Loci across Problems 1–245, covering elementary point loci (a–k), curve multiplication, similitude, circle inversion, general loci, and tangential line envelopes (l–p).",
@@ -698,7 +700,7 @@
         "petersen-ch_01_loci-en"
       ],
       "title": "Chapter I — Geometrical Loci",
-      "rubric": "Erstes Kapitel: Geometrische Oerter (pp. 5–48)",
+      "rubric": "Erstes Kapitel. Geometrische Oerter (pp. 5–48)",
       "separator_before_collection": false,
       "collection": {
         "sort": "order"
@@ -709,6 +711,7 @@
       "meta": {
         "layout": "book",
         "order": "3",
+        "breadcrumb_title": "Chapter II — Transformation of the Figure",
         "title": "Chapter II — Transformation of the Figure",
         "folio": "0065",
         "excerpt": "Gathers separated geometric data into solvable triangles via rigid figure transformations across Problems 246–348: parallel translation, replacing (Umlegung), and axial reflection.",
@@ -720,7 +723,7 @@
         "petersen-ch_02_transformation-en"
       ],
       "title": "Chapter II — Transformation of the Figure",
-      "rubric": "Zweites Kapitel: Umformung der Figur (pp. 49–69)",
+      "rubric": "Zweites Kapitel. Umformung der Figur (pp. 49–69)",
       "separator_before_collection": false,
       "collection": {
         "sort": "order"
@@ -741,7 +744,7 @@
         "author": "Julius Petersen",
         "year": "1879",
         "tracks": "English: index | German: title-de",
-        "kicker": "Authorized English Edition · 1879 · 3 Chapters + Appendix · 410 Problems",
+        "kicker": "Authorized English Edition · 1879 · 3 Chapters + Additions · 410 Problems",
         "description": "Petersen's systematic manual of ruler-and-compass problem solving, uniting geometric loci, transformations, rotational symmetry, and inversion across 410 problems.",
         "card_image": "_static/figures/unit02-apollonius-two-loci.svg"
       },
@@ -767,5 +770,91 @@
         "----\n\n.. _scholarly-apparatus:\n\nScholarly Apparatus\n-------------------\n\n* :ref:`Petersen Master Cross-Repository Concordance <concordance>` — Mapping Petersen's heuristic loci, transformations, circle systems, and constructibility criteria across ``geometor/altshiller-court``, ``geometor/euclid``, ``geometor/elements``, ``geometor/hilbert``, ``geometor/pappus``, ``geometor/lemoine``, and ``geometor/etc``.\n* :ref:`Systematic Bibliography <bibliography>` — Primary Danish/English/French/German editions, classical treatises, and modern heuristic descendants.\n* :ref:`People <persons>` — Ancient and modern geometers cited across the 410 problems and commentary.\n* :ref:`Technical Glossary of Constructive Geometry <glossary>` — Bilingual Danish/English/Greek analytical and transformational vocabulary.\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Scholarly Apparatus\n\n   concordance\n   people/index\n   glossary\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title Pages\n\n   title-de"
       ]
     }
-  ]
+  ],
+  "units": {
+    "intro": {
+      "title_en": "Preface and Introduction",
+      "breadcrumb_en": "Preface and Introduction",
+      "title_de": "Einleitung",
+      "breadcrumb_de": "Einleitung"
+    },
+    "ch_01_loci/sec_01_loci_of_points": {
+      "title_en": "A. Geometrical Loci for Points",
+      "breadcrumb_en": "A. Geometrical Loci for Points",
+      "title_de": "Erstes Kapitel. Geometrische Oerter — A. Geometrische Oerter für Punkte",
+      "breadcrumb_de": "A. Geometrische Oerter für Punkte"
+    },
+    "ch_01_loci/sec_02_multiplication": {
+      "title_en": "Multiplication of Curves",
+      "breadcrumb_en": "Multiplication of Curves",
+      "title_de": "Multiplication von Curven",
+      "breadcrumb_de": "Multiplication von Curven"
+    },
+    "ch_01_loci/sec_03_similitude": {
+      "title_en": "The Method of Similitude",
+      "breadcrumb_en": "The Method of Similitude",
+      "title_de": "Die Aehnlichkeitsmethode",
+      "breadcrumb_de": "Die Aehnlichkeitsmethode"
+    },
+    "ch_01_loci/sec_04_inversion": {
+      "title_en": "Inverse Figures",
+      "breadcrumb_en": "Inverse Figures",
+      "title_de": "Inverse Figuren",
+      "breadcrumb_de": "Inverse Figuren"
+    },
+    "ch_01_loci/sec_05_loci_in_general": {
+      "title_en": "Geometrical Loci in General",
+      "breadcrumb_en": "Geometrical Loci in General",
+      "title_de": "Geometrische Oerter im Allgemeinen",
+      "breadcrumb_de": "Geometrische Oerter im Allgemeinen"
+    },
+    "ch_01_loci/sec_06_loci_of_lines": {
+      "title_en": "B. Geometrical Loci for Lines",
+      "breadcrumb_en": "B. Geometrical Loci for Lines",
+      "title_de": "B. Geometrische Oerter für Linien",
+      "breadcrumb_de": "B. Geometrische Oerter für Linien"
+    },
+    "ch_02_transformation/sec_01_parallel_translation": {
+      "title_en": "A. Parallel Translation",
+      "breadcrumb_en": "A. Parallel Translation",
+      "title_de": "Zweites Kapitel. Umformung der Figur — A. Parallelverschiebung",
+      "breadcrumb_de": "A. Parallelverschiebung"
+    },
+    "ch_02_transformation/sec_02_replacing": {
+      "title_en": "B. Replacing",
+      "breadcrumb_en": "B. Replacing",
+      "title_de": "B. Umlegung",
+      "breadcrumb_de": "B. Umlegung"
+    },
+    "ch_02_transformation/sec_03_axial_reflection": {
+      "title_en": "Revolution Around an Axis",
+      "breadcrumb_en": "Revolution Around an Axis",
+      "title_de": "Drehung um eine Axe",
+      "breadcrumb_de": "Drehung um eine Axe"
+    },
+    "ch_03_rotation": {
+      "title_en": "Chapter III — The Theory of Revolution",
+      "breadcrumb_en": "Chapter III — The Theory of Revolution",
+      "title_de": "Drittes Kapitel. Die Drehungstheorie",
+      "breadcrumb_de": "Drittes Kapitel. Die Drehungstheorie"
+    },
+    "appendix/sec_01_circle_arcs": {
+      "title_en": "On the Intersection of Circular Arcs",
+      "breadcrumb_en": "On the Intersection of Circular Arcs",
+      "title_de": "Zusätze. Ueber den Durchschnitt von Kreisbogen",
+      "breadcrumb_de": "Ueber den Durchschnitt von Kreisbogen"
+    },
+    "appendix/sec_02_circle_systems": {
+      "title_en": "Systems of Circles",
+      "breadcrumb_en": "Systems of Circles",
+      "title_de": "Systeme von Kreisen",
+      "breadcrumb_de": "Systeme von Kreisen"
+    },
+    "appendix/sec_03_constructibility": {
+      "title_en": "On the Possibility of Solving a Given Problem by Straight Edge and Compasses",
+      "breadcrumb_en": "On the Possibility of Solving a Given Problem by Straight Edge and Compasses",
+      "title_de": "Ueber die Möglichkeit, eine gegebene Aufgabe mit Hülfe von Zirkel und Lineal zu lösen",
+      "breadcrumb_de": "Ueber die Möglichkeit, eine gegebene Aufgabe mit Hülfe von Zirkel und Lineal zu lösen"
+    }
+  }
 }

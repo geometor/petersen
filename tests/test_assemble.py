@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import errno
+import json
 import os
 import re
 import shutil
@@ -143,3 +144,39 @@ def test_source_first_scratch_rebuild_and_idempotence(tmp_path: Path) -> None:
     assert dirty["ok"] is False
     assert "intro/index.rst" in dirty["diffs"]
     assert "unexpected:orphan.rst" in dirty["diffs"]
+
+
+def test_title_parity_and_provenance_colophon() -> None:
+    """Verify authentic 1879 German headings, English title parity, and provenance colophons across all 14 units."""
+    edition_dir = REPO_ROOT / "resources" / EDITION_SLUG
+    book_dir = REPO_ROOT / "docsrc" / EDITION_SLUG
+    smap = json.loads((edition_dir / "structure_map.json").read_text(encoding="utf-8"))
+    units_meta = smap["units"]
+    assert len(units_meta) == 14
+
+    title_de = (book_dir / "title-de.rst").read_text(encoding="utf-8")
+    assert title_de.count(":type:") == 1
+    assert ":type: book_title\n" in title_de
+    assert ":title: Methoden und Theorien zur Auflösung geometrischer Constructionsaufgaben\n" in title_de
+    assert ":breadcrumb_title: Methoden und Theorien\n" in title_de
+
+    for spec in CANONICAL_SECTIONS:
+        rel = spec.rel_path
+        meta = units_meta[rel]
+        de_txt = (book_dir / rel / "de.rst").read_text(encoding="utf-8")
+        en_txt = (book_dir / rel / "index.rst").read_text(encoding="utf-8")
+        notes_txt = (book_dir / rel / "notes.rst").read_text(encoding="utf-8")
+
+        assert "(Deutsch, 1879)" not in de_txt
+        assert f":title: {meta['title_de']}\n" in de_txt
+        assert f":breadcrumb_title: {meta['breadcrumb_de']}\n" in de_txt
+        assert f"\n{meta['title_de']}\n{'=' * len(meta['title_de'])}\n" in de_txt
+
+        assert f":title: {meta['title_en']}\n" in en_txt
+        assert f":breadcrumb_title: {meta['breadcrumb_en']}\n" in en_txt
+        assert f"\n{meta['title_en']}\n{'=' * len(meta['title_en'])}\n" in en_txt
+
+        assert ".. container:: provenance-colophon" in notes_txt
+        assert "Primary-Source Folio Traceability" not in notes_txt
+        assert PROVENANCE_BEGIN in notes_txt
+        assert PROVENANCE_END in notes_txt

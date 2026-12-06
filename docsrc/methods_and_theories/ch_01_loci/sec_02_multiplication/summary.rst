@@ -1,12 +1,14 @@
 :layout: book
 :order: 2
+:title: Multiplication of Curves — Summary
+:breadcrumb_title: Multiplication of Curves — Summary
 :folio: 0038
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_02_multiplication-summary:
 
-Section 2: Multiplication of Curves — Summary
-=============================================
+Multiplication of Curves — Summary
+==================================
 
 .. rubric:: Structural & Heuristic Overview — *Multiplication von Curven / Kurvers Multiplikation* (pp. 22–27 · Problems 117–149)
 

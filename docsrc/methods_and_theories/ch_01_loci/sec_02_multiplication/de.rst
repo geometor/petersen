@@ -3,15 +3,14 @@
 :order: 2
 :folio: 0038
 :folios: 0038, 0039, 0040, 0041, 0042, 0043, 0044
+:title: Multiplication von Curven
+:breadcrumb_title: Multiplication von Curven
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_02_multiplication-de:
 
-Section 2: Multiplication of Curves (Deutsch, 1879)
-===================================================
-
-Multiplication von Curven.
---------------------------
+Multiplication von Curven
+=========================
 
 .. picture:: 0038.g1.svg
    :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0038, 0038.g1)

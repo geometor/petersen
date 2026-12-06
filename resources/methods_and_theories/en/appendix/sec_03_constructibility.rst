@@ -1,5 +1,7 @@
 :layout: book
 :order: 3
+:title: On the Possibility of Solving a Given Problem by Straight Edge and Compasses
+:breadcrumb_title: On the Possibility of Solving a Given Problem by Straight Edge and Compasses
 :folio: 0120
 :folios: 0120, 0121, 0122, 0123, 0124
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -9,10 +11,10 @@
 .. _petersen-appendix-sec_03_constructibility-en:
 .. _petersen-unit-07-inversion-and-constructibility-en:
 
-Section 3: On the Possibility of Solving Problems by Straight Edge and Compasses
-================================================================================
+On the Possibility of Solving a Given Problem by Straight Edge and Compasses
+============================================================================
 
-.. rubric:: Julius Petersen — *Methods and Theories* (Authorized Translation by Sophus Haagensen, 1879 · pp. 104–112)
+.. rubric:: Julius Petersen — *Methods and Theories* (Authorized Translation by Sophus Haagensen, 1879 · pp. 104–108)
 
 .. contents:: In This Section
    :local:

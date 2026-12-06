@@ -1,13 +1,15 @@
 :layout: book
 :order: 3
+:title: The Method of Similitude — Notes
+:breadcrumb_title: The Method of Similitude — Notes
 :folio: 0044
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_03_similitude-notes:
 .. _petersen-unit-06-method-of-similitude-notes:
 
-Section 3: The Method of Similitude — Notes
-===========================================
+The Method of Similitude — Notes
+================================
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 28–33)
 

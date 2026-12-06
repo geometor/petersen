@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.2.5 (2026-12-06)
+------------------
+
+- **Publication-Grade Title & Track-Language Parity**: Optically verified all 14 opening folios plus the title page and *Inhalt* against the 1879 BSB Munich 300-DPI scans (``0007``–``0120``), restoring authentic 1879 German headings on ``de.rst`` (removing all English headings and ``(Deutsch, 1879)`` tags), aligning English ``index.rst`` titles strictly to faithful direct translations without invented ``Section N:`` / ``(Loci a–k)`` editorial glosses, and fixing ``title-de.rst`` duplicate ``:type:`` metadata and *Additions* pagination (``pp. 95–108``).
+- **Provenance Colophon & Hygiene**: Upgraded ``src/geometor/petersen/assemble.py`` to emit compact ``.. container:: provenance-colophon`` blocks via ``render_provenance_colophon``, preserved clean ``docsrc/sources/`` without ``_stats.rst.inc``, and added ``test_title_parity_and_provenance_colophon`` in ``tests/test_assemble.py``.
+- **Verification**: Passed ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` errors/warnings), ``publish folio-links`` (274/274 badges resolved), ``pytest`` (15 passed), ``ruff`` (``0`` issues), title-parity validation (``0`` issues), and ``publish build --clean`` (``0`` warnings).
+
 0.2.4 (2026-12-03)
 ------------------
 
