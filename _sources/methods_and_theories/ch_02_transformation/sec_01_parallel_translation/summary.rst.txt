@@ -1,13 +1,15 @@
 :layout: book
 :order: 1
+:title: A. Parallel Translation — Summary
+:breadcrumb_title: A. Parallel Translation — Summary
 :folio: 0065
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_02_transformation-sec_01_parallel_translation-summary:
 .. _petersen-unit-04-parallel-translation-summary:
 
-Section 1: A. Parallel Translation — Summary
-============================================
+A. Parallel Translation — Summary
+=================================
 
 .. rubric:: Structural & Heuristic Overview — *Parallelverschiebung / Parallelforskydning* (pp. 49–59 · Problems 246–308)
 

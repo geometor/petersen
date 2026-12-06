@@ -13,10 +13,10 @@ geometor.petersen.assemble
    * ``structure_map.json["collections"]`` -> all 4 ``.. collection::`` container ``index.rst`` pages
    * ``folios/`` (129 scans, 117 visually verified 1879 German Fischer-Benzon transcriptions,
      11 graphic manifests, 13 calibrated ``.g*.svg`` plates) -> ``title-de.rst``, all 14 ``de.rst``
-     tracks, all 13 co-located vector graphics, and GitHub scholar-audit provenance tables
+     tracks, all 13 co-located vector graphics, and compact GitHub archival provenance colophons
    * ``en/`` -> all 14 English ``index.rst`` tracks (with synchronized ``:folios:`` frontmatter)
    * ``summaries/`` -> all 18 ``summary.rst`` tracks (4 containers + 14 leaf units)
-   * ``notes/`` -> all 14 editorial ``notes.rst`` tracks combined with freshly rendered provenance tables
+   * ``notes/`` -> all 14 editorial ``notes.rst`` tracks combined with freshly rendered provenance colophons
    * ``glossary.json`` + ``apparatus/`` -> ``glossary.rst``, ``concordance.rst``, and ``people/*.rst``
 
    Usage::
@@ -63,7 +63,7 @@ Module Contents
 
 .. py:function:: compose_notes_rst(notes_prose: str, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str) -> str
 
-   Combine editorial notes prose with a freshly rendered GitHub scholar-audit provenance table.
+   Combine editorial notes prose with a freshly rendered GitHub archival provenance colophon.
 
 
 .. py:function:: inject_provenance_into_notes(notes_path: pathlib.Path, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str, write: bool = True) -> str

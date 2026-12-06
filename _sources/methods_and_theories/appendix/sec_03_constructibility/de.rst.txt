@@ -3,15 +3,14 @@
 :order: 3
 :folio: 0120
 :folios: 0120, 0121, 0122, 0123, 0124
+:title: Ueber die Möglichkeit, eine gegebene Aufgabe mit Hülfe von Zirkel und Lineal zu lösen
+:breadcrumb_title: Ueber die Möglichkeit, eine gegebene Aufgabe mit Hülfe von Zirkel und Lineal zu lösen
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-appendix-sec_03_constructibility-de:
 
-Section 3: On the Possibility of Solving Problems by Straight Edge and Compasses (Deutsch, 1879)
-================================================================================================
-
-Ueber die Möglichkeit, eine gegebene Aufgabe mit Hülfe von Zirkel und Lineal zu lösen.
------------------------------------------------------------------------------------------
+Ueber die Möglichkeit, eine gegebene Aufgabe mit Hülfe von Zirkel und Lineal zu lösen
+=====================================================================================
 
 Befindet man sich in der Lage, die Auflösung einer gegebenen
 Aufgabe nicht finden zu können, so würde die Frage sein, ob der

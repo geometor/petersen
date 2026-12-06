@@ -132,6 +132,18 @@ Module Contents
 
 
 
+   .. py:attribute:: de_title
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: de_breadcrumb
+      :type:  str
+      :value: ''
+
+
+
    .. py:property:: slug
       :type: str
 

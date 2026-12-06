@@ -3,15 +3,14 @@
 :order: 1
 :folio: 0017
 :folios: 0017, 0018, 0019, 0020
+:title: Einleitung
+:breadcrumb_title: Einleitung
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-intro-de:
 
-Preface & Introduction — The Four-Stage Anatomy of Construction (Deutsch, 1879)
-===============================================================================
-
-Einleitung.
-===========
+Einleitung
+==========
 
 Die Sätze der Geometrie treten in zweifacher Form auf, indem sie entweder ausdrücken, dass eine Figur, welche auf eine gewisse vorgeschriebene Art gezeichnet ist, gewissen Bedingungen genügt, oder indem sie fordern, dass eine Figur in solcher Weise gezeichnet (construirt) werden soll, dass sie gewisse gegebene Bedingungen erfüllt. Im ersten Falle hat man den Lehrsatz, im zweiten die Constructionsaufgabe.
 

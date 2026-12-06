@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../../../../../_static/css/print.css" type="text/css" media="print" />
@@ -113,10 +113,10 @@
         <li><p><code class="docutils literal notranslate"><span class="pre">structure_map.json[&quot;collections&quot;]</span></code> -&gt; all 4 <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> container <code class="docutils literal notranslate"><span class="pre">index.rst</span></code> pages</p></li>
         <li><p><code class="docutils literal notranslate"><span class="pre">folios/</span></code> (129 scans, 117 visually verified 1879 German Fischer-Benzon transcriptions,
         11 graphic manifests, 13 calibrated <code class="docutils literal notranslate"><span class="pre">.g*.svg</span></code> plates) -&gt; <code class="docutils literal notranslate"><span class="pre">title-de.rst</span></code>, all 14 <code class="docutils literal notranslate"><span class="pre">de.rst</span></code>
-        tracks, all 13 co-located vector graphics, and GitHub scholar-audit provenance tables</p></li>
+        tracks, all 13 co-located vector graphics, and compact GitHub archival provenance colophons</p></li>
         <li><p><code class="docutils literal notranslate"><span class="pre">en/</span></code> -&gt; all 14 English <code class="docutils literal notranslate"><span class="pre">index.rst</span></code> tracks (with synchronized <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> frontmatter)</p></li>
         <li><p><code class="docutils literal notranslate"><span class="pre">summaries/</span></code> -&gt; all 18 <code class="docutils literal notranslate"><span class="pre">summary.rst</span></code> tracks (4 containers + 14 leaf units)</p></li>
-        <li><p><code class="docutils literal notranslate"><span class="pre">notes/</span></code> -&gt; all 14 editorial <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> tracks combined with freshly rendered provenance tables</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">notes/</span></code> -&gt; all 14 editorial <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> tracks combined with freshly rendered provenance colophons</p></li>
         <li><p><code class="docutils literal notranslate"><span class="pre">glossary.json</span></code> + <code class="docutils literal notranslate"><span class="pre">apparatus/</span></code> -&gt; <code class="docutils literal notranslate"><span class="pre">glossary.rst</span></code>, <code class="docutils literal notranslate"><span class="pre">concordance.rst</span></code>, and <code class="docutils literal notranslate"><span class="pre">people/*.rst</span></code></p></li>
         </ul>
         <p>Usage:</p>
@@ -144,7 +144,7 @@
         <td><p>Load all transcribed content folios and group them by canonical relative unit ID.</p></td>
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.petersen.assemble.compose_notes_rst" title="geometor.petersen.assemble.compose_notes_rst"><code class="xref py py-obj docutils literal notranslate"><span class="pre">compose_notes_rst</span></code></a>(notes_prose, folios, *, repo_root, ...) → str</p></td>
-        <td><p>Combine editorial notes prose with a freshly rendered GitHub scholar-audit provenance table.</p></td>
+        <td><p>Combine editorial notes prose with a freshly rendered GitHub archival provenance colophon.</p></td>
         </tr>
         <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.petersen.assemble.inject_provenance_into_notes" title="geometor.petersen.assemble.inject_provenance_into_notes"><code class="xref py py-obj docutils literal notranslate"><span class="pre">inject_provenance_into_notes</span></code></a>(notes_path, folios, *, ...) → str</p></td>
         <td><p>Insert or refresh the GitHub scholar-audit provenance table in <code class="docutils literal notranslate"><span class="pre">notes_path</span></code>.</p></td>
@@ -177,7 +177,7 @@
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.petersen.assemble.compose_notes_rst">
         <span class="sig-prename descclassname"><span class="pre">geometor.petersen.assemble.</span></span><span class="sig-name descname"><span class="pre">compose_notes_rst</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">notes_prose</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">folios</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">photon_platform.publish.folio_assemble.FolioRecord</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit_rel_docsrc</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#geometor.petersen.assemble.compose_notes_rst" title="Link to this definition">¶</a></dt>
-        <dd><p>Combine editorial notes prose with a freshly rendered GitHub scholar-audit provenance table.</p>
+        <dd><p>Combine editorial notes prose with a freshly rendered GitHub archival provenance colophon.</p>
         </dd></dl>
 
         <dl class="py function">
@@ -304,13 +304,14 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=6ffd866b"></script>
+  <script src="../../../../../_static/documentation_options.js?v=cb850272"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>
   <script src="../../../../../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="../../../../../_static/js/search_highlight.js"></script>
 

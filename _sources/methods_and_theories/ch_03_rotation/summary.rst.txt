@@ -1,5 +1,7 @@
 :layout: book
 :order: 4
+:title: Chapter III — The Theory of Revolution — Summary
+:breadcrumb_title: Chapter III — The Theory of Revolution — Summary
 :folio: 0086
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 

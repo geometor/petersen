@@ -1,13 +1,15 @@
 :layout: book
 :order: 3
+:title: The Method of Similitude — Summary
+:breadcrumb_title: The Method of Similitude — Summary
 :folio: 0044
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_03_similitude-summary:
 .. _petersen-unit-06-method-of-similitude-summary:
 
-Section 3: The Method of Similitude — Summary
-=============================================
+The Method of Similitude — Summary
+==================================
 
 .. rubric:: Structural & Heuristic Overview — *Die Aehnlichkeitsmethode / Ligedannethedsmethoden* (pp. 28–33 · Problems 150–191)
 

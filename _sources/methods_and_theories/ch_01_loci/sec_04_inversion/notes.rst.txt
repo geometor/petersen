@@ -1,12 +1,14 @@
 :layout: book
 :order: 4
+:title: Inverse Figures — Notes
+:breadcrumb_title: Inverse Figures — Notes
 :folio: 0050
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_04_inversion-notes:
 
-Section 4: Inverse Figures — Notes
-==================================
+Inverse Figures — Notes
+=======================
 
 .. rubric:: Historical, Mathematical & Cross-Repository Commentary (pp. 34–38)
 
@@ -53,44 +55,8 @@ Cross-Repository Concordance Links
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0050``
-     - 34
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0050.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0050.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0050.notes.rst>`_
-   * - ``0051``
-     - 35
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0051.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0051.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0051.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0051.json>`_
-   * - ``0052``
-     - 36
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0052.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0052.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0052.notes.rst>`_
-   * - ``0053``
-     - 37
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0053.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0053.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0053.notes.rst>`_
-   * - ``0054``
-     - 38
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0054.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0054.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0054.notes.rst>`_
-   * - ``0055``
-     - 39
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/petersen/main/resources/methods_and_theories/folios/0055.png>`_ · `Transcription (.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0055.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/petersen/blob/main/resources/methods_and_theories/folios/0055.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `methods_and_theories/ch_01_loci/sec_04_inversion <https://github.com/geometor/petersen/blob/main/docsrc/methods_and_theories/ch_01_loci/sec_04_inversion>`_.
+   **Archival Provenance:** Folios ``0050``–``0055`` (pp. 34–39) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/petersen/tree/main/resources/methods_and_theories/folios>`_ · `Edit this unit <https://github.com/geometor/petersen/tree/main/docsrc/methods_and_theories/ch_01_loci/sec_04_inversion>`_.
 
 .. END_FOLIO_PROVENANCE

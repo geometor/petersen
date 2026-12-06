@@ -3,18 +3,14 @@
 :order: 1
 :folio: 0065
 :folios: 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076
+:title: Zweites Kapitel. Umformung der Figur — A. Parallelverschiebung
+:breadcrumb_title: A. Parallelverschiebung
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_02_transformation-sec_01_parallel_translation-de:
 
-Section 1: A. Parallel Translation (Deutsch, 1879)
-==================================================
-
-Zweites Kapitel.
-================
-
-Umformung der Figur.
---------------------
+Zweites Kapitel. Umformung der Figur — A. Parallelverschiebung
+==============================================================
 
 Die Bedingung für die Anwendbarkeit der in dem vorhergehenden Abschnitt entwickelten Methoden ist, dass die gegebenen Stücke in der gezeichneten Figur in einigermassen einfachen Verbindungen mit einander vorkommen, und namentlich, dass sie ziemlich *beisammen liegen*, da es dadurch oft gelingt, einen grösseren Theil der Figur gleich zu zeichnen, so dass die Aufgabe sich darauf reducirt, einen Punkt oder eine Linie zu bestimmen. Sobald dieses nicht der Fall ist, kann man nicht unmittelbar geometrische Oerter anwenden; das Vorhergehende selber führt aber leicht zu dem Princip, welches man dann zu befolgen hat und welches die Grundlage für die nachfolgende Auseinandersetzung bilden soll. *Man muss nämlich suchen aus der gezeichneten Figur eine andere zu bilden, in der die gegebenen Stücke so zusammengerückt sind, dass man die Construction ausführen kann.* Ist diese Figur gezeichnet, so kann man in der Regel leicht auf die verlangte Figur zurückgehen. Die Methoden, welche zu dieser Umformung dienen können, sind:
 

@@ -3,15 +3,14 @@
 :order: 5
 :folio: 0055
 :folios: 0055, 0056, 0057, 0058
+:title: Geometrische Oerter im Allgemeinen
+:breadcrumb_title: Geometrische Oerter im Allgemeinen
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-ch_01_loci-sec_05_loci_in_general-de:
 
-Section 5: Geometrical Loci in General (Deutsch, 1879)
-======================================================
-
-Geometrische Oerter im Allgemeinen.
------------------------------------
+Geometrische Oerter im Allgemeinen
+==================================
 
 Ausser den geometrischen Oertern, welche im Vorhergehenden Erwähnung fanden, giebt es viele, welche häufig angewandt werden, deren einzelne Aufführung aber zu weitläufig werden würde. Man muss deshalb bei jeder Aufgabe, bei welcher die früher erwähnten Oerter sich nicht anwenden lassen, selbst suchen gerade Linien oder Kreise zu finden, welche geometrische Oerter für die Punkte der Figur sind. Eine genau ausgeführte Zeichnung kann hier ein, allerdings wenig wissenschaftliches, aber sehr practisches Hülfsmittel abgeben.
 

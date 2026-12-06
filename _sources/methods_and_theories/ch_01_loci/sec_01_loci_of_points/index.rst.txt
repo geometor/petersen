@@ -1,5 +1,7 @@
 :layout: book
 :order: 1
+:title: A. Geometrical Loci for Points
+:breadcrumb_title: A. Geometrical Loci for Points
 :folio: 0021
 :folios: 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0038
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -9,8 +11,8 @@
 .. _petersen-ch_01_loci-sec_01_loci_of_points-en:
 .. _petersen-unit-02-loci-of-points-en:
 
-Section 1: A. Geometrical Loci for Points (Loci a–k)
-====================================================
+A. Geometrical Loci for Points
+==============================
 
 .. rubric:: Julius Petersen — *Methods and Theories* (Authorized Translation by Sophus Haagensen, 1879 · pp. 5–21)
 

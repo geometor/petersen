@@ -1,12 +1,14 @@
 :layout: book
 :order: 1
+:title: On the Intersection of Circular Arcs — Summary
+:breadcrumb_title: On the Intersection of Circular Arcs — Summary
 :folio: 0111
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _petersen-appendix-sec_01_circle_arcs-summary:
 
-Section 1: On the Intersection of Circular Arcs — Summary
-=========================================================
+On the Intersection of Circular Arcs — Summary
+==============================================
 
 .. rubric:: Structural & Heuristic Overview — *Ueber den Durchschnitt von Kreisbogen* (pp. 95–97 · Theorems 1–9)
 
