@@ -1877,6 +1877,7 @@
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
       "image": "https://geometor.github.io/petersen/_static/figures/unit02-apollonius-two-loci.svg",
       "image_alt": "Methods and Theories for Geometrical Constructions",
+      "media_style": "vector",
       "facets": {
         "author": "Julius Petersen",
         "year": "1879",
