@@ -34,7 +34,7 @@ benen Verhältniss stehen.
    :caption: Archivalischer Holzschnitt (1879, Folio 0107, S. 91)
 
 .. picture:: 0107.g1.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0107, 0107.g1)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0107)
    :class: euclid-picture
 
 Die Kreise mögen sich in :math:`A` und :math:`B`

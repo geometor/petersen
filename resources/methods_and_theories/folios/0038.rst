@@ -20,7 +20,7 @@ Multiplication von Curven.
    :caption: Archivalischer Holzschnitt (1879, Folio 0038, S. 22)
 
 .. picture:: 0038.g1.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0038, 0038.g1)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0038)
    :class: euclid-picture
 
 *Zieht man von einem Punkt* :math:`P` *eine Gerade nach einem beliebigen Punkt einer gegebenen Curve* :math:`K` *und theilt man diese Gerade durch den Punkt* :math:`a` *so, dass* :math:`Pa : PA = m : n`, *dann ist der geometrische Ort für* :math:`a` *eine Curve* :math:`k`, *welche der gegebenen ähnlich ist.*

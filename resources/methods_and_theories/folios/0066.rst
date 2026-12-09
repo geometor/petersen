@@ -15,7 +15,7 @@ in neue Lagen verschiebt, die den ursprünglichen parallel sind. Im Besonderen w
    :caption: Archivalischer Holzschnitt (1879, Folio 0066, S. 50)
 
 .. picture:: 0066.g1.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0066, 0066.g1)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0066)
    :class: euclid-picture
 
 *Das Dreieck.* Durch Verschiebung bildet man aus dem Dreieck :math:`ABC` das Dreieck :math:`CDE`, :math:`AE = AB`, und :math:`DB = AC`. Die Linien, welche von :math:`A` ausgehen, sind dann die Seiten des ursprünglichen Dreiecks, und die Winkel bei :math:`A` die Aussenwinkel desselben. Da :math:`DC = 2\,CO`, so sind die Seiten des neuen Dreiecks die doppelten Medianen des ursprünglichen, während umgekehrt :math:`A` der Durchschnittspunkt der Medianen des neuen Dreiecks ist. Da :math:`B` und :math:`D` gleiche Entfernung von :math:`AC` haben, so werden die Höhen des Dreiecks :math:`ABC` auch Höhen der in :math:`A` zusammenstossenden Dreiecke sein. Da die Winkel bei paralleler Verschiebung nicht verändert werden, werden alle Winkel, welche Seiten, Höhen und Medianen mit einander bilden, auch in der neuen Figur vorkommen. Da :math:`\triangle DAC = \triangle ABC`, ist der Flächeninhalt von :math:`DEC` dreimal so gross wie der von :math:`ABC`. Sobald man :math:`\triangle DEC` oder eins der kleinen Dreiecke zeichnen kann, kann man leicht von diesem auf das :math:`\triangle ABC` zurückkommen.

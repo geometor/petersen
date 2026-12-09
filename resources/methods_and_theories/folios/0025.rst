@@ -13,7 +13,7 @@
    :caption: Archivalischer Holzschnitt (1879, Folio 0025, S. 9)
 
 .. picture:: 0025.g1.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0025, 0025.g1)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0025)
    :class: euclid-picture
 
 **h.** *Der geometrische Ort aller Punkte, für welche die Quadrate der Entfernungen von zwei gegebenen Punkten eine constante Differenz* :math:`a^2` *haben, ist eine senkrechte Gerade auf der Verbindungslinie der beiden Punkte.*

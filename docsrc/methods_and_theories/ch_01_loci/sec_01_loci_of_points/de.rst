@@ -41,7 +41,7 @@ Der Bogen wird ein Halbkreis, wenn der gegebene Winkel ein Rechter ist.
 *Zusatz 2.* Zeichnet man in einen Kreis Dreiecke :math:`ABC` mit einer gemeinschaftlichen Seite :math:`AB` und beschreibt in diese Dreiecke Kreise, so wird der geometrische Ort für die Mittelpunkte dieser ein Kreisbogen über :math:`AB` als Sehne, beschrieben von der Mitte des Bogens :math:`AB`; der übrige Theil des Kreises ist der geometrische Ort für die Mittelpunkte der äusseren Berührungskreise. :math:`AB` wird nämlich von den gesuchten Mittelpunkten aus unter Winkeln gesehen, die beziehungsweise :math:`R + \frac{1}{2} C` und :math:`R - \frac{1}{2} C` sind, und :math:`AB` wird von der Mitte des Bogens :math:`AB` unter einem Winkel gesehen, welcher gleich :math:`2R - C` ist.
 
 .. picture:: 0023.g1.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0023, 0023.g1)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0023)
    :class: euclid-picture
 
 **f.** *Der geometrische Ort aller Punkte, deren Entfernungen von 2 gegebenen Punkten in einem gegebenen Verhältniss* :math:`m : n` *stehen, ist eine Kreislinie.*
@@ -59,7 +59,7 @@ Man sagt, dass die Punkte :math:`C` und :math:`C_1` die :math:`AB` harmonisch na
 *Eine gegebene Linie harmonisch nach einem gegebenen Verhältniss zu theilen.*
 
 .. picture:: 0024.g1.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0024, 0024.g1)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0024)
    :class: euclid-picture
 
 Diese Construction ist in nebenstehender Figur ausgeführt. :math:`AD` und :math:`BE` stehen in dem gegebenen Verhältniss und sind parallel gezogen, :math:`BF` ist gleich :math:`BE`. :math:`DF` und :math:`DE` schneiden dann die :math:`AB` in den gesuchten Punkten.
@@ -69,7 +69,7 @@ Diese Construction ist in nebenstehender Figur ausgeführt. :math:`AD` und :math
 **g.** *Der geometrische Ort für alle Punkte, deren Entfernungen von zwei gegebenen Geraden in einem gegebenen Verhältniss* :math:`m : n` *stehen, wird von zwei geraden Linien gebildet, die durch den Schnittpunkt der gegebenen Geraden gehen.*
 
 .. picture:: 0024.g2.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0024, 0024.g2)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0024)
    :class: euclid-picture
 
 Die gegebenen Geraden seien :math:`OA` und :math:`OB`. Falls ein Punkt :math:`P` die verlangte Eigenschaft hat, müssen alle Punkte der :math:`OP` sie auch haben; nimmt man z. B. :math:`P_1`, so hat man
@@ -85,7 +85,7 @@ Die Linie lässt sich also ziehen, sobald man einen Punkt derselben kennt; diese
 *Zusatz.* Sind zwei gerade Linien :math:`AB` und :math:`CD` gegeben, und wird ein solcher Punkt :math:`P` gesucht, dass :math:`\triangle PAB` und :math:`\triangle PCD` in einem gegebenen Verhältniss stehen, so muss der geometrische Ort für :math:`P` der hiergenannte sein, denn das Verhältniss der Höhen ist constant.
 
 .. picture:: 0025.g1.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0025, 0025.g1)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0025)
    :class: euclid-picture
 
 **h.** *Der geometrische Ort aller Punkte, für welche die Quadrate der Entfernungen von zwei gegebenen Punkten eine constante Differenz* :math:`a^2` *haben, ist eine senkrechte Gerade auf der Verbindungslinie der beiden Punkte.*
@@ -115,7 +115,7 @@ Zeichnet man ein beliebiges rechtwinkeliges Dreieck, dessen eine Kathete :math:`
 **i.** *Der geometrische Ort aller Punkte, für welche die Quadrate der Entfernungen von zwei gegebenen Punkten eine constante Summe* :math:`a^2` *haben, ist ein Kreis, dessen Mittelpunkt auf der Mitte der Verbindungslinie der beiden Punkte liegt.*
 
 .. picture:: 0026.g1.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0026, 0026.g1)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0026)
    :class: euclid-picture
 
 :math:`A` und :math:`B` seien die gegebenen Punkte, :math:`P` einer der gesuchten. Zieht man die Mediane :math:`PC`, hat man wie bekannt

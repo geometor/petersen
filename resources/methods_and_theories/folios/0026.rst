@@ -19,7 +19,7 @@
    :caption: Archivalischer Holzschnitt (1879, Folio 0026, S. 10)
 
 .. picture:: 0026.g1.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0026, 0026.g1)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0026)
    :class: euclid-picture
 
 :math:`A` und :math:`B` seien die gegebenen Punkte, :math:`P` einer der gesuchten. Zieht man die Mediane :math:`PC`, hat man wie bekannt

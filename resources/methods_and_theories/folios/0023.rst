@@ -19,7 +19,7 @@ Linie durch :math:`A` bis zur Linie durch :math:`B` gleich dem Winkel von der Ta
    :caption: Archivalischer Holzschnitt (1879, Folio 0023, S. 7)
 
 .. picture:: 0023.g1.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0023, 0023.g1)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0023)
    :class: euclid-picture
 
 **f.** *Der geometrische Ort aller Punkte, deren Entfernungen von 2 gegebenen Punkten in einem gegebenen Verhältniss* :math:`m : n` *stehen, ist eine Kreislinie.*

@@ -2,6 +2,12 @@
 changelog
 =========
 
+
+0.2.6 (2026-12-08)
+------------------
+
+- **fixed**: Cleaned redundant inline heading/rubric repetitions and reading-track folio references at resource roots; verified zero-diff ``publish assemble --check`` and clean Sphinx HTML.
+
 0.2.5 (2026-12-06)
 ------------------
 

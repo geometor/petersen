@@ -13,8 +13,6 @@
 :kicker: Authorized English Edition · 1879 · 3 Chapters + Additions · 410 Problems
 :description: Petersen's systematic manual of ruler-and-compass problem solving, uniting geometric loci, transformations, rotational symmetry, and inversion across 410 problems.
 :card_image: _static/figures/unit02-apollonius-two-loci.svg
-:excerpt: Julius Petersen's classic manual of ruler-and-compass problem solving, organizing 410 constructions around the Method of Loci and geometric transformations.
-:media_style: vector
 
 .. _methods-and-theories-index:
 

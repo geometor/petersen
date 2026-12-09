@@ -1,3 +1,6 @@
+:navigation: header
+:order: 5
+:nav_title: Concordance
 
 .. _concordance:
 

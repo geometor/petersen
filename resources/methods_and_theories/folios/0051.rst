@@ -15,7 +15,7 @@ Geraden einer gegebenen Curve :math:`K` folgt. Auf der Geraden bestimme man eine
    :caption: Archivalischer Holzschnitt (1879, Folio 0051, S. 35)
 
 .. picture:: 0051.g1.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0051, 0051.g1)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0051)
    :class: euclid-picture
 
 *Die inverse Curve einer geraden Linie ist ein Kreis durch das Inversionscentrum.*
@@ -39,7 +39,7 @@ Durchläuft :math:`A_1` die Kreislinie, so wird :math:`A` die Gerade durchlaufen
    :caption: Archivalischer Holzschnitt (1879, Folio 0051, S. 35)
 
 .. picture:: 0051.g2.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0051, 0051.g2)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0051)
    :class: euclid-picture
 
 :math:`B` und :math:`B_1` seien zwei correspondirende Punkte, während :math:`PB` den Kreis zum zweiten Male in :math:`D` schneidet. Beide Producte :math:`PB \cdot PB_1` und :math:`PB \cdot PD` sind dann constant, und deshalb ist auch

@@ -47,7 +47,7 @@ Ein Dreieck zu construiren aus
    :caption: Archivalischer Holzschnitt (1879, Folio 0067, S. 51)
 
 .. picture:: 0067.g1.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0067, 0067.g1)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0067)
    :class: euclid-picture
 
 *Das Viereck.* Beim Viereck kann man :math:`AB` und :math:`AD` bis in die Lagen :math:`CB_1` und :math:`CD_1` verschieben; das gebildete Parallelogramm :math:`BB_1D_1D` wird dann viele Stücke des Vierecks in einfacher Verbindung mit einander enthalten:

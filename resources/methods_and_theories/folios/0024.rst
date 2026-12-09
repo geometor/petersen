@@ -13,7 +13,7 @@
    :caption: Archivalischer Holzschnitt (1879, Folio 0024, S. 8)
 
 .. picture:: 0024.g1.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0024, 0024.g1)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0024)
    :class: euclid-picture
 
 Diese Construction ist in nebenstehender Figur ausgeführt. :math:`AD` und :math:`BE` stehen in dem gegebenen Verhältniss und sind parallel gezogen, :math:`BF` ist gleich :math:`BE`. :math:`DF` und :math:`DE` schneiden dann die :math:`AB` in den gesuchten Punkten.
@@ -27,7 +27,7 @@ Diese Construction ist in nebenstehender Figur ausgeführt. :math:`AD` und :math
    :caption: Archivalischer Holzschnitt (1879, Folio 0024, S. 8)
 
 .. picture:: 0024.g2.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0024, 0024.g2)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0024)
    :class: euclid-picture
 
 Die gegebenen Geraden seien :math:`OA` und :math:`OB`. Falls ein Punkt :math:`P` die verlangte Eigenschaft hat, müssen alle Punkte der :math:`OP` sie auch haben; nimmt man z. B. :math:`P_1`, so hat man
