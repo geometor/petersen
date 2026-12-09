@@ -522,6 +522,26 @@
         "date": "2026-11-30 08:45:00"
       }
     },
+    "log/26.342-193000/index": {
+      "id": "log/26.342-193000/index",
+      "docname": "log/26.342-193000/index",
+      "type": "log",
+      "title": "Resource-Root Heading Hygiene & Folio Cleanup (v0.2.6)",
+      "url": "https://geometor.github.io/petersen/log/26.342-193000/",
+      "kicker": "GEOMETOR • petersen",
+      "description": "fixed: Cleaned redundant inline heading/rubric repetitions and reading-track folio references at resource roots; verified zero-diff publish assemble --check and clean Sphinx HTML.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
+      "image_alt": "Resource-Root Heading Hygiene & Folio Cleanup (v0.2.6)",
+      "facets": {
+        "author": "phi",
+        "date": "26.342-193000",
+        "tags": [
+          "release",
+          "v0.2.6"
+        ]
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",
@@ -648,7 +668,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
       "image": "https://geometor.github.io/petersen/methods_and_theories/appendix/sec_02_circle_systems/0115.g1.svg",
-      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0115, 0115.g1)",
+      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0115)",
       "facets": {
         "languages": [
           "English",
@@ -859,7 +879,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
       "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_01_loci_of_points/0023.g1.svg",
-      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0023, 0023.g1)",
+      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0023)",
       "facets": {
         "languages": [
           "English",
@@ -953,7 +973,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
       "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_02_multiplication/0038.g1.svg",
-      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0038, 0038.g1)",
+      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0038)",
       "facets": {
         "languages": [
           "English",
@@ -1136,7 +1156,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
       "image": "https://geometor.github.io/petersen/methods_and_theories/ch_01_loci/sec_04_inversion/0051.g1.svg",
-      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0051, 0051.g1)",
+      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0051)",
       "facets": {
         "languages": [
           "English",
@@ -1438,7 +1458,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
       "image": "https://geometor.github.io/petersen/methods_and_theories/ch_02_transformation/sec_01_parallel_translation/0066.g1.svg",
-      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0066, 0066.g1)",
+      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0066)",
       "facets": {
         "languages": [
           "English",
@@ -1721,7 +1741,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
       "image": "https://geometor.github.io/petersen/methods_and_theories/ch_03_rotation/0086.g1.svg",
-      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0086, 0086.g1)",
+      "image_alt": "Kalibriertes interaktives SVG-Diagramm (Folio 0086)",
       "facets": {
         "languages": [
           "English",
@@ -1877,7 +1897,6 @@
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
       "image": "https://geometor.github.io/petersen/_static/figures/unit02-apollonius-two-loci.svg",
       "image_alt": "Methods and Theories for Geometrical Constructions",
-      "media_style": "vector",
       "facets": {
         "author": "Julius Petersen",
         "year": "1879",

@@ -13,7 +13,7 @@ Drittes Kapitel. Die Drehungstheorie
 ====================================
 
 .. picture:: 0086.g1.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0086, 0086.g1)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0086)
    :class: euclid-picture
 
 **1.** Wenn man von einem gegebenen Punkte :math:`O` gerade Linien nach den Punkten einer gegebenen Curve :math:`k` zieht und diese Linien um einen Winkel :math:`v` um :math:`O` dreht, während man sie gleichzeitig nach einem gegebenen Verhältniss :math:`f` wachsen lässt, so erhält man eine neue Curve :math:`K` als geometrischen Ort für die Endpunkte der gedrehten Linien. Diese muss :math:`k` ähnlich sein, denn man kann sich die Operation in der Weise denken, dass man zuerst nur die Drehung ausführt, wodurch nur die Lage der Curve verändert wird, und darauf die Curve mit :math:`f` mit Beziehung auf :math:`O` multiplicirt. Ein Punkt :math:`a` der Curve :math:`k` wird durch die Drehung einen Punkt :math:`A` der Curve :math:`K` bestimmen. Zwei solche Punkte heissen homolog. Homologe Linien sind solche, welche homologe Punkte verbinden, und homologe Winkel solche, welche von homologen Linien gebildet werden. Der Punkt :math:`O` möge der Drehungspunkt heissen, :math:`v` der Drehungswinkel, :math:`f` das Drehungsverhältniss. Für zwei beliebige homologe Punkte :math:`A` und :math:`a` muss dass Dreieck :math:`AOa` dieselbe Form haben, da :math:`\angle aOA = v` und :math:`\frac{AO}{aO} = f` constant sind. Man kann deshalb auch sagen, dass die Curve :math:`K` von dem einen Eckpunkt :math:`A` eines Dreiecks :math:`AOa` beschrieben wird, welches sich unter Beibehaltung seiner Form um seinen anderen Eckpunkt :math:`O` dreht, während der dritte Eckpunkt :math:`a` die gegebene Curve :math:`k` durchläuft. Eine Curve um :math:`O` mit :math:`v` als Drehungswinkel und :math:`f` als Drehungsverhältniss zu drehen möge heissen: Die Curve mit :math:`f_v`, mit Beziehung auf :math:`O` zu multipliciren.
@@ -771,7 +771,7 @@ welchen Tangenten an zwei gegebene Kreise in einem gege-
 benen Verhältniss stehen.
 
 .. picture:: 0107.g1.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0107, 0107.g1)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0107)
    :class: euclid-picture
 
 Die Kreise mögen sich in :math:`A` und :math:`B`

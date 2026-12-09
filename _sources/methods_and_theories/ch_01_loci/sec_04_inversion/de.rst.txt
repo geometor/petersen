@@ -15,7 +15,7 @@ Inverse Figuren
 Eine Gerade drehe sich um einen festen Punkt :math:`P` (das Inversionscentrum), während zugleich ein beweglicher Punkt :math:`A` der Geraden einer gegebenen Curve :math:`K` folgt. Auf der Geraden bestimme man einen Punkt :math:`A_1` derartig, dass :math:`PA \cdot PA_1 = I`, wo :math:`I` (die Inversionspotenz) constant ist (positiv oder negativ). Der Punkt :math:`A_1` wird dann eine Curve :math:`K_1` beschreiben. Von den Curven :math:`K` und :math:`K_1` heisst die eine die *inverse* Curve der anderen (die transformirte durch reciproke Radien). :math:`A` und :math:`A_1` heissen *correspondirende* Punkte.
 
 .. picture:: 0051.g1.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0051, 0051.g1)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0051)
    :class: euclid-picture
 
 *Die inverse Curve einer geraden Linie ist ein Kreis durch das Inversionscentrum.*
@@ -35,7 +35,7 @@ Durchläuft :math:`A_1` die Kreislinie, so wird :math:`A` die Gerade durchlaufen
 *Die inverse Curve eines Kreises, welcher nicht durch das Inversionscentrum geht, ist ein Kreis, und das Inversionscentrum ist ein Aehnlichkeitspunkt für diesen und den gegebenen.*
 
 .. picture:: 0051.g2.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0051, 0051.g2)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0051)
    :class: euclid-picture
 
 :math:`B` und :math:`B_1` seien zwei correspondirende Punkte, während :math:`PB` den Kreis zum zweiten Male in :math:`D` schneidet. Beide Producte :math:`PB \cdot PB_1` und :math:`PB \cdot PD` sind dann constant, und deshalb ist auch das Verhältniss :math:`PB_1 : PD` constant. Man findet deshalb den geometrischen Ort für :math:`B_1`, wenn man den geometrischen Ort für :math:`D` (den gegebenen Kreis) mit einer Constanten mit Beziehung auf :math:`P` multiplicirt. Der Ort ist also ein Kreis, ähnlich liegend gegen den gegebenen, mit :math:`P` als Aehnlichkeitspunkt. Ist die Inversionspotenz gleich der Potenz von :math:`P` mit Beziehung auf den gegebenen Kreis, so wird dieser seine eigene inverse Curve.

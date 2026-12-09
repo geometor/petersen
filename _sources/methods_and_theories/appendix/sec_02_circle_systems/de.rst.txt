@@ -46,7 +46,7 @@ inverse Curven mit :math:`O` als Inversionscentrum, und das Product
 Kreisen liegen auf einer geraden Linie.*
 
 .. picture:: 0115.g1.svg
-   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0115, 0115.g1)
+   :alt: Kalibriertes interaktives SVG-Diagramm (Folio 0115)
    :class: euclid-picture
 
 Die Kreise seien :math:`A`, :math:`B` und :math:`C`, :math:`\gamma` der Aehnlichkeitspunkt für
