@@ -1061,7 +1061,6 @@
       "description": "Die Methode, welche bei der Multiplication der Curven angewandt wurde, ist mit einbegriffen in eine allgemeinere, die sogenannte Aehnlichkeitsmethode. Man wendet dieselbe an, sobald man, nach Fortnahme einer der gestellten Bedingungen…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/_static/figures/unit06-homothety-inscribed-square.svg",
       "image_alt": "Die Aehnlichkeitsmethode",
       "facets": {
         "languages": [
@@ -1109,7 +1108,6 @@
       "description": "Historical, Mathematical & GEOMETOR Commentary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/_static/figures/unit06-homothety-inscribed-square.svg",
       "image_alt": "The Method of Similitude — Notes",
       "facets": {
         "languages": [
@@ -1330,7 +1328,6 @@
       "description": "Die gerade Linie ist ebenso wie der Punkt dadurch bestimmt, dass sie zwei Bedingungen erfüllen soll, und ebenso wie dieser wird sie zum Theil durch eine Bedingung bestimmt, da es immer die eine oder andere Curve giebt, welche alle Linien…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/_static/figures/unit03-equal-chords-envelope.svg",
       "image_alt": "B. Geometrische Oerter für Linien",
       "facets": {
         "languages": [
@@ -1378,7 +1375,6 @@
       "description": "Historical, Mathematical & GEOMETOR Commentary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/_static/figures/unit03-equal-chords-envelope.svg",
       "image_alt": "B. Geometrical Loci for Lines — Notes",
       "facets": {
         "languages": [
@@ -1635,7 +1631,6 @@
       "description": "ist nur ein besonderer Fall der Umlegung, aber sie wird so oft angewandt, dass sie verdient besonders hervorgehoben zu werden. Man sucht durch diese dieselben Vortheile zu erreichen, indem man einen Theil der Figur sich um eine gerade…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/_static/figures/unit05b-hero-reflection.svg",
       "image_alt": "Drehung um eine Axe",
       "facets": {
         "languages": [
@@ -1681,7 +1676,6 @@
       "description": "Historical, Mathematical & GEOMETOR Commentary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/_static/figures/unit05b-hero-reflection.svg",
       "image_alt": "Revolution Around an Axis — Notes",
       "facets": {
         "languages": [
@@ -1834,7 +1828,8 @@
       "description": "Petersen Locus / Heuristic Operation",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image_alt": "Petersen Master Cross-Repository Concordance",
+      "image": "https://geometor.github.io/petersen/_static/figures/unit02-apollonius-two-loci.svg",
+      "image_alt": "Methods and Theories for Geometrical Constructions",
       "labels": [
         "concordance",
         "concordance-four-step-schema",
@@ -1860,7 +1855,8 @@
       "description": "Petersen’s heuristic starting rule (p. 4): assume the construction problem already solved, draw a figure representing the solved configuration, and examine the relations linking given and sought elements until a constructible sub-figure…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image_alt": "Glossary",
+      "image": "https://geometor.github.io/petersen/_static/figures/unit02-apollonius-two-loci.svg",
+      "image_alt": "Methods and Theories for Geometrical Constructions",
       "labels": [
         "glossary",
         "term-analysis",
@@ -1923,7 +1919,6 @@
       "description": "Die Sätze der Geometrie treten in zweifacher Form auf, indem sie entweder ausdrücken, dass eine Figur, welche auf eine gewisse vorgeschriebene Art gezeichnet ist, gewissen Bedingungen genügt, oder indem sie fordern, dass eine Figur in…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/_static/figures/unit01-discussion-schema.svg",
       "image_alt": "Einleitung",
       "facets": {
         "languages": [
@@ -1973,7 +1968,6 @@
       "description": "Historical, Mathematical & GEOMETOR Commentary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/petersen/_static/medallion.svg",
-      "image": "https://geometor.github.io/petersen/_static/figures/unit01-discussion-schema.svg",
       "image_alt": "Preface and Introduction — Notes",
       "facets": {
         "languages": [
